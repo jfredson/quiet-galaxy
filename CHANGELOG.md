@@ -2,6 +2,10 @@
 
 Every change to a range, a record, the method or the site, with absolute dates. Newest first. A range change always says which publication moved it and by how much.
 
+## 2026-11-28
+
+- Weekly reading (scheduled task, 2026-11-28): 40 records read, 0 ranges moved, 1 logged, 0 flagged for John; record at data/readings/2026-11-28.toml. Logged `croft-2026` (Croft, 2026): a broadband radio search of 210,191 nearby stars in every pass of the VLA Sky Survey from 2017 to 2026 that found no transmitter, read against the share of civilisations that are detectable and the explanation that we have not looked long enough. No range moved and the headline was not rerun.
+
 ## 2026-11-21
 
 - Weekly reading (scheduled task, 2026-11-21): 40 records read, 0 ranges moved, 1 logged, 0 flagged for John; record at data/readings/2026-11-21.toml. Logged `sheikh-2026` (Sheikh and colleagues, 2026): the trial run of the Allen Telescope Array's survey of the anti-solar point, which found no signal and shows earlier searches had almost never watched that place, read against the share of civilisations that are detectable and the explanation that we have not looked long enough. No range moved and the headline was not rerun.
