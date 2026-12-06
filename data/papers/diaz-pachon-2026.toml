@@ -1,0 +1,28 @@
+# Publication record. Layout in docs/record-schema.md. Logged by the weekly reading of 2026-12-05.
+# Publication records are appended and never edited except to fix an error, with a changelog line.
+
+id = "diaz-pachon-2026"
+date = "2026-12-03"
+added_on = 2026-12-05
+authors = ["Daniel Andrés Díaz-Pachón"]
+title = "On the rarity of technological life under major evolutionary transitions"
+venue = "arXiv:2612.04955 (preprint, q-bio.PE, 17 pages)"
+link = "https://arxiv.org/abs/2612.04955"
+finding = """
+A new statistical treatment of Brandon Carter's 1983 hard-steps argument, which says that because
+technological life took about as long to appear on Earth as the Sun's lifetime allows, it is
+probably rare. The paper drops two assumptions that earlier analyses leaned on, a cut-off applied
+because we must exist to ask the question and arbitrary limits on how fast each step can happen,
+and instead puts upper bounds on the chance that a chain of major evolutionary steps completes
+inside a planet's habitable window. Those bounds fall exponentially when the steps are slow, fall
+further when mass extinctions reset the clock, and collapse when the steps are fast; only one case,
+in which the steps together take about as long as the window, is left formally undecided. The
+author concludes that even the most favourable assumptions give little support for technological
+life being common. It gives bounds under assumptions rather than a single number for how often
+intelligence follows from life, and it reaches the opposite verdict to the 2025 reassessment by
+Mills and colleagues (already in this log), which proposed that there are no hard steps."""
+factors = ["intelligence"]
+explanations = ["great-filter-behind-us", "we-are-early", "rare-intelligence", "great-filter-ahead"]
+moved_range = false
+
+notes = "Logged by the weekly reading of 2026-12-05 (data/readings/2026-12-05.toml), which found it in arXiv's listing by date (submitted 2026-12-03) and read the abstract on arXiv's page; the full text was not read. It is a preprint: its venue is to be checked once a journal publishes it. It gives upper bounds that depend on assumed step rates, not an estimate of the share of life-bearing planets that go on to intelligence, so no range is argued for."

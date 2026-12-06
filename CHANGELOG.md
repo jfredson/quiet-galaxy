@@ -2,6 +2,10 @@
 
 Every change to a range, a record, the method or the site, with absolute dates. Newest first. A range change always says which publication moved it and by how much.
 
+## 2026-12-05
+
+- Weekly reading (scheduled task, 2026-12-05): 40 records read, 0 ranges moved, 2 logged, 0 flagged for John; record at data/readings/2026-12-05.toml. Logged `diaz-pachon-2026` (Díaz-Pachón, 2026): a reworking of Carter's hard-steps argument that finds little support for technological life being common, read against how often intelligence follows from life and the explanations on the Great Filter, rare intelligence and our being early; and `uno-2026` (Uno and colleagues, 2026): a MeerKAT search of 18 galaxy clusters, about two million million stars, that found no transmitter, read against the share of civilisations that are detectable and the explanation that we have not looked long enough. No range moved and the headline was not rerun.
+
 ## 2026-11-28
 
 - Weekly reading (scheduled task, 2026-11-28): 40 records read, 0 ranges moved, 1 logged, 0 flagged for John; record at data/readings/2026-11-28.toml. Logged `croft-2026` (Croft, 2026): a broadband radio search of 210,191 nearby stars in every pass of the VLA Sky Survey from 2017 to 2026 that found no transmitter, read against the share of civilisations that are detectable and the explanation that we have not looked long enough. No range moved and the headline was not rerun.
