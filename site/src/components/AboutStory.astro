@@ -22,6 +22,9 @@ for (const p of pubs) {
   if (last && last.date === p.added_on) last.entries.push(p);
   else days.push({ date: p.added_on, entries: [p] });
 }
+
+// The words the search box matches against: lower case, with accents removed (added 2026-11-15).
+const plainKey = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 ---
 
   <section class="hero about-part" id="story">
@@ -43,6 +46,12 @@ for (const p of pubs) {
       <li><span class="stat">{totals.days}</span><span class="stat-label">{totals.days === 1 ? 'day' : 'days'} on which something was logged</span></li>
     </ul>
 
+    <div class="finder" id="find">
+      <label for="paper-filter">Find a paper</label>
+      <input id="paper-filter" type="search" autocomplete="off" spellcheck="false" placeholder="An author's name, or a word from the title" />
+      <p class="finder-count" id="paper-filter-count" aria-live="polite"></p>
+    </div>
+
     {pubs.length === 0 ? (
       <p class="empty-note">Nothing has been logged yet.</p>
     ) : days.map((day) => (
@@ -51,7 +60,7 @@ for (const p of pubs) {
         {postsFor(day.date).map((p) => <p class="in-the-news-line">In the news: <a href={postPath(p)}>{p.data.title}</a>.</p>)}
         <div class="entries">
           {day.entries.map((p) => (
-            <details class="entry" id={p.id}>
+            <details class="entry" id={p.id} data-search={plainKey(`${p.title} ${p.authors.join(' ')} ${p.venue}`)}>
               <summary>
                 <span class="entry-meta">
                   <span class="entry-date">appeared {worldDate(p.date)}</span>
@@ -95,7 +104,7 @@ for (const p of pubs) {
                 )}
                 {p.notes && <p class="dim" style="font-size: 14px;">{p.notes}</p>}
                 {p.verify.length > 0 && <p class="dim" style="font-size: 14px;">Still to be checked against a source: {p.verify.join(' ')}</p>}
-                <p class="dim" style="font-size: 13px;">The record is <a href={recordUrl(p.file)} rel="noopener"><code>{p.file}</code></a> in the public repository.</p>
+                <p class="dim" style="font-size: 13px;"><a href={`#${p.id}`}>Link to this entry</a>. The record is <a href={recordUrl(p.file)} rel="noopener"><code>{p.file}</code></a> in the public repository.</p>
               </div>
             </details>
           ))}
@@ -108,3 +117,51 @@ for (const p of pubs) {
     </p>
   </section>
 
+<script is:inline>
+  // Added 2026-11-15. Two small helpers for the log of papers: opening the entry a link points
+  // at, and narrowing the list as a name or a word is typed. With scripts off, every entry is
+  // still on the page and every link still lands on its entry; it just stays closed.
+  (function () {
+    var input = document.getElementById('paper-filter');
+    var count = document.getElementById('paper-filter-count');
+    var entries = Array.prototype.slice.call(document.querySelectorAll('details.entry[data-search]'));
+    var days = Array.prototype.slice.call(document.querySelectorAll('.day'));
+    var plain = function (t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim(); };
+
+    function narrow() {
+      var words = plain(input.value).split(/\s+/).filter(Boolean);
+      var shown = 0;
+      entries.forEach(function (e) {
+        var text = e.getAttribute('data-search');
+        var hit = words.every(function (w) { return text.indexOf(w) !== -1; });
+        e.hidden = !hit;
+        if (hit) shown++;
+      });
+      days.forEach(function (d) { d.hidden = !d.querySelector('details.entry:not([hidden])'); });
+      count.textContent = words.length === 0 ? '' : shown === 0 ? 'No paper in the log matches that.' : shown === 1 ? '1 paper matches.' : shown + ' papers match.';
+    }
+
+    function openTarget() {
+      var id = decodeURIComponent(location.hash.slice(1));
+      if (!id) return;
+      var el = document.getElementById(id);
+      if (!el || !el.matches('details.entry')) return;
+      if (el.hidden && input) { input.value = ''; narrow(); }
+      el.open = true;
+      el.scrollIntoView({ block: 'start' });
+    }
+
+    if (input) input.addEventListener('input', narrow);
+    window.addEventListener('hashchange', openTarget);
+    openTarget();
+  })();
+</script>
+
+<style>
+  .finder { margin: 0 0 14px; }
+  .finder label { display: block; font-family: var(--sans); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+  .finder input { width: 100%; max-width: 520px; box-sizing: border-box; font: inherit; font-size: 16px; padding: 10px 12px; color: var(--text); background: var(--panel); border: 1px solid var(--line-strong); border-radius: var(--radius); }
+  .finder input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .finder-count { font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 6px 0 0; min-height: 1.2em; }
+  .entry { scroll-margin-top: 80px; }
+</style>

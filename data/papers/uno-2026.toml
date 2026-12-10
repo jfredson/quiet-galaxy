@@ -1,0 +1,25 @@
+# Publication record. Layout in docs/record-schema.md. Logged by the weekly reading of 2026-12-05.
+# Publication records are appended and never edited except to fix an error, with a changelog line.
+
+id = "uno-2026"
+date = "2026-12-01"
+added_on = 2026-12-05
+authors = ["Yuri Uno", "Daniel Czech", "Chenoa Tremblay", "Tetsuya Hashimoto", "James O. Chibueze", "I-Non Chiu", "Tomotsugu Goto", "Terry Long Phan"]
+title = "The First Large-scale Search for Technosignatures in Galaxy Clusters with MeerKAT"
+venue = "arXiv:2612.01554 (preprint, 23 pages; accepted for publication in The Astronomical Journal)"
+link = "https://arxiv.org/abs/2612.01554"
+finding = """
+The first search for radio transmitters in whole clusters of galaxies. The MeerKAT telescope in
+South Africa, recording alongside other observations, looked at 18 galaxy clusters between July and
+December 2023 in two radio bands, covering about two million million (2 x 10^12) stars, including
+stars that drift between the galaxies. No narrow, drifting signal of the kind a transmitter makes was
+found. The authors conclude that fewer than about two in a million million of those stars host a
+steady transmitter aimed at Earth with a power above about 5 x 10^28 watts (equivalent to sending in
+every direction), with the exact threshold ranging from about 3 x 10^28 to 2 x 10^29 watts across
+the sample. It is a survey limit on extremely powerful transmitters in other galaxies, not a count
+of how often civilisations stay quiet."""
+factors = ["detectable"]
+explanations = ["not-looked-long-enough"]
+moved_range = false
+
+notes = "Logged by the weekly reading of 2026-12-05 (data/readings/2026-12-05.toml), which found it in arXiv's listing by date (submitted 2026-12-01) and read the abstract on arXiv's page; the full text was not read. It is a preprint accepted by The Astronomical Journal: its volume and pages are to be checked once the journal publishes it. It bounds the product of all seven pieces of the equation, for other galaxies and very powerful transmitters only, so it is logged under the share of civilisations that are detectable and no range is argued for."

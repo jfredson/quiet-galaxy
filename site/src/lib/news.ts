@@ -12,6 +12,7 @@ export const KIND_LABEL: Record<string, string> = {
   'headline-moved': 'the headline moved',
   'method-changed': 'the method changed',
   'year-in-review': 'the year in review',
+  'essay': 'essay',
 };
 
 export const postPath = (p: Post) => `/news/${p.id}/`;
