@@ -1,5 +1,5 @@
 ---
-title: "Three radio searches for other civilisations found nothing, and why that was the likely result"
+title: "Three radio searches for other civilisations, reported in November and December 2026, found nothing, and why that was the likely result"
 date: 2026-12-11
 kind: essay
 summary: "Between November 11th and December 1st, 2026, three teams of astronomers reported radio searches for signals from other civilisations, one of them covering about two million million stars, and none found a transmitter. My model of the Drake equation already puts the chance that nobody else in our galaxy could be detected at 58 percent, and the nearest of the three searches could rule out only a few percent of the galaxies it allows."

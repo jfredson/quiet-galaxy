@@ -69,4 +69,4 @@ Nothing. No range, no estimate, no explanation's standing. The post says so.
 
 Through `sentient-horizons/editorial/title-rules.md`: names the subject (radio searches for other
 civilisations), says what happened, and makes no claim the post does not support. "My model expected that"
-was dropped because a model does not expect; the site's figures are John's estimates.
+was dropped because a model does not expect; the site's figures are John's estimates. John, 2026-12-11: the title carries the months, so a reader knows which searches it means.
