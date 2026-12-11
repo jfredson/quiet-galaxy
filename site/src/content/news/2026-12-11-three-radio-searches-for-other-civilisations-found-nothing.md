@@ -2,7 +2,7 @@
 title: "Three radio searches for other civilisations found nothing, and why that was the likely result"
 date: 2026-12-11
 kind: essay
-summary: "Between November 11th and December 1st, 2026, three teams of astronomers reported radio searches for signals from other civilisations, one of them covering about two million million stars, and none found a transmitter. My model of the Drake equation already puts the chance that nobody else in our galaxy could be detected at 58 percent, and the new limits would rule out only a few percent of the galaxies it allows."
+summary: "Between November 11th and December 1st, 2026, three teams of astronomers reported radio searches for signals from other civilisations, one of them covering about two million million stars, and none found a transmitter. My model of the Drake equation already puts the chance that nobody else in our galaxy could be detected at 58 percent, and the nearest of the three searches could rule out only a few percent of the galaxies it allows."
 records: [detectable, not-looked-long-enough]
 sources:
   - label: Steve Croft, "A Wideband Technosignature Search of 210,191 Nearby Main-sequence Stars with the VLA Sky Survey", submitted November 24th, 2026
@@ -17,7 +17,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Milky_Way
 ---
 
-In three weeks, three teams of astronomers reported looking for radio signals from other civilisations, and none of them found one. The largest of the three covered about two million million stars in other galaxies ([Uno and colleagues](https://arxiv.org/abs/2612.01554)). A result like that can read as bad news for anyone hoping we have company. On The Quiet Galaxy it is closer to what I expect, and this piece says why, with a number on it.
+In three weeks, three teams of astronomers reported looking for radio signals from other civilisations, and none of them found one. The largest of the three covered about two million million stars in other galaxies ([Uno and colleagues](https://arxiv.org/abs/2612.01554)). A result like that can read as bad news for anyone hoping we have company. To me it is closer to what I expect, and this piece says why, with a number on it.
 
 ## What the three searches did
 
@@ -41,4 +41,4 @@ No range on the site moves. The quantity these searches bear on is the share of 
 
 They do bear on one of the explanations for the silence: that we have not looked long enough ([that explanation](/explanations/not-looked-long-enough/)). Each search adds a little to how much of the sky and the radio band has been covered. Sheikh and colleagues found that the patch of sky they chose had hardly been watched before at the right moment ([the paper](https://arxiv.org/abs/2611.17376)), which is a reminder of how much is still unsearched.
 
-What would change the picture is either a signal, or a limit that reaches down into the galaxies the model thinks most likely. A galaxy with one or two civilisations in it is not something any search so far could rule out. The silence these searches report is the silence my model says is most likely ([the numbers as they stand](/data/headline.json)).
+What would change the picture is either a signal, or a limit that reaches down into the galaxies that most of the model's runs produce. A galaxy with one or two civilisations in it is not something any search so far could rule out. The silence these searches report is the silence my model says is most likely ([the numbers as they stand](/data/headline.json)).
