@@ -10,13 +10,13 @@ title = "Slysh haloes: the waste heat of cold computing as a submillimetre techn
 venue = "arXiv:2608.31153 (astro-ph.IM), 14 pages; submitted to Monthly Notices of the Royal Astronomical Society"
 link = "https://arxiv.org/abs/2608.31153"
 finding = """
-Argues that a civilisation that does mostly computing would shed its waste heat as cold as it can,
+Argues that a civilization that does mostly computing would shed its waste heat as cold as it can,
 far below the 100 to 600 kelvin that searches for Dyson spheres look for, because the cost of a
 computation falls with temperature; a cold structure needs a vast radiating area, so it would be
-conspicuous at submillimetre wavelengths rather than hidden. Existing far-infrared surveys could
+conspicuous at submillimeter wavelengths rather than hidden. Existing far-infrared surveys could
 already bound such cold waste heat at about ten to the twenty watts around nearby stars, several
 orders of magnitude below past infrared limits, and red dwarfs are the best targets. The paper also
-notes such civilisations may simply be asleep instead."""
+notes such civilizations may simply be asleep instead."""
 factors = ["detectable"]
 explanations = ["they-became-machines", "aestivation", "inward-turn", "listening-the-wrong-way", "dark-forest"]
 moved_range = false

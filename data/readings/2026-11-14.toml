@@ -5,9 +5,9 @@ date = 2026-11-14
 ran_at = "2026-11-15T03:15:41Z"
 run_by = "scheduled"
 window = "The 14 days from 2026-10-31 to 2026-11-14 (the newest earlier reading, 2026-11-07, is shorter); preprints submitted from 2026-10-28 were also treated as candidates, since arXiv announces a day or two late."
-pages_opened = "4 pages opened by WebFetch, all arXiv abstract pages: the page test (https://arxiv.org/abs/2607.09460, Project Hephaistos IV, opened, title confirmed, submitted 2026-07-10) and three candidates (2611.17300, 2611.06033, 2610.41775); arXiv's own catalogue entry for 2611.17300 was also read for the exact author list and abstract. Five journal candidates were looked up in Crossref's record by curl: three abstracts read there (Swailem and Dill in PNAS, Smit and colleagues in Science Advances, McGrath in The Astrophysical Journal, each abstract only), and two with no abstract, whose publishers' pages refused the fetch (Nature Astronomy's 'Paradoxical advocacy' and Acta Astronautica's VLBI paper; Europe PMC had no record of the latter). The 46 arXiv listing queries were fetched with curl from export.arxiv.org and read from the XML; no web-search result page was opened."
+pages_opened = "4 pages opened by WebFetch, all arXiv abstract pages: the page test (https://arxiv.org/abs/2607.09460, Project Hephaistos IV, opened, title confirmed, submitted 2026-07-10) and three candidates (2611.17300, 2611.06033, 2610.41775); arXiv's own catalog entry for 2611.17300 was also read for the exact author list and abstract. Five journal candidates were looked up in Crossref's record by curl: three abstracts read there (Swailem and Dill in PNAS, Smit and colleagues in Science Advances, McGrath in The Astrophysical Journal, each abstract only), and two with no abstract, whose publishers' pages refused the fetch (Nature Astronomy's 'Paradoxical advocacy' and Acta Astronautica's VLBI paper; Europe PMC had no record of the latter). The 46 arXiv listing queries were fetched with curl from export.arxiv.org and read from the XML; no web-search result page was opened."
 journals_checked = "All ten journals of step 1a listed through Crossref for 2026-10-31 to 2026-11-14, each by publication date and by online date (20 listings, none failed): 46 titles read (International Journal of Astrobiology 2, Astrobiology 4, Nature Astronomy 9, Science Advances 4, Nature 3, Science 3, PNAS 2, The Astrophysical Journal 4, Icarus 9, Acta Astronautica 6), 5 candidates looked up, 3 abstracts read, 2 could not be opened."
-limits = "The web search tool cannot filter by date and returned nothing dated inside the window that bore on any test, so every web-search finding rests on search extracts with pages not opened. The arXiv listings are date-sorted but cover arXiv only, and several narrow queries returned few or old entries; entries submitted before 2026-10-28 were not treated as candidates. Journals were listed for the ten journals of step 1a only; publishers' pages at Nature and Elsevier refused the fetch, so two journal candidates were judged from their titles and catalogue records alone (Nature Astronomy's one-author piece 'Paradoxical advocacy' of 2026-11-13, whose subject could not be seen and which was handed to no record, and the Acta Astronautica VLBI paper). Mission pages and news archives were not checked, and claims-to-check lists were not worked, as the procedure says."
+limits = "The web search tool cannot filter by date and returned nothing dated inside the window that bore on any test, so every web-search finding rests on search extracts with pages not opened. The arXiv listings are date-sorted but cover arXiv only, and several narrow queries returned few or old entries; entries submitted before 2026-10-28 were not treated as candidates. Journals were listed for the ten journals of step 1a only; publishers' pages at Nature and Elsevier refused the fetch, so two journal candidates were judged from their titles and catalog records alone (Nature Astronomy's one-author piece 'Paradoxical advocacy' of 2026-11-13, whose subject could not be seen and which was handed to no record, and the Acta Astronautica VLBI paper). Mission pages and news archives were not checked, and claims-to-check lists were not worked, as the procedure says."
 notes = "One record (detectable) lists five searches, one over the procedure's ceiling of four, because a check of whether the Acta Astronautica VLBI paper had an arXiv copy was run after the other four and every search run must be listed. Geslin's paper on a willingness-to-contact factor in the Drake equation (Acta Astronautica, 2026, https://doi.org/10.1016/j.actaastro.2026.03.030, from a search extract) bears on the explanation that nobody is interested in contact and is not in the publications log; it predates this window and was not opened, so it is left for a hand session to read and log."
 records_read = 39
 searches = 91
@@ -21,7 +21,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22star+formation+rate%22+AND+abs%3A%22Milky+Way%22&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Milky Way star formation rate new estimate November 2026",
 ]
-found = "The listing's in-window entries were Fujimoto and colleagues on beryllium-10 across the galactic disc (arXiv 2611.03808, 2026-11-02, opened by the reading of 2026-11-07), which gives no present-day rate, and two papers on molecular clouds and a dwarf galaxy (2611.03450, 2610.39390), judged off the test by their titles. The web search returned only older rates (about 2 solar masses a year from Herschel in 2022, 4 to 8 from aluminium-26 gamma rays), from extracts, pages not opened."
+found = "The listing's in-window entries were Fujimoto and colleagues on beryllium-10 across the galactic disc (arXiv 2611.03808, 2026-11-02, opened by the reading of 2026-11-07), which gives no present-day rate, and two papers on molecular clouds and a dwarf galaxy (2611.03450, 2610.39390), judged off the test by their titles. The web search returned only older rates (about 2 solar masses a year from Herschel in 2022, 4 to 8 from aluminum-26 gamma rays), from extracts, pages not opened."
 
 [[item]]
 record = "planets"
@@ -40,7 +40,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3Aexoplanet&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "JWST rocky planet atmosphere habitable zone result November 2026",
 ]
-found = "Ih and colleagues (arXiv 2611.17300, submitted 2026-11-12, page opened), from the JWST Rocky Worlds programme, find that LTT 1445 A b, a rocky planet of a red dwarf 6.9 parsecs away, has no substantial atmosphere (about 0.1 bar or less), while its sibling c is ruled out only for thick carbon-dioxide air; logged. Both planets are hotter than the liquid-water band, so it gives no count of habitable planets per star and the range stays. The targeted listing's newest entry was 2026-01-22, the broad exoplanet listing (newest entry 2026-11-12) found the paper, and the web search returned only 2025 TRAPPIST-1 e coverage, from extracts."
+found = "Ih and colleagues (arXiv 2611.17300, submitted 2026-11-12, page opened), from the JWST Rocky Worlds program, find that LTT 1445 A b, a rocky planet of a red dwarf 6.9 parsecs away, has no substantial atmosphere (about 0.1 bar or less), while its sibling c is ruled out only for thick carbon-dioxide air; logged. Both planets are hotter than the liquid-water band, so it gives no count of habitable planets per star and the range stays. The targeted listing's newest entry was 2026-01-22, the broad exoplanet listing (newest entry 2026-11-12) found the paper, and the web search returned only 2025 TRAPPIST-1 e coverage, from extracts."
 sources = ["https://arxiv.org/abs/2611.17300"]
 publications = ["ih-2026"]
 
@@ -72,7 +72,7 @@ queries = [
   "Technosignature searches with VLBI Kim Phillips Reynolds Price Garrett Acta Astronautica",
   "https://export.arxiv.org/api/query?search_query=ti:%22Technosignature+searches+with+VLBI%22&max_results=3",
 ]
-found = "The listing's newest entry was dated 2026-10-20, before the window, and the web search returned only older Breakthrough Listen limits (2023 and 2024), from extracts. The journal listing turned up Kim and colleagues, 'Technosignature searches with VLBI' (Acta Astronautica 248, 1002-1007, November 2026), but the publisher's page refused the fetch and neither catalogue holds an abstract; arXiv has no copy under that title, and a search extract says only that it describes a search pipeline for Australian linked radio telescopes, so it is not logged, as on 2026-11-13."
+found = "The listing's newest entry was dated 2026-10-20, before the window, and the web search returned only older Breakthrough Listen limits (2023 and 2024), from extracts. The journal listing turned up Kim and colleagues, 'Technosignature searches with VLBI' (Acta Astronautica 248, 1002-1007, November 2026), but the publisher's page refused the fetch and neither catalog holds an abstract; arXiv has no copy under that title, and a search extract says only that it describes a search pipeline for Australian linked radio telescopes, so it is not logged, as on 2026-11-13."
 
 [[item]]
 record = "lifetime"
@@ -81,7 +81,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22civilization%22+AND+%28abs%3Alifetime+OR+abs%3Alongevity%29+AND+%28abs%3ADrake+OR+abs%3AFermi%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "how long do technological civilizations last new estimate paper November 2026",
 ]
-found = "The listing on civilisation lifetimes had its newest entry on 2026-06-24. The web search returned the February 2026 estimate of about 5,000 years by Rahvar and Rouhani, already in the log, and press coverage of it, nothing dated inside the window, from extracts, pages not opened."
+found = "The listing on civilization lifetimes had its newest entry on 2026-06-24. The web search returned the February 2026 estimate of about 5,000 years by Rahvar and Rouhani, already in the log, and press coverage of it, nothing dated inside the window, from extracts, pages not opened."
 
 [[item]]
 record = "complex-cells-are-rare"
@@ -216,7 +216,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22mass+extinction%22+OR+abs%3A%22impact+hazard%22+OR+abs%3A%22asteroid+impact%22%29+AND+%28abs%3Arate+OR+abs%3Afrequency%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "asteroid impact supervolcano frequency civilization ending event rate new estimate 2026",
 ]
-found = "Neither listing reached the window (newest entries 2022-05-16 and 2026-09-18). The web search returned a New Space Economy article of 2026-10-15 on threats that could end civilisation, which repeats Ord's 2020 odds for impacts and super-eruptions and cites no new study, from extracts, pages not opened."
+found = "Neither listing reached the window (newest entries 2022-05-16 and 2026-09-18). The web search returned a New Space Economy article of 2026-10-15 on threats that could end civilization, which repeats Ord's 2020 odds for impacts and super-eruptions and cites no new study, from extracts, pages not opened."
 
 [[item]]
 record = "self-destruction"
@@ -234,7 +234,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22Fermi+paradox%22+AND+%28abs%3A%22duration%22+OR+abs%3A%22temporal%22+OR+abs%3A%22lifetimes%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "civilizations not overlapping in time detectable window short Fermi paradox study 2026",
 ]
-found = "The listing on the timing of civilisations had its newest entry on 2026-05-30. The web search returned a May 2026 preprint by Banerjee putting the chance that 100 civilisations with 1,000-year lifetimes overlap below one percent (preprints.org, not in the log, outside the window) and the Blanco and Rahvar papers already logged, from extracts, pages not opened."
+found = "The listing on the timing of civilizations had its newest entry on 2026-05-30. The web search returned a May 2026 preprint by Banerjee putting the chance that 100 civilizations with 1,000-year lifetimes overlap below one percent (preprints.org, not in the log, outside the window) and the Blanco and Rahvar papers already logged, from extracts, pages not opened."
 
 [[item]]
 record = "aestivation"
@@ -281,7 +281,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22interstellar+probe%22+OR+abs%3A%22Breakthrough+Starshot%22%29+AND+%28abs%3Adust+OR+abs%3Ashielding+OR+abs%3A%22light+sail%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "interstellar travel dust impact shielding relativistic probe feasibility study November 2026",
 ]
-found = "The listing on interstellar probes and dust had its newest entry on 2026-04-01. The web search returned the 2016 estimate that dust would erode about half a millimetre of a probe at a fifth of light speed and an April 2026 preprint on shield materials (arXiv 2604.00571), neither a barrier result, from extracts, pages not opened."
+found = "The listing on interstellar probes and dust had its newest entry on 2026-04-01. The web search returned the 2016 estimate that dust would erode about half a millimeter of a probe at a fifth of light speed and an April 2026 preprint on shield materials (arXiv 2604.00571), neither a barrier result, from extracts, pages not opened."
 
 [[item]]
 record = "inward-turn"
@@ -290,7 +290,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22waste+heat%22+AND+%28abs%3Acomputation+OR+abs%3A%22Dyson+sphere%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Dyson sphere waste heat infrared search candidates result 2026",
 ]
-found = "The waste-heat listing's newest entry was Mason and colleagues on submillimetre SETI with ALMA (arXiv 2610.22266, 2026-10-15), before the window. The web search returned the Hephaistos III paper on ten Dyson-sphere candidates (arXiv 2607.25701, July 2026) and the JWST and galaxy-scale results already in the log, from extracts, pages not opened."
+found = "The waste-heat listing's newest entry was Mason and colleagues on submillimeter SETI with ALMA (arXiv 2610.22266, 2026-10-15), before the window. The web search returned the Hephaistos III paper on ten Dyson-sphere candidates (arXiv 2607.25701, July 2026) and the JWST and galaxy-scale results already in the log, from extracts, pages not opened."
 
 [[item]]
 record = "life-under-ice"

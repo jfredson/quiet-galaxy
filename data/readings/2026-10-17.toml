@@ -16,7 +16,7 @@ queries = [
   "Milky Way star formation rate new measurement October 2026",
   "Milky Way star formation history rate Gaia aluminium-26 gamma-ray 2026 stars per year",
 ]
-found = "No new measurement of the Milky Way's star-formation rate in the window. The Herschel result of 2.0 plus or minus 0.7 solar masses a year (2022) and the aluminium-26 estimate already in the log are the newest numbers found; nothing falls outside one to twenty stars a year."
+found = "No new measurement of the Milky Way's star-formation rate in the window. The Herschel result of 2.0 plus or minus 0.7 solar masses a year (2022) and the aluminum-26 estimate already in the log are the newest numbers found; nothing falls outside one to twenty stars a year."
 
 [[item]]
 record = "planets"
@@ -34,7 +34,7 @@ queries = [
   "habitable zone Earth-sized planets per star eta-Earth new estimate TESS Kepler Gaia October 2026",
   "K2-18b TRAPPIST-1 atmosphere JWST new result October 2026",
 ]
-found = "No new count of habitable-zone rocky planets per star in the window. On atmospheres, the K2-18 b papers found (March and July 2026 preprints) favour a hazy hydrogen-rich atmosphere and call the dimethyl sulfide signal not robust, all before the window; nothing in the window."
+found = "No new count of habitable-zone rocky planets per star in the window. On atmospheres, the K2-18 b papers found (March and July 2026 preprints) favor a hazy hydrogen-rich atmosphere and call the dimethyl sulfide signal not robust, all before the window; nothing in the window."
 
 [[item]]
 record = "life"
@@ -74,7 +74,7 @@ queries = [
   "Fermi paradox new paper civilization lifetime existential risk estimate October 2026",
   "nuclear war risk pandemic AI existential risk assessment civilization collapse new study October 2026",
 ]
-found = "Nothing new inside the window. The Lancet Commission on 21st Century Global Threats to Health (launched 2026-10-11, so before the window) names malicious use of AI and nuclear conflict as the two extinction-level threats and rates both unlikely, but gives no number for how long a technological civilisation lasts, so it falls short of this piece's test. Rahvar and Rouhani (2026-02-24) is already in the log."
+found = "Nothing new inside the window. The Lancet Commission on 21st Century Global Threats to Health (launched 2026-10-11, so before the window) names malicious use of AI and nuclear conflict as the two extinction-level threats and rates both unlikely, but gives no number for how long a technological civilization lasts, so it falls short of this piece's test. Rahvar and Rouhani (2026-02-24) is already in the log."
 
 [[item]]
 record = "complex-cells-are-rare"
@@ -213,7 +213,7 @@ queries = [
 reused = [
   "\"nuclear war risk pandemic AI existential risk assessment civilization collapse new study October 2026\" was first run for lifetime: its topic is the same kind of evidence this piece names in its test, so the same results answer it",
 ]
-found = "No atmosphere carrying industrial traces and no collapse model in the window. The Lancet Commission report of 2026-10-11 lists climate change among its 17 threats but is a health-risk ranking for Earth, not a model of coupled civilisation and planet, so it does not meet the test."
+found = "No atmosphere carrying industrial traces and no collapse model in the window. The Lancet Commission report of 2026-10-11 lists climate change among its 17 threats but is a health-risk ranking for Earth, not a model of coupled civilization and planet, so it does not meet the test."
 
 [[item]]
 record = "great-filter-ahead"
@@ -239,7 +239,7 @@ reused = [
   "\"gamma-ray burst supernova mass extinction habitability galaxy new study October 2026\" was first run for hostile-galaxy: its topic is the same kind of evidence this piece names in its test, so the same results answer it",
   "\"nuclear war risk pandemic AI existential risk assessment civilization collapse new study October 2026\" was first run for lifetime: its topic is the same kind of evidence this piece names in its test, so the same results answer it",
 ]
-found = "No new count of civilisation-ending natural events in the window. The searches turned up only older gamma-ray-burst work (Li and Zhang, 2015; Quintana and others, 2025 is already in the log) and no new geological link of an extinction to an astronomical cause."
+found = "No new count of civilization-ending natural events in the window. The searches turned up only older gamma-ray-burst work (Li and Zhang, 2015; Quintana and others, 2025 is already in the log) and no new geological link of an extinction to an astronomical cause."
 
 [[item]]
 record = "self-destruction"
@@ -252,7 +252,7 @@ reused = [
   "\"nuclear war risk pandemic AI existential risk assessment civilization collapse new study October 2026\" was first run for lifetime: its topic is the same kind of evidence this piece names in its test, so the same results answer it",
   "\"Dyson sphere waste heat infrared survey candidates new study October 2026\" was first run for civilisations-burn-out: its topic is the same kind of evidence this piece names in its test, so the same results answer it",
 ]
-found = "Nothing in the window shows a civilisation that ended or a newly cheap, uncontrollable technology. The Lancet Commission report (launched 2026-10-11, before the window) rates nuclear conflict and malicious AI as extinction-level but unlikely, an assessment of our own risks and not new evidence about other worlds, so nothing is logged."
+found = "Nothing in the window shows a civilization that ended or a newly cheap, uncontrollable technology. The Lancet Commission report (launched 2026-10-11, before the window) rates nuclear conflict and malicious AI as extinction-level but unlikely, an assessment of our own risks and not new evidence about other worlds, so nothing is logged."
 
 [[item]]
 record = "ships-in-the-night"

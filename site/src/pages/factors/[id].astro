@@ -65,7 +65,7 @@ const inTheNews = await postsAbout(f.id); // rule 4.14: computed from the posts,
           <span class="range-value">{rangeText(f.range, f.unit)}</span>
           <span class="range-status">{statusWords[f.range.status]}<br />set on {longDate(f.range.set_on)}</span>
           {f.range.shape === 'log-normal-rate' ? (
-            <p class="range-shape">When the number on the home page is computed, {shapeWords[f.range.shape]}. The chance at the centre of the curve is {plainNumber(f.range.middle)}, which is where the calculator's slider for this piece starts.</p>
+            <p class="range-shape">When the number on the home page is computed, {shapeWords[f.range.shape]}. The chance at the center of the curve is {plainNumber(f.range.middle)}, which is where the calculator's slider for this piece starts.</p>
           ) : (
             <p class="range-shape">When the number on the home page is computed, a value for this piece is picked at random from this range each time, and {shapeWords[f.range.shape]}.</p>
           )}

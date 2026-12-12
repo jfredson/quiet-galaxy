@@ -16,10 +16,10 @@ large moon to steady its tilt, moving continents to recycle its air, a magnetic 
 hold on to that air, and a giant outer planet to sweep up the worst of the incoming
 rocks. Each of these may be ordinary on its own. Needing all of them at once, for billions
 of years, may make a planet like Earth very rare indeed. If so, the galaxy is full of slime
-and empty of neighbours."""
+and empty of neighbors."""
 body = """
 The argument was laid out by two scientists at the University of Washington, the
-palaeontologist Peter Ward and the astronomer Donald Brownlee, in a 2000 book written for
+paleontologist Peter Ward and the astronomer Donald Brownlee, in a 2000 book written for
 a general reader. It came at a moment of optimism: the first planets around other stars had
 been found a few years earlier, and the popular view, shaped by Carl Sagan, was that life
 and minds were probably everywhere. Ward and Brownlee agreed that simple life, single cells
@@ -37,7 +37,7 @@ other planet we know of does, that bury carbon and release it again and so act a
 thermostat over millions of years; a molten iron core that makes a magnetic field and
 shields the air from the solar wind; a giant outer planet like Jupiter in a circular orbit,
 which they argued deflects comets that would otherwise strike the inner planets; a quiet
-neighbourhood in the galaxy, far enough from the crowded centre to avoid exploding stars
+neighborhood in the galaxy, far enough from the crowded center to avoid exploding stars
 and close enough in to have the heavy elements planets are made of; and simple good luck in
 avoiding the handful of mass extinctions that would have ended the story.
 
@@ -62,7 +62,7 @@ remains the best-known version of the view that we are alone because the ingredi
 home like ours seldom come together."""
 standing = "Taken seriously by many planetary scientists and geologists, and treated as the standard pessimistic position on complex life; most astronomers regard the individual requirements as unproven and the overall case as plausible but unsettled."
 would_strengthen = "Surveys of Earth-sized planets in the band around their stars where water stays liquid (the habitable zone) that find thin or absent atmospheres on most of them; evidence that moving continents are unusual among rocky planets; a planet-formation model showing that large moons and circular giant planets are rare outcomes; a long run of exoplanet atmosphere measurements with no sign of oxygen or other gases that complex life would produce."
-would_weaken = "A detection of oxygen or another gas tied to complex life in the atmosphere of a planet around another star; evidence of moving continents or long-lived magnetic fields on many rocky planets; simulations showing that a planet's climate can stay stable for billions of years without a large moon or giant outer neighbour."
+would_weaken = "A detection of oxygen or another gas tied to complex life in the atmosphere of a planet around another star; evidence of moving continents or long-lived magnetic fields on many rocky planets; simulations showing that a planet's climate can stay stable for billions of years without a large moon or giant outer neighbor."
 related = ["rare-life", "complex-cells-are-rare", "rare-intelligence", "hostile-galaxy", "great-filter-behind-us", "life-under-ice"]
 
 notes = """

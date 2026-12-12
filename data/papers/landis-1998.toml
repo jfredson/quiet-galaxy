@@ -11,12 +11,12 @@ link = "https://ntrs.nasa.gov/citations/20020014807"
 finding = """
 Landis, a NASA physicist, models settlement of the galaxy the way physicists model a
 liquid seeping through rock. Each settled star either sends out settlers to its
-neighbours or does not, with some fixed probability; if that probability is below a
+neighbors or does not, with some fixed probability; if that probability is below a
 critical value, the settled region stops growing by itself and leaves large voids, and
 if it is above, the galaxy fills. The point is that Hart's and Tipler's argument assumes
-every colony keeps colonising, forever. Relax that one assumption and a galaxy can hold
-many civilisations, some of them very old, with unsettled regions the size of our
-neighbourhood, without any of them choosing to hide."""
+every colony keeps colonizing, forever. Relax that one assumption and a galaxy can hold
+many civilizations, some of them very old, with unsettled regions the size of our
+neighborhood, without any of them choosing to hide."""
 factors = ["detectable"]
 explanations = ["expansion-stalls", "interstellar-travel-impractical"]
 moved_range = false

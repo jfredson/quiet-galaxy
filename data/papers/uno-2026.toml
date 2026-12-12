@@ -17,9 +17,9 @@ found. The authors conclude that fewer than about two in a million million of th
 steady transmitter aimed at Earth with a power above about 5 x 10^28 watts (equivalent to sending in
 every direction), with the exact threshold ranging from about 3 x 10^28 to 2 x 10^29 watts across
 the sample. It is a survey limit on extremely powerful transmitters in other galaxies, not a count
-of how often civilisations stay quiet."""
+of how often civilizations stay quiet."""
 factors = ["detectable"]
 explanations = ["not-looked-long-enough"]
 moved_range = false
 
-notes = "Logged by the weekly reading of 2026-12-05 (data/readings/2026-12-05.toml), which found it in arXiv's listing by date (submitted 2026-12-01) and read the abstract on arXiv's page; the full text was not read. It is a preprint accepted by The Astronomical Journal: its volume and pages are to be checked once the journal publishes it. It bounds the product of all seven pieces of the equation, for other galaxies and very powerful transmitters only, so it is logged under the share of civilisations that are detectable and no range is argued for."
+notes = "Logged by the weekly reading of 2026-12-05 (data/readings/2026-12-05.toml), which found it in arXiv's listing by date (submitted 2026-12-01) and read the abstract on arXiv's page; the full text was not read. It is a preprint accepted by The Astronomical Journal: its volume and pages are to be checked once the journal publishes it. It bounds the product of all seven pieces of the equation, for other galaxies and very powerful transmitters only, so it is logged under the share of civilizations that are detectable and no range is argued for."

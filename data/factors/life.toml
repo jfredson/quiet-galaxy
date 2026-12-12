@@ -77,7 +77,7 @@ low = 1e-50
 high = 1.0
 source = "Sandberg, Drexler and Ord, 'Dissolving the Fermi Paradox', arXiv:1806.02404 (2018), section 3.1 (sandberg-2018)"
 link = "https://arxiv.org/abs/1806.02404"
-method = "Not a value but a spread: the number of times life starts per habitable planet over its life was given a bell curve in its powers of ten, centred on once per planet and fifty powers of ten wide, following the rate model of Spiegel and Turner (2012). The resulting chance has a mean of 0.5 and a median of 0.63, with half its weight near 1 and the other half spread evenly across fifty powers of ten below; the low figure here marks one standard deviation below the centre."
+method = "Not a value but a spread: the number of times life starts per habitable planet over its life was given a bell curve in its powers of ten, centered on once per planet and fifty powers of ten wide, following the rate model of Spiegel and Turner (2012). The resulting chance has a mean of 0.5 and a median of 0.63, with half its weight near 1 and the other half spread evenly across fifty powers of ten below; the low figure here marks one standard deviation below the center."
 
 [[estimate]]
 who = "Tom Westby and Christopher Conselice"
@@ -85,7 +85,7 @@ when = "2020-06"
 value = 1
 source = "Westby and Conselice, 'The Astrobiological Copernican Weak and Strong Limits for Intelligent Life', Astrophysical Journal 896, 58 (2020) (westby-2020)"
 link = "https://arxiv.org/abs/2004.03968"
-method = "Assumed: their 'Copernican' approach takes it that life, intelligence and communication follow on any Earth-like planet around a star of Sun-like composition that is old enough, so that the count of civilisations depends only on the galaxy's stars and their ages."
+method = "Assumed: their 'Copernican' approach takes it that life, intelligence and communication follow on any Earth-like planet around a star of Sun-like composition that is old enough, so that the count of civilizations depends only on the galaxy's stars and their ages."
 
 [range]
 shape = "log-normal-rate"
@@ -99,12 +99,12 @@ The widest range in the equation, and the one that most decides the headline, so
 matters most here. The shape is the 2018 paper's (Sandberg, Drexler and Ord, section 3.1),
 used here since 2026-10-16: instead of a low and a high for the chance
 itself, the number of times life starts on a habitable planet over its life is given a bell curve
-in its powers of ten, centred on one start per planet and fifty powers of ten wide, and the chance
+in its powers of ten, centered on one start per planet and fifty powers of ten wide, and the chance
 is one minus e to the minus that number. Half the weight then sits near 1 (Drake's and Westby and
 Conselice's assumption, with Lineweaver and Davis's 95% floor of 0.13 and Kipping's three-to-one
 for 'life starts easily' close behind), and the other half is spread evenly across fifty powers
 of ten below, which is where the published pessimists (Koonin 2007, Totani 2020) place it without
-giving a usable number. The centre at one start per planet is the paper's, taken from life's early
+giving a usable number. The center at one start per planet is the paper's, taken from life's early
 start on Earth; the fifty-power spread is the paper's reading of how little is known about the
 chemistry. A plain low-to-high range cannot carry this two-sided argument: the first pass used
 one (every power of ten from one in ten to the 22 up to 1), and docs/method.md shows that the

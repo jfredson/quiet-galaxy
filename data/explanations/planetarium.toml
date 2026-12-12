@@ -3,14 +3,14 @@
 # and is never renamed.
 
 id = "planetarium"
-name = "The planetarium: an advanced civilisation is projecting an empty sky around us so that we believe we are alone"
+name = "The planetarium: an advanced civilization is projecting an empty sky around us so that we believe we are alone"
 family = "unseen"
 proposed_by = "Stephen Baxter"
 proposed_in = 2001
 proposed_source = "'The Planetarium Hypothesis: A Resolution of the Fermi Paradox', Journal of the British Interplanetary Society 54, 210–216 (2001)"
 summary = """
 A planetarium shows an audience a sky that is not really there. The planetarium
-hypothesis says the sky we see is one of these: a civilisation far beyond us has built
+hypothesis says the sky we see is one of these: a civilization far beyond us has built
 a false sky around us, whether a shell of some kind around the solar system or a whole
 artificial universe, that shows us a universe empty of anyone else, either to protect us,
 to study us, or for reasons we cannot guess. It is the
@@ -23,11 +23,11 @@ universe, a kind of virtual-reality planetarium, designed to give us the illusio
 universe is empty, and he treated the question as an engineering problem: how much energy
 would it take to build such a thing, at different sizes and different levels of quality?
 The paper's abstract gives his answer. A perfect simulation of present-day human
-civilisation would be within reach of a civilisation of the highest rank on the scale
+civilization would be within reach of a civilization of the highest rank on the scale
 Nikolai Kardashev drew up, one that commands the energy output of a whole galaxy (Baxter
 calls it K3). But a single human culture spread across about a hundred light-years would
 be more than any conceivable generator of virtual realities could handle. On that
-reckoning a civilisation of that rank could keep a show running around a people of our size,
+reckoning a civilization of that rank could keep a show running around a people of our size,
 and we would see what we see: stars, planets, galaxies, and no one in them.
 
 The idea is the oldest kind of philosophical worry, that the senses might be deceived by
@@ -47,7 +47,7 @@ The usual objections are these. The hypothesis cannot be tested from inside, exc
 finding a flaw in the show, and any flaw found could be dismissed as part of the show.
 A deception that has to keep pace with better instruments would get more expensive every
 decade, and there might come a point at which the keepers either let it slip or spend
-absurd resources to maintain it. And the hypothesis gives no reason why a civilisation
+absurd resources to maintain it. And the hypothesis gives no reason why a civilization
 would go to such lengths, beyond the reasons given for the zoo. Baxter's abstract points
 to a limit of its own: a show that has to cover a culture spread over about a hundred
 light-years is beyond any conceivable generator, so it works only for a people who stay
@@ -55,7 +55,7 @@ at home. The value of the idea is in showing how little the silence alone can pr
 since any observation at all is compatible with a sufficiently capable deceiver."""
 standing = "A thought experiment from a science fiction writer with a physics background, cited in surveys as the extreme case of the 'they are hiding from us' family; nobody defends it as likely, and its value is in making clear what the silence can and cannot prove."
 would_strengthen = "An observation that behaves like a seam in the sky, such as a region where physical law or the distribution of stars changes inexplicably at a fixed distance from the Sun; evidence that distant observations change in response to what our instruments can resolve."
-would_weaken = "Measurements from probes far outside the solar system matching what was predicted from inside it; the sheer improbability of maintaining the deception against ever better instruments; a detected civilisation, which would mean the show had failed."
+would_weaken = "Measurements from probes far outside the solar system matching what was predicted from inside it; the sheer improbability of maintaining the deception against ever better instruments; a detected civilization, which would mean the show had failed."
 related = ["simulation", "zoo-hypothesis", "they-are-already-here", "dark-forest"]
 
 notes = """
@@ -66,9 +66,9 @@ reference code 2001.54.210): the citation (Journal of the British Interplanetary
 planetarium as a shell around the solar system with real inhabitants inside, said Baxter
 priced a false sky "around a region the size of the solar system", said a perfect copy of the
 observable universe was ruled out as needing more energy than the universe holds, and
-credited Baxter with the objections and the closing judgement. The abstract instead
+credited Baxter with the objections and the closing judgment. The abstract instead
 describes an artificial universe, a virtual-reality planetarium; says a perfect simulation of
-present-day human civilisation is within reach of a K3 (galaxy-scale) civilisation; and says a
+present-day human civilization is within reach of a K3 (galaxy-scale) civilization; and says a
 human culture spanning about a hundred light-years would exceed any conceivable generator.
 The summary and body now say that. The statements the abstract does not support (the
 solar-system-sized region, the universe-sized limit, "fool only the instruments", Baxter's own

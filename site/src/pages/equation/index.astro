@@ -2,7 +2,7 @@
 // The equation page: the branches of the tracker (design/tracker-pattern.md, section 2), and the
 // calculator, the one interactive piece of the site (kickoff, "How it is built", item 4). Seven
 // sliders in plain JavaScript, no framework; N is recomputed as a slider moves. Each slider is
-// labelled in plain words, carries the symbol, and marks the range this site uses as a band under
+// labeled in plain words, carries the symbol, and marks the range this site uses as a band under
 // the track. The slider travel (how far it can go) comes from scripts/export.py and is not an
 // estimate; the ranges come from the factor records. The sliders start at the middle of the
 // project's range, so the page opens on the project's own picture and the visitor moves it.
@@ -13,7 +13,7 @@ const factors = records.factors;
 const written = factors.filter((f) => f.exists);
 const head = records.headline;
 
-// What the calculator needs, serialised once for the inline script.
+// What the calculator needs, serialized once for the inline script.
 const calc = factors.map((f) => ({
   id: f.id,
   symbol: f.symbol,
@@ -25,7 +25,7 @@ const calc = factors.map((f) => ({
 }));
 
 // Where a slider starts: the middle the export worked out for the range (for the shape with no
-// ends, the chance at the centre of its curve), or the middle of the slider's travel.
+// ends, the chance at the center of its curve), or the middle of the slider's travel.
 function middle(f: typeof factors[number]): number {
   if (f.range) return f.range.middle;
   return Math.sqrt(f.slider.low * f.slider.high);
@@ -55,7 +55,7 @@ function startPos(f: typeof factors[number]): number {
     <p class="eyebrow">The equation</p>
     <h1>Seven pieces, multiplied</h1>
     <p class="lede">
-      How many civilisations are in our galaxy that we could detect right now? In 1961 the astronomer Frank Drake wrote the question as a multiplication of seven quantities, so that a room of scientists could argue about one at a time. This page is that multiplication, with the range this site uses for each piece and a way to try your own.
+      How many civilizations are in our galaxy that we could detect right now? In 1961 the astronomer Frank Drake wrote the question as a multiplication of seven quantities, so that a room of scientists could argue about one at a time. This page is that multiplication, with the range this site uses for each piece and a way to try your own.
     </p>
   </section>
 
@@ -75,7 +75,7 @@ function startPos(f: typeof factors[number]): number {
       ))}
     </ul>
     <p style="margin-top: 1.4em;">
-      Multiply the seven and you get N, the number of civilisations in our galaxy that could be detected right now. The first two pieces are measured: astronomers count stars being born and planets around other stars. The last five are not, and the honest answer to each is a range so wide that a single multiplied-out number misleads. So this site does what a 2018 paper by the researchers Anders Sandberg, Eric Drexler and Toby Ord did: each piece carries a range drawn from the published estimates, the multiplication is run many thousands of times with a random pick from each range, and the result is a spread of answers. The middle of that spread is the number on the home page; <a href="/about/#method">how the numbers are worked out</a> says the rest.
+      Multiply the seven and you get N, the number of civilizations in our galaxy that could be detected right now. The first two pieces are measured: astronomers count stars being born and planets around other stars. The last five are not, and the honest answer to each is a range so wide that a single multiplied-out number misleads. So this site does what a 2018 paper by the researchers Anders Sandberg, Eric Drexler and Toby Ord did: each piece carries a range drawn from the published estimates, the multiplication is run many thousands of times with a random pick from each range, and the result is a spread of answers. The middle of that spread is the number on the home page; <a href="/about/#method">how the numbers are worked out</a> says the rest.
     </p>
   </section>
 
@@ -87,7 +87,7 @@ function startPos(f: typeof factors[number]): number {
     <div class="calc" id="calc">
       <div class="calc-head">
         <div>
-          <p class="calc-label">Your N: detectable civilisations in the galaxy</p>
+          <p class="calc-label">Your N: detectable civilizations in the galaxy</p>
           <p class="calc-n" data-calc="n">{plainNumber(startN)}</p>
           <p class="calc-n-words" data-calc="words"></p>
         </div>
@@ -106,7 +106,7 @@ function startPos(f: typeof factors[number]): number {
               <span>{plainNumber(f.slider.low)}</span>
               {f.range
                 ? <span class="range-note">{f.range.shape === 'log-normal-rate'
-                    ? `this site picks this piece from ${rangeText(f.range, f.unit)}, which can land anywhere on the slider; it starts at the chance at the centre of that curve, ${plainNumber(f.range.middle)}`
+                    ? `this site picks this piece from ${rangeText(f.range, f.unit)}, which can land anywhere on the slider; it starts at the chance at the center of that curve, ${plainNumber(f.range.middle)}`
                     : `the band marks the range this site uses: ${rangeText(f.range, f.unit)}`}{f.range.status === 'first-pass' ? ', a first pass' : ''}</span>
                 : <span class="range-note pending">no range set yet for this piece</span>}
               <span>{plainNumber(f.slider.high)}{f.unit === 'years' ? ' years' : ''}</span>
@@ -200,13 +200,13 @@ function startPos(f: typeof factors[number]): number {
         return ' ' + unit;
       }
       function words(n) {
-        if (n >= 1e6) return 'With these settings the galaxy would hold ' + plain(n) + ' detectable civilisations: it would be crowded, and the silence would need an explanation from the "they are there and we cannot see them" family.';
-        if (n >= 100) return 'With these settings there would be ' + plain(n) + ' detectable civilisations in the galaxy right now. The silence would be surprising, and the explanations that say we are not looking properly would carry the weight.';
-        if (n >= 2) return 'With these settings there would be about ' + plain(n) + ' detectable civilisations in the galaxy right now, us among them. Not crowded, but not alone.';
-        if (n >= 0.5) return 'With these settings there would be about one detectable civilisation in the galaxy right now. That could be us, and the silence would be exactly what you would expect.';
-        if (n >= 0.01) return 'With these settings, fewer than one detectable civilisation per galaxy: about ' + plain(n) + '. You would expect one in roughly every ' + plain(1 / n) + ' galaxies, and the silence here would be no puzzle at all.';
-        if (n >= 1e-11) return 'With these settings, about ' + plain(n) + ' detectable civilisations per galaxy: one in roughly every ' + plain(1 / n) + ' galaxies. On these numbers we would be alone across a large part of the observable universe.';
-        return 'With these settings, about ' + plain(n) + ' detectable civilisations per galaxy: one in roughly every ' + plain(1 / n) + ' galaxies, which is more galaxies than we can see. On these numbers we would be alone in the observable universe.';
+        if (n >= 1e6) return 'With these settings the galaxy would hold ' + plain(n) + ' detectable civilizations: it would be crowded, and the silence would need an explanation from the "they are there and we cannot see them" family.';
+        if (n >= 100) return 'With these settings there would be ' + plain(n) + ' detectable civilizations in the galaxy right now. The silence would be surprising, and the explanations that say we are not looking properly would carry the weight.';
+        if (n >= 2) return 'With these settings there would be about ' + plain(n) + ' detectable civilizations in the galaxy right now, us among them. Not crowded, but not alone.';
+        if (n >= 0.5) return 'With these settings there would be about one detectable civilization in the galaxy right now. That could be us, and the silence would be exactly what you would expect.';
+        if (n >= 0.01) return 'With these settings, fewer than one detectable civilization per galaxy: about ' + plain(n) + '. You would expect one in roughly every ' + plain(1 / n) + ' galaxies, and the silence here would be no puzzle at all.';
+        if (n >= 1e-11) return 'With these settings, about ' + plain(n) + ' detectable civilizations per galaxy: one in roughly every ' + plain(1 / n) + ' galaxies. On these numbers we would be alone across a large part of the observable universe.';
+        return 'With these settings, about ' + plain(n) + ' detectable civilizations per galaxy: one in roughly every ' + plain(1 / n) + ' galaxies, which is more galaxies than we can see. On these numbers we would be alone in the observable universe.';
       }
 
       var inputs = {};

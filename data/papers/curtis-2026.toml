@@ -18,7 +18,7 @@ percent upper limit is under 0.3 percent of the starlight for the median quiet g
 bright active nucleus, and the zero detections bound the population: fewer than 2.6 percent of
 such galaxies can host swarms taking 25 percent of their starlight, and fewer than 14.6 percent
 swarms at 300 kelvin taking 5 percent (each at 95 percent confidence). The authors say the
-dusty and active galaxies cannot be separated from waste heat by survey colours alone, and
+dusty and active galaxies cannot be separated from waste heat by survey colors alone, and
 propose cheaper archival screens and a future far-infrared mission to follow up."""
 factors = ["detectable"]
 explanations = ["they-became-machines", "aestivation", "expansion-stalls"]

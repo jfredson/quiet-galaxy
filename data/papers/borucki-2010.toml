@@ -16,7 +16,7 @@ all large and hot, and sets out the mission's real purpose: to count how common
 Earth-sized planets in the habitable zones of Sun-like stars are. Over the next nine
 years Kepler found more than 2,600 confirmed planets and showed that small planets are
 the most common kind, which turned the equation's second and third factors from guesses
-into statistics. Every occurrence-rate paper in this log rests on its catalogue."""
+into statistics. Every occurrence-rate paper in this log rests on its catalog."""
 factors = ["planets", "habitable-planets"]
 explanations = []
 moved_range = false

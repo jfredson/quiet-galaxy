@@ -10,7 +10,7 @@ venue = "Monthly Notices of the Royal Astronomical Society 498, 5720–5729 (202
 link = "https://doi.org/10.1093/mnras/staa2672"
 finding = """
 A radio telescope pointed at one star also hears every other star in its beam. Using the
-Gaia catalogue of star positions and distances, the authors count how many stars were in
+Gaia catalog of star positions and distances, the authors count how many stars were in
 the beams of price-2020's 1,327 target stars: 288,315, out to thousands of light
 years, most of them far more distant than the targets. Because a transmitter at a greater
 distance has to be more powerful to be heard, the limits are weaker for those stars, but

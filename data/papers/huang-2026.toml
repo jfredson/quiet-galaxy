@@ -14,7 +14,7 @@ Looks for the infrared glow of waste heat at the scale of whole galaxies, using 
 survey on the galaxies of the 2MASS Redshift Survey with active nuclei and starbursts removed. No
 galaxy shows it: the typical limit per galaxy is about five to nine hundred million times the Sun's
 luminosity of waste heat at 150 to 600 kelvin, and no more than about one in 6,500 nearby galaxies
-can host such heat at the thresholds the sample can test. For a civilisation using a galaxy's worth
+can host such heat at the thresholds the sample can test. For a civilization using a galaxy's worth
 of starlight at 300 kelvin the limit is about one galaxy in 6,000."""
 factors = ["detectable"]
 explanations = ["they-became-machines", "listening-the-wrong-way", "inward-turn"]

@@ -10,7 +10,7 @@ venue = "The Astronomical Journal 161, 36 (2021); arXiv:2010.14812 (2020-10-28)"
 link = "https://arxiv.org/abs/2010.14812"
 finding = """
 The Kepler team's final answer to the question the telescope was built for. Using the
-complete catalogue, the mission's measured reliability, and stellar sizes from the Gaia
+complete catalog, the mission's measured reliability, and stellar sizes from the Gaia
 spacecraft, the authors estimate how many rocky planets (half to one and a half times
 Earth's radius) sit in the habitable zones of stars like the Sun. For the conservative
 habitable zone they find between about 0.37 and 0.60 such planets per star, with wide

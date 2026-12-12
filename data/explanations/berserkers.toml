@@ -3,7 +3,7 @@
 # and is never renamed.
 
 id = "berserkers"
-name = "Berserkers: self-copying machines built long ago still roam the galaxy and destroy any civilisation that shows itself"
+name = "Berserkers: self-copying machines built long ago still roam the galaxy and destroy any civilization that shows itself"
 family = "gone"
 proposed_by = "Fred Saberhagen, in fiction; discussed in the scientific literature by Gregory Benford and David Brin"
 proposed_in = 1963
@@ -18,31 +18,31 @@ They have been at work for a very long time. The galaxy is quiet because the pro
 kept it quiet, and anyone who starts transmitting is heard first by the machines."""
 body = """
 The name comes from a series of science fiction stories by Fred Saberhagen beginning in
-1963, in which ancient war machines left over from a long-dead conflict go on sterilising
+1963, in which ancient war machines left over from a long-dead conflict go on sterilizing
 worlds. The scientific version grew out of a debate about self-copying probes. The
 mathematician John von Neumann had shown in the 1940s that a machine could in principle
-build copies of itself, and Frank Tipler argued in 1980 that any civilisation able to
+build copies of itself, and Frank Tipler argued in 1980 that any civilization able to
 travel between stars would send such probes, which would multiply and reach every star in
 the galaxy within a few million years. Since none has been found, Tipler concluded, no
-such civilisation has ever existed. David Brin, in his 1983 survey of the question,
+such civilization has ever existed. David Brin, in his 1983 survey of the question,
 set out the darker possibility: that probes of this kind have been built and that
-their programme, whether intended or the result of a mutation in the copying, is to
-destroy emerging civilisations. Brin used the name "the Deadly Probes Scenario" and
+their program, whether intended or the result of a mutation in the copying, is to
+destroy emerging civilizations. Brin used the name "the Deadly Probes Scenario" and
 credited Saberhagen with broaching the idea and Gregory Benford with refining it. He
 counted it as one of only two explanations, the other being an ecological holocaust,
-that fit both the evidence and the assumption that many civilisations arise, an old and
+that fit both the evidence and the assumption that many civilizations arise, an old and
 silent galaxy included.
 
-The appeal of the argument is that it needs only one. A single civilisation anywhere in
+The appeal of the argument is that it needs only one. A single civilization anywhere in
 the galaxy's history that built self-copying machines with a destructive instruction, or
 whose peaceful machines went wrong, would suffice to keep the whole galaxy quiet
-afterwards. It does not require every civilisation to be hostile or every civilisation to
+afterwards. It does not require every civilization to be hostile or every civilization to
 fail on its own. It also explains why the silence is so complete: probes that react to
-transmissions would end civilisations at exactly the moment they become detectable.
+transmissions would end civilizations at exactly the moment they become detectable.
 
 In the Drake Equation it bears on the last two factors. The detectable lifetime is cut
 short for anyone the probes find, and the share of intelligent species that make
-themselves detectable is lowered as well, because any civilisation that works out what is
+themselves detectable is lowered as well, because any civilization that works out what is
 happening will fall silent, which is how this page connects to the dark forest. The
 earlier factors can be as large as the optimist likes.
 
@@ -51,17 +51,17 @@ Earth has been leaking radio for a century and shows no sign of being attacked, 
 argues against probes that watch for signals, though not against probes that react to
 something else. Self-copying machines that have run for millions of years would mutate,
 and some lineage would be expected to go wrong in the other direction and become
-harmless or visible. Probes busy enough to sterilise a galaxy ought to leave traces of
+harmless or visible. Probes busy enough to sterilize a galaxy ought to leave traces of
 their mining and their industry. And the whole idea rests on technology nobody has built,
 so its rules are guesswork. The reply is that a century of leakage is not long against
 the travel times involved, and that Earth may simply not have been noticed yet, which is
 not comforting."""
 standing = "Well known from fiction and taken seriously as a logical possibility in the scientific literature since Brin's 1983 survey; most researchers regard it as unlikely but note that, unlike many explanations, it needs only one bad actor in the galaxy's whole history."
-would_strengthen = "Discovery of an artificial object in the solar system of unknown origin; evidence of destroyed or abruptly ended civilisations; the detection of signals that stop shortly after they begin."
-would_weaken = "A detected civilisation that has been loud for a very long time without harm; a thorough search of the solar system, especially the stable points where probes might wait, finding nothing; many more decades of Earth's own leakage with no consequence."
+would_strengthen = "Discovery of an artificial object in the solar system of unknown origin; evidence of destroyed or abruptly ended civilizations; the detection of signals that stop shortly after they begin."
+would_weaken = "A detected civilization that has been loud for a very long time without harm; a thorough search of the solar system, especially the stable points where probes might wait, finding nothing; many more decades of Earth's own leakage with no consequence."
 related = ["dark-forest", "self-destruction", "great-filter-ahead", "they-are-already-here", "zoo-hypothesis"]
 
-notes = "Checked 2026-10-16. Borne out: Saberhagen's first Berserker story is 'Fortress Ship', If magazine, January 1963, later retitled 'Without a Thought' (Science Fiction Encyclopedia, https://sf-encyclopedia.com/entry/Saberhagen_fred; Wikipedia, https://en.wikipedia.org/wiki/Berserker_(novel_series)). Tipler's paper is 'Extraterrestrial Intelligent Beings do not Exist', Quarterly Journal of the Royal Astronomical Society 21, 267-281 (1980), checked against the journal's scanned pages (https://articles.adsabs.harvard.edu/pdf/1980QJRAS..21..267T). Brin's paper (Quarterly Journal of the Royal Astronomical Society 24, 283-309, 1983; https://articles.adsabs.harvard.edu/pdf/1983QJRAS..24..283B) does use the phrase 'the Deadly Probes Scenario' and concludes that 'Deadly Probes' and 'Ecological Holocaust' are the only hypotheses it finds wholly consistent with observation and with the assumption that many civilisations arise. Corrected: the record said Brin gave the idea its first scientific treatment and that Brin called it the deadly probes scenario; Brin himself uses the name as an existing one and credits Saberhagen and Gregory Benford, so the 'proposed by' line and the body now say so, and the body says Brin counted it as one of two such explanations rather than one of a few."
+notes = "Checked 2026-10-16. Borne out: Saberhagen's first Berserker story is 'Fortress Ship', If magazine, January 1963, later retitled 'Without a Thought' (Science Fiction Encyclopedia, https://sf-encyclopedia.com/entry/Saberhagen_fred; Wikipedia, https://en.wikipedia.org/wiki/Berserker_(novel_series)). Tipler's paper is 'Extraterrestrial Intelligent Beings do not Exist', Quarterly Journal of the Royal Astronomical Society 21, 267-281 (1980), checked against the journal's scanned pages (https://articles.adsabs.harvard.edu/pdf/1980QJRAS..21..267T). Brin's paper (Quarterly Journal of the Royal Astronomical Society 24, 283-309, 1983; https://articles.adsabs.harvard.edu/pdf/1983QJRAS..24..283B) does use the phrase 'the Deadly Probes Scenario' and concludes that 'Deadly Probes' and 'Ecological Holocaust' are the only hypotheses it finds wholly consistent with observation and with the assumption that many civilizations arise. Corrected: the record said Brin gave the idea its first scientific treatment and that Brin called it the deadly probes scenario; Brin himself uses the name as an existing one and credits Saberhagen and Gregory Benford, so the 'proposed by' line and the body now say so, and the body says Brin counted it as one of two such explanations rather than one of a few."
 
 [[bears_on]]
 factor = "lifetime"

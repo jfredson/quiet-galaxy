@@ -9,18 +9,18 @@ proposed_by = "Michael Lachmann, Mark Newman and Cristopher Moore"
 proposed_in = 1999
 proposed_source = "'The physical limits of communication, or why any sufficiently advanced technology is indistinguishable from noise', first posted as arXiv:cond-mat/9907500 on 1999-07-30; American Journal of Physics 72, 1290–1293 (2004)"
 summary = """
-The searches assume that a signal from another civilisation will look like a signal: a
+The searches assume that a signal from another civilization will look like a signal: a
 narrow tone, a regular pulse, something no natural process makes. But a radio or light
 message that is packed as efficiently as physics allows looks, to anyone who does not
 know the code, like the natural glow of a warm object. A strong one could still be picked
-up, but it would look like a natural source rather than a made one, and a civilisation
+up, but it would look like a natural source rather than a made one, and a civilization
 that cared about efficiency would send that. The same paper finds an important limit: if
 the message is carried only by the timing, energy or polarisation of the light and not by
 its direction, or is broadcast without knowing where the receiver is, the most efficient
 format looks different from natural glow and is easy to tell apart. Others may communicate with
 lasers, with particles that pass through planets, or with methods nobody has thought of.
 On this view the galaxy may be full of conversation, and our radio telescopes are tuned
-to a kind of signal that only a very young civilisation would ever send."""
+to a kind of signal that only a very young civilization would ever send."""
 body = """
 Three physicists made the sharpest version of the argument, posted in 1999 and published
 in 2004, starting from a result in the theory of information: a stream of messages packed
@@ -34,7 +34,7 @@ the format, such a message cannot be told apart from that natural glow, because 
 pattern that would give it away is a sign that the encoding was not the best possible.
 That does not make the message invisible. A strong transmission would still be seen as a
 source of radiation, but it would look like a warm natural object and not like a
-transmitter. A civilisation sending information to itself across space, between colonies
+transmitter. A civilization sending information to itself across space, between colonies
 or probes, would use the best encoding it had, and the searches, which look for
 artificial regularity, would find none in its traffic.
 
@@ -53,36 +53,36 @@ they show a limit and say they have not shown how to reach it.
 The broader point predates the paper and has many forms. Earth's own radio leakage is
 falling as broadcasting moves to cables, satellites and tightly aimed beams, and the loud
 era of television transmitters that could be heard at a distance lasted a few decades;
-a civilisation a century ahead of us may emit almost nothing by accident. Deliberate
+a civilization a century ahead of us may emit almost nothing by accident. Deliberate
 messages might be sent by laser, which is harder to intercept and easier to aim, and
-searches for brief laser flashes are now part of the programme. Still more exotic
+searches for brief laser flashes are now part of the program. Still more exotic
 proposals involve streams of neutrinos, particles that pass through whole planets, or
 patterns imposed on natural sources. A search tuned to one kind of signal is blind to
 the rest.
 
 The bearing on the Drake Equation is on the last-but-one factor, the share of intelligent
-civilisations that are detectable, but in an unusual sense: the explanation says the
-civilisations are out there and transmitting, and it is our definition of "detectable"
-that is at fault. For the catalogue the factor is left unchanged, and the silence is put
+civilizations that are detectable, but in an unusual sense: the explanation says the
+civilizations are out there and transmitting, and it is our definition of "detectable"
+that is at fault. For the catalog the factor is left unchanged, and the silence is put
 down to the design of the search.
 
-The main objection is that the argument applies to a civilisation's private traffic, not
-to anything it might send on purpose to be found. A civilisation that wanted to be heard
+The main objection is that the argument applies to a civilization's private traffic, not
+to anything it might send on purpose to be found. A civilization that wanted to be heard
 would send a signal that was obviously artificial precisely because an efficient one is
 not, and the searches are designed for that case. The paper does not
 discuss deliberate beacons. A second objection is that waste heat cannot be encoded away:
-whatever a civilisation does with its signals, its industry warms its surroundings, and
+whatever a civilization does with its signals, its industry warms its surroundings, and
 searches for that warmth have covered about a hundred thousand galaxies, and the
 largest (Griffith and others, 2015) found none turning more than 85% of its starlight into
 heat. The reply is that those searches also rest on assumptions about what
-an advanced civilisation does with energy, and themselves rest on one kind of
+an advanced civilization does with energy, and themselves rest on one kind of
 signal."""
 standing = "The core result, that the most efficient radio or light message looks like the glow of a warm object to anyone without the code, follows from accepted physics and has influenced how searches are designed, though the paper itself finds that it holds only for an aimed message whose receiver can read the direction of the light. As an explanation of the silence it is considered partial, since it does not account for the absence of deliberate beacons or of waste heat."
 would_strengthen = "A detected signal found by a new method after decades of radio searching, showing the old methods were blind; evidence that Earth's own leakage has fallen to undetectable levels, which would confirm the loud phase is brief; a demonstration that a working transmitter can come close to the paper's limit and send a message that passes for natural glow; a demonstration that efficient communication can also hide its waste heat."
-would_weaken = "A detection by the standard radio or laser methods; evidence that advanced civilisations would have strong reasons to send recognisable beacons; surveys of waste heat around many stars and galaxies finding none, which would suggest nobody is out there to encode anything; a showing that most traffic between stars would have to be broadcast, or carried only by the timing and energy of the light, the cases in which the paper finds the most efficient format easy to tell from natural glow."
+would_weaken = "A detection by the standard radio or laser methods; evidence that advanced civilizations would have strong reasons to send recognizable beacons; surveys of waste heat around many stars and galaxies finding none, which would suggest nobody is out there to encode anything; a showing that most traffic between stars would have to be broadcast, or carried only by the timing and energy of the light, the cases in which the paper finds the most efficient format easy to tell from natural glow."
 related = ["not-looked-long-enough", "shouting-is-costly", "everyone-listens-nobody-transmits", "they-became-machines"]
 
-notes = "Corrected 2026-10-16. (1) The title was given as 'why any sufficiently advanced communication is indistinguishable from noise'; the printed title ends 'technology', not 'communication' (American Journal of Physics 72(10), 1290-1293 (2004), https://pubs.aip.org/ajp/article/72/10/1290/1044411/The-physical-limits-of-communication-or-Why-any; volume and pages confirmed there and at https://arxiv.org/abs/cond-mat/9907500). (2) proposed_in was 2004, the year of the journal; the authors first posted the paper on 1999-07-30 (arXiv:cond-mat/9907500), so the year is now 1999, following the rule of first documented appearance. This is a judgment call; 2004 is the alternative. (3) The body said the authors 'accepted' that deliberate beacons would be recognisable and that overhearing is probably vain; the paper (read as the arXiv version) says nothing about beacons and calls its result a thought experiment, so those sentences were rewritten. (4) The body said waste-heat searches covered 'tens of thousands of galaxies'; the Ĝ survey covered about 100,000 galaxies and found none turning more than 85% of its starlight into mid-infrared heat (Griffith and others, Astrophysical Journal Supplement 217, 25 (2015), https://arxiv.org/abs/1504.03418). Corrected 2026-12-11, after a reader pointed out that a message disguised as noise could still be detected and stand apart from the background. The paper was read again in full (the arXiv version, https://arxiv.org/abs/cond-mat/9907500). (1) The summary said an efficiently packed message 'looks exactly like random static' and the body said its traffic would be 'indistinguishable from the natural background'. The paper's result is narrower: the most efficient radio or light message looks like black-body radiation, the glow of a warm object, at a temperature set by the power used, to a receiver who does not know the format. A strong transmission could still be detected as a source; it would not look made. The summary, the body, the name, the standing and both lists of tests now say that. (2) The record left out the paper's own limit: if the message is not carried by the direction of the light, only by its timing, energy or polarisation, or is broadcast without knowing where the receiver is, the most efficient format has the one-dimensional form of black-body radiation, which the abstract says is easily distinguished from the natural, three-dimensional case. The body now has a paragraph on it. (3) The body's last sentence called waste-heat searches 'a bet on one kind of signal'; it now says they 'rest on one kind of signal'."
+notes = "Corrected 2026-10-16. (1) The title was given as 'why any sufficiently advanced communication is indistinguishable from noise'; the printed title ends 'technology', not 'communication' (American Journal of Physics 72(10), 1290-1293 (2004), https://pubs.aip.org/ajp/article/72/10/1290/1044411/The-physical-limits-of-communication-or-Why-any; volume and pages confirmed there and at https://arxiv.org/abs/cond-mat/9907500). (2) proposed_in was 2004, the year of the journal; the authors first posted the paper on 1999-07-30 (arXiv:cond-mat/9907500), so the year is now 1999, following the rule of first documented appearance. This is a judgment call; 2004 is the alternative. (3) The body said the authors 'accepted' that deliberate beacons would be recognizable and that overhearing is probably vain; the paper (read as the arXiv version) says nothing about beacons and calls its result a thought experiment, so those sentences were rewritten. (4) The body said waste-heat searches covered 'tens of thousands of galaxies'; the Ĝ survey covered about 100,000 galaxies and found none turning more than 85% of its starlight into mid-infrared heat (Griffith and others, Astrophysical Journal Supplement 217, 25 (2015), https://arxiv.org/abs/1504.03418). Corrected 2026-12-11, after a reader pointed out that a message disguised as noise could still be detected and stand apart from the background. The paper was read again in full (the arXiv version, https://arxiv.org/abs/cond-mat/9907500). (1) The summary said an efficiently packed message 'looks exactly like random static' and the body said its traffic would be 'indistinguishable from the natural background'. The paper's result is narrower: the most efficient radio or light message looks like black-body radiation, the glow of a warm object, at a temperature set by the power used, to a receiver who does not know the format. A strong transmission could still be detected as a source; it would not look made. The summary, the body, the name, the standing and both lists of tests now say that. (2) The record left out the paper's own limit: if the message is not carried by the direction of the light, only by its timing, energy or polarisation, or is broadcast without knowing where the receiver is, the most efficient format has the one-dimensional form of black-body radiation, which the abstract says is easily distinguished from the natural, three-dimensional case. The body now has a paragraph on it. (3) The body's last sentence called waste-heat searches 'a bet on one kind of signal'; it now says they 'rest on one kind of signal'."
 
 
 [[bears_on]]

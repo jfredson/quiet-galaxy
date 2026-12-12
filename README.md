@@ -2,11 +2,11 @@
 
 Where is everybody? The galaxy is old enough and big enough that, on most ways of counting, someone else should have shown up by now. Nobody has. The puzzle has a name, the Fermi Paradox, after the physicist Enrico Fermi, who asked the question over lunch in 1950.
 
-The Quiet Galaxy (thequietgalaxy.com; whereareallthealiens.com forwards to it) is a public explainer and tracker for that question. It does for the empty sky what The Belt Equation does for a settled solar system: it takes a question people file under science fiction and breaks it into factors anyone can argue about, with a number at the top that is computed from the pieces and never chosen by hand. It also keeps a catalogue of every serious explanation for the silence, each on its own page at a stable address, so that any of them can be linked to from a conversation online.
+The Quiet Galaxy (thequietgalaxy.com; whereareallthealiens.com forwards to it) is a public explainer and tracker for that question. It does for the empty sky what The Belt Equation does for a settled solar system: it takes a question people file under science fiction and breaks it into factors anyone can argue about, with a number at the top that is computed from the pieces and never chosen by hand. It also keeps a catalog of every serious explanation for the silence, each on its own page at a stable address, so that any of them can be linked to from a conversation online.
 
 ## The equation
 
-The pieces already have a famous form, the Drake Equation, written by the astronomer Frank Drake in 1961 to organise the first meeting on searching for other civilisations. It multiplies seven quantities to get N, the number of civilisations in our galaxy that could be detected right now:
+The pieces already have a famous form, the Drake Equation, written by the astronomer Frank Drake in 1961 to organize the first meeting on searching for other civilizations. It multiplies seven quantities to get N, the number of civilizations in our galaxy that could be detected right now:
 
     N = R* × fp × ne × fl × fi × fc × L
 
@@ -26,7 +26,7 @@ The honest answer to most of these is "somewhere between this and that, across m
 
 Three numbers come out of that spread and go on the home page:
 
-1. The middle estimate of how many detectable civilisations are in the galaxy right now.
+1. The middle estimate of how many detectable civilizations are in the galaxy right now.
 2. The chance we are the only one in the galaxy.
 3. The chance we are the only one in the observable universe.
 
@@ -46,7 +46,7 @@ The data is the project. Five record types (four at the kickoff, the fifth added
 4. **The publications log** (`data/papers/`). An append-only, dated list of the scientific papers and discoveries that bear on the calculation, from the founding papers of the 1960s to the latest exoplanet results. Each entry says which factor or explanation it bears on and whether it moved a range. Seventy-six entries on 2026-10-17.
 5. **The weekly readings** (`data/readings/`, added 2026-10-16). Once a week a scheduled session reads every factor and explanation against what was published, logs what bears on them, and writes one record per run: what it searched, what it found, and a verdict for each record. The procedure, the four verdicts and the limits on what a reading may do are in `docs/weekly-reading.md`.
 
-The links between the records are what make the site useful: a factor page lists the papers behind its range and the explanations that lean on it; an explanation page lists the papers for and against it and the books and films that dramatise it; a library entry points back at the explanation it illustrates; a reading names the records it read. The record layout and the rules the validator enforces are in `docs/record-schema.md`.
+The links between the records are what make the site useful: a factor page lists the papers behind its range and the explanations that lean on it; an explanation page lists the papers for and against it and the books and films that dramatize it; a library entry points back at the explanation it illustrates; a reading names the records it read. The record layout and the rules the validator enforces are in `docs/record-schema.md`.
 
 ## Layout
 
@@ -60,7 +60,7 @@ The links between the records are what make the site useful: a factor page lists
 
 As of 2026-10-17. Created 2026-10-16, when John ruled the name; the record schema, the validator and the full first set of records were written the same day, and the full site went live at thequietgalaxy.com that evening, two days ahead of the weekend the kickoff planned for.
 
-- **The headline**, computed 2026-10-17 (200,000 runs, seed 1961): a middle estimate of **0.021** detectable civilisations in the galaxy, a **58.0%** chance we are alone in the galaxy, and a **39.5%** chance we are alone in the observable universe. Every one of the seven ranges is marked **reviewed**: the outside-model review of the ranges ran on 2026-10-17 and John ruled on its twenty items the same day, moving one range (the top of how many stars are born each year, from 10 to 20). The rulings and what they changed are in `docs/reviews/2026-10-17-rulings.md` and the changelog.
+- **The headline**, computed 2026-10-17 (200,000 runs, seed 1961): a middle estimate of **0.021** detectable civilizations in the galaxy, a **58.0%** chance we are alone in the galaxy, and a **39.5%** chance we are alone in the observable universe. Every one of the seven ranges is marked **reviewed**: the outside-model review of the ranges ran on 2026-10-17 and John ruled on its twenty items the same day, moving one range (the top of how many stars are born each year, from 10 to 20). The rulings and what they changed are in `docs/reviews/2026-10-17-rulings.md` and the changelog.
 - **The records**: seven factors with 42 published estimates, 32 explanations, 36 library entries, 76 publications in the log, and one weekly reading (2026-10-16, run by hand).
 - **The site** wears its own skin, Hush (a cold, near-empty sky: blue-black, cold white, a pale ice-blue, a dozen still stars and no glow; dark by default), ruled by John 2026-10-16, with the Ripples backdrop (hairline rings from the top corner behind the stars) added 2026-10-17. It serves the headline file at `/data/headline.json` and a sitemap at `/sitemap.xml`.
 - **The weekly reading** is a scheduled cloud session on Saturdays at 19:00 Pacific, first due 2026-10-17; it reads every factor and explanation against what was published that week, logs what bears on them, moves a range only within a cap, reruns the headline and commits to main. Its cap and schedule are proposed, not yet ruled (`docs/weekly-reading.md`).
@@ -68,9 +68,9 @@ As of 2026-10-17. Created 2026-10-16, when John ruled the name; the record schem
 
 Every change since, with its date and reason, is in `CHANGELOG.md`.
 
-## Licences
+## Licenses
 
-The records and every other data file are under Creative Commons Attribution 4.0 (`LICENSE-DATA`): reuse them freely, with credit. The scripts and the site's code are under the MIT licence (`LICENSE`); its text and data are under CC BY 4.0 (`LICENSE-DATA`). Both from the first commit, as the Sentient Horizons design standard asks.
+The records and every other data file are under Creative Commons Attribution 4.0 (`LICENSE-DATA`): reuse them freely, with credit. The scripts and the site's code are under the MIT license (`LICENSE`); its text and data are under CC BY 4.0 (`LICENSE-DATA`). Both from the first commit, as the Sentient Horizons design standard asks.
 
 When you reuse the data or the text, please credit it as: *The Quiet Galaxy*, by John Andrew Fredrickson, a Sentient Horizons project, https://thequietgalaxy.com/
 

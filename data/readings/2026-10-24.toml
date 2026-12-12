@@ -18,7 +18,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs:%22star+formation+rate%22+AND+abs:%22Milky+Way%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "Milky Way current star formation rate new estimate October 2026",
 ]
-found = "The arXiv listing sorted by date returned nothing on the Milky Way's own present star-formation rate in the window; its newest hits (2026-10-15, a clump framework for star formation, and 2026-10-19, the DARWIN galaxy simulations) are not measurements of it. Web search came back only with the Herschel result of 2.0 plus or minus 0.7 solar masses a year (2022) and the aluminium-26 estimate of 4 to 8 a year, both older and inside one to twenty stars a year."
+found = "The arXiv listing sorted by date returned nothing on the Milky Way's own present star-formation rate in the window; its newest hits (2026-10-15, a clump framework for star formation, and 2026-10-19, the DARWIN galaxy simulations) are not measurements of it. Web search came back only with the Herschel result of 2.0 plus or minus 0.7 solar masses a year (2022) and the aluminum-26 estimate of 4 to 8 a year, both older and inside one to twenty stars a year."
 
 [[item]]
 record = "planets"
@@ -65,7 +65,7 @@ queries = [
   "https://export.arxiv.org/api/query?sortBy=submittedDate&sortOrder=descending&max_results=12&search_query=abs:technosignature+OR+abs:%22Dyson+sphere%22+OR+abs:SETI",
   "Breakthrough Listen SETI results technosignature limits new paper October 2026",
 ]
-found = "No argument putting a number on how often civilisations go quiet appeared; the listing's hits in the window are survey and pipeline papers, such as the Allen Telescope Array anti-solar-point campaign (Gerrard, 2026-10-05, arXiv 2610.07065, opened), which reports partial coverage (about 12% of planned coordinates) and no confirmed signal, and is a SETI Institute survey rather than a Breakthrough Listen limit. Web search returned only Breakthrough Listen papers from 2019 to 2023."
+found = "No argument putting a number on how often civilizations go quiet appeared; the listing's hits in the window are survey and pipeline papers, such as the Allen Telescope Array anti-solar-point campaign (Gerrard, 2026-10-05, arXiv 2610.07065, opened), which reports partial coverage (about 12% of planned coordinates) and no confirmed signal, and is a SETI Institute survey rather than a Breakthrough Listen limit. Web search returned only Breakthrough Listen papers from 2019 to 2023."
 
 [[item]]
 record = "lifetime"
@@ -74,7 +74,7 @@ queries = [
   "https://export.arxiv.org/api/query?sortBy=submittedDate&sortOrder=descending&max_results=12&search_query=abs:%22lifetime+of+technological+civili*%22+OR+abs:%22Drake+equation%22+OR+abs:%22Fermi+paradox%22",
   "how long do civilizations last estimate lifespan technological civilization study October 2026",
 ]
-found = "The newest listing hit, Romanovskaya (2026-10-21, arXiv 2610.29038, opened), proposes that artificial minds hide technosignatures as a solution to the Fermi paradox; it gives no number for how long civilisations last. Web search returned the Rahvar and Rouhani 2026 upper bound of about 5,000 years, already in the log, and Westby and Conselice (2020)."
+found = "The newest listing hit, Romanovskaya (2026-10-21, arXiv 2610.29038, opened), proposes that artificial minds hide technosignatures as a solution to the Fermi paradox; it gives no number for how long civilizations last. Web search returned the Rahvar and Rouhani 2026 upper bound of about 5,000 years, already in the log, and Westby and Conselice (2020)."
 
 [[item]]
 record = "complex-cells-are-rare"
@@ -156,7 +156,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs:%22hard+steps%22+OR+abs:%22grabby%22&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "grabby aliens why are we early hard steps model new paper October 2026",
 ]
-found = "No hard-steps or grabby-civilisation paper was submitted to arXiv from 2026-10-07 on. The web search returned only Hanson's 2021 grabby-aliens papers (arXiv 2102.01522)."
+found = "No hard-steps or grabby-civilization paper was submitted to arXiv from 2026-10-07 on. The web search returned only Hanson's 2021 grabby-aliens papers (arXiv 2102.01522)."
 
 [[item]]
 record = "berserkers"
@@ -165,7 +165,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=all:%22berserker%22+OR+all:%22von+Neumann+probe%22&sortBy=submittedDate&sortOrder=descending&max_results=8",
   "self-replicating probes Fermi paradox new study October 2026",
 ]
-found = "The arXiv listing's newest probe paper is 'The Cosmological Hart-Tipler Conjecture' (arXiv 2606.04044, 2026-06-02), four months before the window, and it is not in the log; nothing in the window names an artificial object, an ended civilisation or a signal that stopped. The web search returned only 2013 and earlier probe papers (slingshot exploration, probe predator-prey models)."
+found = "The arXiv listing's newest probe paper is 'The Cosmological Hart-Tipler Conjecture' (arXiv 2606.04044, 2026-06-02), four months before the window, and it is not in the log; nothing in the window names an artificial object, an ended civilization or a signal that stopped. The web search returned only 2013 and earlier probe papers (slingshot exploration, probe predator-prey models)."
 
 [[item]]
 record = "civilisations-burn-out"
@@ -184,7 +184,7 @@ queries = [
   "Great Filter new paper October 2026 life elsewhere solar system or ended civilization",
   "Jonathan Jiang JPL Great Filter study Oct. 23 Daily Beast",
 ]
-found = "A search extract suggested a JPL Great Filter study 'appearing online on Oct. 23', but the Daily Beast page, once opened, is by David Axe and dated 2022-11-11, so it is old news and not a result in the window. The newest arXiv listing match is 'The Great Filter hypothesis -- a new Great Filter?' (arXiv 2602.08188, 2026-02-09, title seen in the listing only), before the window; nothing found shows life elsewhere or an ended civilisation."
+found = "A search extract suggested a JPL Great Filter study 'appearing online on Oct. 23', but the Daily Beast page, once opened, is by David Axe and dated 2022-11-11, so it is old news and not a result in the window. The newest arXiv listing match is 'The Great Filter hypothesis -- a new Great Filter?' (arXiv 2602.08188, 2026-02-09, title seen in the listing only), before the window; nothing found shows life elsewhere or an ended civilization."
 
 [[item]]
 record = "natural-catastrophes"
@@ -195,7 +195,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs:%22mass+extinction%22+AND+abs:%22supernova%22&sortBy=submittedDate&sortOrder=descending&max_results=8",
   "nearby supernova gamma-ray burst rate mass extinction Earth new evidence October 2026",
 ]
-found = "No new rate of civilisation-ending events and no new link between an extinction and an astronomical cause came back for the window. The newest arXiv listing match is 'Gamma Ray Bursts Effects on Extinction and Survivability in the Galaxy' (arXiv 2603.18250, 2026-03-18, title only, not in the log), seven months before the window; the other two listing queries returned nothing in the past year, and the web search returned 2003 to 2024 coverage."
+found = "No new rate of civilization-ending events and no new link between an extinction and an astronomical cause came back for the window. The newest arXiv listing match is 'Gamma Ray Bursts Effects on Extinction and Survivability in the Galaxy' (arXiv 2603.18250, 2026-03-18, title only, not in the log), seven months before the window; the other two listing queries returned nothing in the past year, and the web search returned 2003 to 2024 coverage."
 
 [[item]]
 record = "self-destruction"
@@ -234,7 +234,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs:%22dark+forest%22&sortBy=submittedDate&sortOrder=descending&max_results=8",
   "civilization hiding emissions silence stable strategy interstellar attack model 2026",
 ]
-found = "The newest relevant arXiv item is 'First Attack, Final Offensive: The Dark Forest on an Open Roster' (arXiv 2609.12003, 2026-09-10, seen in the listing and a search extract only, not in the log), a month before the window, and by the extract's own account it estimates no quantities; nothing in the window shows a civilisation suppressing emissions or a cost model for attack."
+found = "The newest relevant arXiv item is 'First Attack, Final Offensive: The Dark Forest on an Open Roster' (arXiv 2609.12003, 2026-09-10, seen in the listing and a search extract only, not in the log), a month before the window, and by the extract's own account it estimates no quantities; nothing in the window shows a civilization suppressing emissions or a cost model for attack."
 
 [[item]]
 record = "everyone-listens-nobody-transmits"
@@ -243,7 +243,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs:%22SETI%22&sortBy=submittedDate&sortOrder=descending&max_results=8",
   "Earth radio leakage detectable from nearest stars analysis 2026",
 ]
-found = "The listing's SETI items in the window are survey and planning papers: 'Millimetre/Sub-Millimetre SETI ... ALMA2040' (arXiv 2610.22266, 2026-10-15) and 'Beyond the Beacon' (arXiv 2610.21645, 2026-10-15), plus the Allen Telescope Array anti-solar point survey (Gerrard and Sheikh, arXiv 2610.07065, 2026-10-05, abstract opened), none a detection by leakage or a count of our own detectability. The web search returned the 2023 Saide and Garrett mobile-tower leakage simulation and nothing from 2026."
+found = "The listing's SETI items in the window are survey and planning papers: 'Millimeter/Sub-Millimeter SETI ... ALMA2040' (arXiv 2610.22266, 2026-10-15) and 'Beyond the Beacon' (arXiv 2610.21645, 2026-10-15), plus the Allen Telescope Array anti-solar point survey (Gerrard and Sheikh, arXiv 2610.07065, 2026-10-05, abstract opened), none a detection by leakage or a count of our own detectability. The web search returned the 2023 Saide and Garrett mobile-tower leakage simulation and nothing from 2026."
 
 [[item]]
 record = "expansion-stalls"
@@ -271,7 +271,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=all:%22Fermi+paradox%22+AND+(all:virtual+OR+all:%22reward+hacking%22+OR+all:%22wireheading%22)&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Fermi paradox civilizations lose interest in expansion virtual worlds paper 2026",
 ]
-found = "Romanovskaya (arXiv 2026-10-21, 'Postbiological intelligence, interstellar colonization of cyberspaces and the Fermi Paradox') proposes that AI may colonise the cyberspaces of developed civilisations; it is a hypothesis, not evidence, and the web search found no 2026 paper on civilisations losing interest in expansion (newest hit was a 2024 paper). The arXiv listing for this wording returned only 2 entries, newest 2018-10-07."
+found = "Romanovskaya (arXiv 2026-10-21, 'Postbiological intelligence, interstellar colonization of cyberspaces and the Fermi Paradox') proposes that AI may colonize the cyberspaces of developed civilizations; it is a hypothesis, not evidence, and the web search found no 2026 paper on civilizations losing interest in expansion (newest hit was a 2024 paper). The arXiv listing for this wording returned only 2 entries, newest 2018-10-07."
 
 [[item]]
 record = "life-under-ice"
@@ -289,7 +289,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=all:technosignature+AND+(all:%22search%22+OR+all:%22radio%22+OR+all:%22laser%22)&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "SETI new search method technosignature detection announced October 2026",
 ]
-found = "Mason (arXiv 2026-10-15, 'Millimetre/Sub-Millimetre SETI ... ALMA2040') argues the millimetre sky is almost entirely unsearched and lists four ALMA searches; it is a plan, and a search extract of conference abstracts (EPSC 2026, IAC 2026-10-06) held only scheduled talks. No signal found by a new method."
+found = "Mason (arXiv 2026-10-15, 'Millimeter/Sub-Millimeter SETI ... ALMA2040') argues the millimeter sky is almost entirely unsearched and lists four ALMA searches; it is a plan, and a search extract of conference abstracts (EPSC 2026, IAC 2026-10-06) held only scheduled talks. No signal found by a new method."
 
 [[item]]
 record = "no-interest-in-contact"
@@ -298,7 +298,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=all:%22Fermi+paradox%22+AND+(all:%22space+exploration%22+OR+all:expansion+OR+all:%22contact%22)&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "why would aliens not contact us new study Fermi paradox October 2026",
 ]
-found = "The arXiv listing for this wording came back with nothing newer than 2026-06-11, and the web search returned only older coverage (a Corbet 'bored aliens' piece, Cornell 2016, 2019 Astronomical Journal study). No detected civilisation and nothing new on declining interest in space in the window."
+found = "The arXiv listing for this wording came back with nothing newer than 2026-06-11, and the web search returned only older coverage (a Corbet 'bored aliens' piece, Cornell 2016, 2019 Astronomical Journal study). No detected civilization and nothing new on declining interest in space in the window."
 
 [[item]]
 record = "not-looked-long-enough"
@@ -325,7 +325,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=(all:%22fast+radio%22+OR+all:%22narrowband%22+OR+all:%22transient%22)+AND+(all:technosignature+OR+all:SETI)&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "galactic plane survey brief repeating radio pulse artificial candidate technosignature 2026",
 ]
-found = "The newest listing entries were Mason (arXiv 2026-10-15) and Imran (arXiv 2026-10-15), neither reporting a brief artificial pulse or a count of low-duty-cycle sensitivity. The web search for plane surveys returned only older Breakthrough Listen work (pulse searches toward the galactic centre, undated by year)."
+found = "The newest listing entries were Mason (arXiv 2026-10-15) and Imran (arXiv 2026-10-15), neither reporting a brief artificial pulse or a count of low-duty-cycle sensitivity. The web search for plane surveys returned only older Breakthrough Listen work (pulse searches toward the galactic center, undated by year)."
 
 [[item]]
 record = "simulation"
@@ -352,7 +352,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=all:%22post-biological%22+OR+all:%22artificial+intelligence%22+AND+all:technosignature+OR+all:%22Dyson+sphere%22&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "AI machine civilizations waste heat infrared search cold computing Dyson sphere candidates 2026",
 ]
-found = "Romanovskaya (arXiv 2026-10-21) is the only listing hit in the window and is a hypothesis about AI inside civilisations' cyberspaces, with no detection. The web search returned Project Hephaistos III and IV (2026-07, JWST shows two candidates sit beside dusty background galaxies), before the window and already logged as Zackrisson 2026."
+found = "Romanovskaya (arXiv 2026-10-21) is the only listing hit in the window and is a hypothesis about AI inside civilizations' cyberspaces, with no detection. The web search returned Project Hephaistos III and IV (2026-07, JWST shows two candidates sit beside dusty background galaxies), before the window and already logged as Zackrisson 2026."
 
 [[item]]
 record = "transcension"

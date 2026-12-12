@@ -18,9 +18,9 @@ emission of less than 4 x 10^8 watts per hertz; fewer than 1.5 in 10,000 of the 
 single stars host a steady transmitter above 10^9 watts per hertz, and fewer than 2.3 in 100,000 of
 all stars outside the known natural emitters host one above about 1.1 x 10^10 watts per hertz. It
 is a survey limit on a kind of signal the narrow searches do not look for, not a count of how often
-civilisations stay quiet."""
+civilizations stay quiet."""
 factors = ["detectable"]
 explanations = ["not-looked-long-enough", "listening-the-wrong-way"]
 moved_range = false
 
-notes = "Logged by the weekly reading of 2026-11-28 (data/readings/2026-11-28.toml), which found it in arXiv's listing by date (submitted 2026-11-24) and read the abstract on arXiv's page; the full text was not read. It is a preprint: its venue is to be checked once a journal publishes it. It bounds the product of all seven pieces of the equation rather than the share of civilisations that are detectable on its own, so it is logged under that share and no range is argued for."
+notes = "Logged by the weekly reading of 2026-11-28 (data/readings/2026-11-28.toml), which found it in arXiv's listing by date (submitted 2026-11-24) and read the abstract on arXiv's page; the full text was not read. It is a preprint: its venue is to be checked once a journal publishes it. It bounds the product of all seven pieces of the equation rather than the share of civilizations that are detectable on its own, so it is logged under that share and no range is argued for."

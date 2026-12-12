@@ -27,10 +27,10 @@ queries = [
   "Milky Way star formation history Gaia study October 2026",
   "Quintana Wright 2025 MNRAS census OB stars within 1 kpc supernova rate Milky Way arXiv",
 ]
-found = "No new measurement of the galaxy's star-formation rate appeared in the window. Two measurements the record does not carry were found: Siegert and others (2023, from the gamma-ray glow of radioactive aluminium) give 4 to 8 solar masses a year, about 10 to 20 stars a year, above the range's top of 10; Quintana and others (2025, from a census of massive stars within a kiloparsec) give 0.67 solar masses a year, inside the range on its low side. Both are logged."
+found = "No new measurement of the galaxy's star-formation rate appeared in the window. Two measurements the record does not carry were found: Siegert and others (2023, from the gamma-ray glow of radioactive aluminum) give 4 to 8 solar masses a year, about 10 to 20 stars a year, above the range's top of 10; Quintana and others (2025, from a census of massive stars within a kiloparsec) give 0.67 solar masses a year, inside the range on its low side. Both are logged."
 sources = ["https://arxiv.org/abs/2301.10192", "https://arxiv.org/abs/2503.08286"]
 publications = ["siegert-2023", "quintana-2025"]
-for_john = "The reading would have raised the range's top from 10 to 20 stars a year on the 2023 aluminium-26 result, which is inside the cap of one tenfold step, but did not: the paper is from 2023, not this window, it is one method against several that agree on 1 to 4 stars a year, and the session that ran this reading was told not to edit the factor records while other sessions hold them. Your call whether the top rises to 20 (the 2018 paper's own range runs to 100), and whether the two measurements go into the record's estimate list."
+for_john = "The reading would have raised the range's top from 10 to 20 stars a year on the 2023 aluminum-26 result, which is inside the cap of one tenfold step, but did not: the paper is from 2023, not this window, it is one method against several that agree on 1 to 4 stars a year, and the session that ran this reading was told not to edit the factor records while other sessions hold them. Your call whether the top rises to 20 (the 2018 paper's own range runs to 100), and whether the two measurements go into the record's estimate list."
 
 [[item]]
 record = "planets"
@@ -53,7 +53,7 @@ queries = [
 reused = [
   "\"red dwarf planets atmosphere retention JWST 2026 result rocky worlds survey\" was first run for we-are-early: how often rocky planets round red dwarfs keep an atmosphere is the second half of this piece's test, and that search covers the JWST survey measuring it",
 ]
-found = "No new count of rocky planets in the habitable zone. On whether such planets keep an atmosphere: the JWST DREAMS team's four transits of TRAPPIST-1 e (Glidden and others, 2025-09-05) give no strong evidence for or against an atmosphere, with a bare rock and a nitrogen-rich atmosphere both fitting; the fifteen-transit follow-up has no published result as of 2026-10-16. A press claim (2026-07-09) that the JWST Rocky Worlds programme found GJ 3929 b airless is not on the programme's own site, which on 2026-07-10 still said the analysis was ongoing, so it is not counted. Logged: Glidden 2025."
+found = "No new count of rocky planets in the habitable zone. On whether such planets keep an atmosphere: the JWST DREAMS team's four transits of TRAPPIST-1 e (Glidden and others, 2025-09-05) give no strong evidence for or against an atmosphere, with a bare rock and a nitrogen-rich atmosphere both fitting; the fifteen-transit follow-up has no published result as of 2026-10-16. A press claim (2026-07-09) that the JWST Rocky Worlds program found GJ 3929 b airless is not on the program's own site, which on 2026-07-10 still said the analysis was ongoing, so it is not counted. Logged: Glidden 2025."
 sources = ["https://arxiv.org/abs/2509.05407", "https://rockyworlds.stsci.edu/"]
 publications = ["glidden-2025"]
 
@@ -97,7 +97,7 @@ queries = [
 reused = [
   "\"CatWISE AllWISE waste heat nearby galaxies upper limits technosignature 2026 arXiv\" was first run for listening-the-wrong-way: a survey bound on waste heat is a bound on technological signatures, which is this piece's test",
 ]
-found = "No detection. Four new bounds and follow-ups: Mason, Garrett and Siemion (2025-11-25) limit steady beacons of at least five times ten to the sixteen watts to fewer than about one in a hundred thousand stellar systems within 2.5 kiloparsecs, by counting every star that fell in the beam of a Breakthrough Listen survey; Huang, Tao and Zhang (2026-01) find no galaxy-scale waste heat in nearby galaxies, with at most about one in 6,500 able to host it; Korn and others (2026-07-28) find two of the seven Dyson-sphere candidates of 2024 are background galaxies and none confirmed; Garrett (2026-08-31) proposes a search for cold waste heat at submillimetre wavelengths. The bounds are on strong, steady transmitters, which the range's low end of 0.01 already allows to be rare, so the range stays."
+found = "No detection. Four new bounds and follow-ups: Mason, Garrett and Siemion (2025-11-25) limit steady beacons of at least five times ten to the sixteen watts to fewer than about one in a hundred thousand stellar systems within 2.5 kiloparsecs, by counting every star that fell in the beam of a Breakthrough Listen survey; Huang, Tao and Zhang (2026-01) find no galaxy-scale waste heat in nearby galaxies, with at most about one in 6,500 able to host it; Korn and others (2026-07-28) find two of the seven Dyson-sphere candidates of 2024 are background galaxies and none confirmed; Garrett (2026-08-31) proposes a search for cold waste heat at submillimeter wavelengths. The bounds are on strong, steady transmitters, which the range's low end of 0.01 already allows to be rare, so the range stays."
 sources = ["https://arxiv.org/abs/2511.20231", "https://arxiv.org/abs/2601.07297", "https://arxiv.org/abs/2607.25701", "https://arxiv.org/abs/2608.31153"]
 publications = ["mason-2025", "huang-2026", "korn-2026", "garrett-2026"]
 
@@ -108,7 +108,7 @@ queries = [
   "how long technological civilizations last Drake equation L new estimate 2026 paper",
   "civilisation lifetime existential risk estimate Fermi paradox study 2026",
 ]
-found = "Four published arguments with a number or a reinterpretation, none in the log: Rahvar and Rouhani (2026-02-24, accepted in MNRAS Letters) turn the silence into an upper bound of about 5,000 years if life and intelligence are common; Blanco, Haqq-Misra and Profitiliotis (2026-04-15) simulate collapse and recovery and find civilisations active for 38% to 100% of their span, so the piece is better read as time spent detectable; Garrett (2025-09-28) argues the detectable phase may last mere decades; Bertolami (2025-10-08) proposes replacing the piece with an energy-and-search term. The 5,000-year bound is conditional on the other pieces being large, so narrowing the range on it would count the silence twice; the range of 100 to 10 billion years stays."
+found = "Four published arguments with a number or a reinterpretation, none in the log: Rahvar and Rouhani (2026-02-24, accepted in MNRAS Letters) turn the silence into an upper bound of about 5,000 years if life and intelligence are common; Blanco, Haqq-Misra and Profitiliotis (2026-04-15) simulate collapse and recovery and find civilizations active for 38% to 100% of their span, so the piece is better read as time spent detectable; Garrett (2025-09-28) argues the detectable phase may last mere decades; Bertolami (2025-10-08) proposes replacing the piece with an energy-and-search term. The 5,000-year bound is conditional on the other pieces being large, so narrowing the range on it would count the silence twice; the range of 100 to 10 billion years stays."
 sources = ["https://arxiv.org/abs/2602.22252", "https://arxiv.org/abs/2604.13774", "https://arxiv.org/abs/2509.23632", "https://arxiv.org/abs/2511.11582"]
 publications = ["rahvar-2026", "blanco-2026", "garrett-2025", "bertolami-2025"]
 
@@ -136,7 +136,7 @@ queries = [
 reused = [
   "\"Great Filter paper 2026 arXiv Fermi paradox\" was first run for great-filter-ahead: the same Great Filter papers argue whether the improbable step is past or future, which is this explanation's claim",
 ]
-found = "Mills and others (Science Advances, 2025-02-14) argue the hard-steps reading of Earth's history is unnecessary, which weakens the case that a filter lies behind us; Wilman, Nicholson and Haqq-Misra (2026-01-20) summarise the symposium debate on past versus future filter without new evidence. Against that, the Mars potential biosignature and the Enceladus organics (read under the chance life starts) would, if confirmed as life, push the filter forward. Both papers logged; nothing settled."
+found = "Mills and others (Science Advances, 2025-02-14) argue the hard-steps reading of Earth's history is unnecessary, which weakens the case that a filter lies behind us; Wilman, Nicholson and Haqq-Misra (2026-01-20) summarize the symposium debate on past versus future filter without new evidence. Against that, the Mars potential biosignature and the Enceladus organics (read under the chance life starts) would, if confirmed as life, push the filter forward. Both papers logged; nothing settled."
 sources = ["https://doi.org/10.1126/sciadv.ads5698", "https://doi.org/10.1017/s1743921324001352"]
 publications = ["mills-2025", "wilman-2026"]
 
@@ -158,7 +158,7 @@ queries = [
   "\"Dissolving the Fermi paradox\" critique lower bound origin of life 2026",
   "Drake equation Bayesian uncertainty new paper 2026 arXiv",
 ]
-found = "Two arguments about the lower ends of the ranges: Baak and Snoek (2026-03-02) treat humanity as one count and derive that at least 0.051 communicating civilisations in the observable universe is allowed at 95% confidence, making solitude in the observable universe disfavoured at 97.6%, while for the galaxy the bound says almost nothing; Bertolami (2025-10-08) proposes replacing the lifetime term. Neither moves the origin-of-life range's low end up or down. Logged both."
+found = "Two arguments about the lower ends of the ranges: Baak and Snoek (2026-03-02) treat humanity as one count and derive that at least 0.051 communicating civilizations in the observable universe is allowed at 95% confidence, making solitude in the observable universe disfavored at 97.6%, while for the galaxy the bound says almost nothing; Bertolami (2025-10-08) proposes replacing the lifetime term. Neither moves the origin-of-life range's low end up or down. Logged both."
 sources = ["https://arxiv.org/abs/2603.02372", "https://arxiv.org/abs/2511.11582"]
 publications = ["baak-2026", "bertolami-2025"]
 
@@ -219,7 +219,7 @@ queries = [
   "grabby aliens Hanson model 2026 update paper",
   "red dwarf planets atmosphere retention JWST 2026 result rocky worlds survey",
 ]
-found = "No update to the grabby-aliens model. On red dwarf planets holding atmospheres, the strengthening test: TRAPPIST-1 e is unresolved (Glidden and others, 2025-09-05) and the Rocky Worlds programme's GJ 3929 b result is unpublished on its own site. Against the hard-steps picture the explanation leans on, Mills and others (2025-02-14) argue the steps were not hard. Both logged."
+found = "No update to the grabby-aliens model. On red dwarf planets holding atmospheres, the strengthening test: TRAPPIST-1 e is unresolved (Glidden and others, 2025-09-05) and the Rocky Worlds program's GJ 3929 b result is unpublished on its own site. Against the hard-steps picture the explanation leans on, Mills and others (2025-02-14) argue the steps were not hard. Both logged."
 sources = ["https://arxiv.org/abs/2509.05407", "https://doi.org/10.1126/sciadv.ads5698"]
 publications = ["glidden-2025", "mills-2025"]
 
@@ -243,7 +243,7 @@ queries = [
   "civilization planet feedback model collapse sustainability astrobiology paper 2026",
   "atmospheric technosignature industrial pollution exoplanet search 2026",
 ]
-found = "Blanco, Haqq-Misra and Profitiliotis (2026-04-15) simulate an Earth-born civilisation collapsing and recovering over a thousand years and find the rate of resource depletion the most influential lever, with a civilisation technologically active for as little as 38% of its span: a model of the coupled civilisation-and-planet kind the test names, though it finds intermittent activity rather than final collapse to be the usual outcome. No atmosphere bearing the traces of industry has been found; the instruments that could see one are still being planned. Logged."
+found = "Blanco, Haqq-Misra and Profitiliotis (2026-04-15) simulate an Earth-born civilization collapsing and recovering over a thousand years and find the rate of resource depletion the most influential lever, with a civilization technologically active for as little as 38% of its span: a model of the coupled civilization-and-planet kind the test names, though it finds intermittent activity rather than final collapse to be the usual outcome. No atmosphere bearing the traces of industry has been found; the instruments that could see one are still being planned. Logged."
 sources = ["https://arxiv.org/abs/2604.13774"]
 publications = ["blanco-2026"]
 
@@ -254,7 +254,7 @@ queries = [
   "Great Filter paper 2026 arXiv Fermi paradox",
   "artificial intelligence Great Filter Fermi paradox paper 2026",
 ]
-found = "Wilman, Nicholson and Haqq-Misra (2026-01-20) summarise the symposium debate on whether the filter is past or future, with no new evidence, and is logged. A preprint by Dougan (2026-02-09) proposes falling birth rates as a new filter, with an argument and no evidence, and is not logged. No signs of civilisations that existed and ended; the Mars and Enceladus results (read under the chance life starts) would strengthen this explanation only if confirmed as life."
+found = "Wilman, Nicholson and Haqq-Misra (2026-01-20) summarize the symposium debate on whether the filter is past or future, with no new evidence, and is logged. A preprint by Dougan (2026-02-09) proposes falling birth rates as a new filter, with an argument and no evidence, and is not logged. No signs of civilizations that existed and ended; the Mars and Enceladus results (read under the chance life starts) would strengthen this explanation only if confirmed as life."
 sources = ["https://doi.org/10.1017/s1743921324001352", "https://arxiv.org/abs/2602.08188"]
 publications = ["wilman-2026"]
 
@@ -269,7 +269,7 @@ queries = [
 reused = [
   "\"supernova mass extinction Earth evidence study 2026\" was first run for hostile-galaxy: geological evidence linking an extinction to a nearby exploding star is this explanation's test as well",
 ]
-found = "No new estimate of how often civilisation-ending events strike a typical planet. Quintana, Wright and Martínez García (2025-03-11) find the nearby supernova rate matches the rate of Earth's unexplained extinctions, and Finke and Razzaque (2024-07-22) raise the possible rate of extinction-level gamma-ray bursts; both logged. On the weakening side, the 2022 DART impact remains the one demonstration of deflection, with China's first test planned before 2030."
+found = "No new estimate of how often civilization-ending events strike a typical planet. Quintana, Wright and Martínez García (2025-03-11) find the nearby supernova rate matches the rate of Earth's unexplained extinctions, and Finke and Razzaque (2024-07-22) raise the possible rate of extinction-level gamma-ray bursts; both logged. On the weakening side, the 2022 DART impact remains the one demonstration of deflection, with China's first test planned before 2030."
 sources = ["https://arxiv.org/abs/2503.08286", "https://arxiv.org/abs/2407.15940"]
 publications = ["quintana-2025", "finke-2024"]
 
@@ -280,7 +280,7 @@ queries = [
   "Doomsday Clock 2026 setting nuclear risk",
   "civilisation self-destruction Fermi paradox paper 2026 nuclear biological",
 ]
-found = "No paper in the window with evidence of a civilisation that ended, and no demonstration about a technology that is both cheap and hard to control. The Doomsday Clock was set to 85 seconds to midnight on 2026-01-27, the closest ever, citing the lapse of the last US-Russia arms treaty; it is a judgment, not a record, and is noted here only."
+found = "No paper in the window with evidence of a civilization that ended, and no demonstration about a technology that is both cheap and hard to control. The Doomsday Clock was set to 85 seconds to midnight on 2026-01-27, the closest ever, citing the lapse of the last US-Russia arms treaty; it is a judgment, not a record, and is noted here only."
 
 [[item]]
 record = "ships-in-the-night"
@@ -290,9 +290,9 @@ queries = [
   "how long technological civilizations last Drake equation L new estimate 2026 paper",
 ]
 reused = [
-  "\"how long technological civilizations last Drake equation L new estimate 2026 paper\" was first run for lifetime: a well-founded argument that civilisations stop being detectable within thousands of years is this explanation's test, and that search found the 2026 papers making it",
+  "\"how long technological civilizations last Drake equation L new estimate 2026 paper\" was first run for lifetime: a well-founded argument that civilizations stop being detectable within thousands of years is this explanation's test, and that search found the 2026 papers making it",
 ]
-found = "Three arguments toward the explanation: Rahvar and Rouhani (2026-02-24) bound the lifetime at about 5,000 years if civilisations are common; Garrett (2025-09-28) argues the detectable phase may be mere decades; Blanco and others (2026-04-15) find civilisations detectable for only part of their span. No signal or trace that has already stopped has been found. Logged."
+found = "Three arguments toward the explanation: Rahvar and Rouhani (2026-02-24) bound the lifetime at about 5,000 years if civilizations are common; Garrett (2025-09-28) argues the detectable phase may be mere decades; Blanco and others (2026-04-15) find civilizations detectable for only part of their span. No signal or trace that has already stopped has been found. Logged."
 sources = ["https://arxiv.org/abs/2602.22252", "https://arxiv.org/abs/2509.23632", "https://arxiv.org/abs/2604.13774"]
 publications = ["rahvar-2026", "garrett-2025", "blanco-2026"]
 
@@ -303,7 +303,7 @@ queries = [
   "aestivation hypothesis advanced civilisations paper 2026",
   "dormant civilisation artificial structures search universe cooling paper 2026",
 ]
-found = "No evidence of suppressed stellar death or dormant structures. Garrett (2026-08-31) works out what the waste heat of a civilisation computing in the cold would look like and proposes a submillimetre search for it, noting that such civilisations may instead be asleep; that is the first concrete observational test near this explanation since the 2017 paper. Logged."
+found = "No evidence of suppressed stellar death or dormant structures. Garrett (2026-08-31) works out what the waste heat of a civilization computing in the cold would look like and proposes a submillimeter search for it, noting that such civilizations may instead be asleep; that is the first concrete observational test near this explanation since the 2017 paper. Logged."
 sources = ["https://arxiv.org/abs/2608.31153"]
 publications = ["garrett-2026"]
 
@@ -314,7 +314,7 @@ queries = [
   "dark forest hypothesis game theory paper 2026 interstellar silence",
   "can a civilisation hide its waste heat technosignature thermodynamics study 2026",
 ]
-found = "No detected civilisation either way. Reiss and Feng (Acta Astronautica, 2026) argue that fast ships are so vulnerable in transit that the dark forest's caution has a physical basis; Garrett (2026-08-31) argues cold waste heat would be conspicuous, not hidden, which cuts against the hiding the explanation needs. No peer-reviewed game-theory treatment appeared; two unreviewed preprints propose cooperative equilibria instead. Logged the two papers."
+found = "No detected civilization either way. Reiss and Feng (Acta Astronautica, 2026) argue that fast ships are so vulnerable in transit that the dark forest's caution has a physical basis; Garrett (2026-08-31) argues cold waste heat would be conspicuous, not hidden, which cuts against the hiding the explanation needs. No peer-reviewed game-theory treatment appeared; two unreviewed preprints propose cooperative equilibria instead. Logged the two papers."
 sources = ["https://arxiv.org/abs/2510.00377", "https://arxiv.org/abs/2608.31153"]
 publications = ["reiss-2025", "garrett-2026"]
 
@@ -334,7 +334,7 @@ queries = [
   "galactic settlement simulation percolation voids stellar motion 2026 paper",
   "galactic settlement front simulation interstellar expansion paper 2026",
 ]
-found = "Two models with settlement that leaves gaps: Roudenko and Pierre-Boyer (2024-10-31) simulate competing civilisations and find even dominant ones leave large gaps between colonies; Ivliev (2026-06-11, unreviewed) argues expansion past a threshold is quiet and saturates a neighbourhood within ten million years, so none has reached us. No simulation on whether stellar motion erases voids. Logged both."
+found = "Two models with settlement that leaves gaps: Roudenko and Pierre-Boyer (2024-10-31) simulate competing civilizations and find even dominant ones leave large gaps between colonies; Ivliev (2026-06-11, unreviewed) argues expansion past a threshold is quiet and saturates a neighborhood within ten million years, so none has reached us. No simulation on whether stellar motion erases voids. Logged both."
 sources = ["https://arxiv.org/abs/2411.00061", "https://arxiv.org/abs/2606.13914"]
 publications = ["roudenko-2024", "ivliev-2026"]
 
@@ -345,7 +345,7 @@ queries = [
   "interstellar probe interstellar medium dust damage shielding study 2026",
   "Breakthrough Starshot 2026 status interstellar probe",
 ]
-found = "No physical result showing a barrier. A 2026 preprint on shield materials carries affiliations that could not be confirmed and is not counted; the 2023 analysis found a few millimetres of shielding enough for a gram-scale probe. Breakthrough Starshot has been paused since 2024 to restructure, with no launch date. The third interstellar object was a natural comet."
+found = "No physical result showing a barrier. A 2026 preprint on shield materials carries affiliations that could not be confirmed and is not counted; the 2023 analysis found a few millimeters of shielding enough for a gram-scale probe. Breakthrough Starshot has been paused since 2024 to restructure, with no launch date. The third interstellar object was a natural comet."
 
 [[item]]
 record = "inward-turn"
@@ -355,9 +355,9 @@ queries = [
   "Dyson sphere infrared excess survey technosignature result 2026",
 ]
 reused = [
-  "\"Dyson sphere infrared excess survey technosignature result 2026\" was first run for they-became-machines: a civilisation whose only visible trace is the waste heat of computing would show as an infrared excess, which is what that survey hunts",
+  "\"Dyson sphere infrared excess survey technosignature result 2026\" was first run for they-became-machines: a civilization whose only visible trace is the waste heat of computing would show as an infrared excess, which is what that survey hunts",
 ]
-found = "No civilisation whose only trace is computing's waste heat: two of the seven Dyson-sphere candidates are background galaxies (Korn and others, 2026-07-28) and nearby galaxies show no galaxy-scale waste heat (Huang and others, 2026-01). Reiss and Feng (2026) describe a civilisation withdrawing into slow time near the galaxy's central black hole, a cousin of the inward turn. Logged."
+found = "No civilization whose only trace is computing's waste heat: two of the seven Dyson-sphere candidates are background galaxies (Korn and others, 2026-07-28) and nearby galaxies show no galaxy-scale waste heat (Huang and others, 2026-01). Reiss and Feng (2026) describe a civilization withdrawing into slow time near the galaxy's central black hole, a cousin of the inward turn. Logged."
 sources = ["https://arxiv.org/abs/2607.25701", "https://arxiv.org/abs/2601.07297", "https://arxiv.org/abs/2510.00377"]
 publications = ["korn-2026", "huang-2026", "reiss-2025"]
 
@@ -396,9 +396,9 @@ queries = [
   "Dyson sphere infrared excess survey technosignature result 2026",
 ]
 reused = [
-  "\"Dyson sphere infrared excess survey technosignature result 2026\" was first run for they-became-machines: the test asks for a civilisation able to transmit that does not, and a Dyson-sphere survey is where a silent industrial civilisation would show as waste heat",
+  "\"Dyson sphere infrared excess survey technosignature result 2026\" was first run for they-became-machines: the test asks for a civilization able to transmit that does not, and a Dyson-sphere survey is where a silent industrial civilization would show as waste heat",
 ]
-found = "No detected civilisation, transmitting or silent. Ivliev (2026-06-11, unreviewed) argues the opposite of the explanation, that expansion becomes too cheap to refuse once industry runs itself, but quietly; the Hephaistos follow-up (Korn and others, 2026-07-28) confirms no candidate. Logged Ivliev."
+found = "No detected civilization, transmitting or silent. Ivliev (2026-06-11, unreviewed) argues the opposite of the explanation, that expansion becomes too cheap to refuse once industry runs itself, but quietly; the Hephaistos follow-up (Korn and others, 2026-07-28) confirms no candidate. Logged Ivliev."
 sources = ["https://arxiv.org/abs/2606.13914", "https://arxiv.org/abs/2607.25701"]
 publications = ["ivliev-2026"]
 
@@ -409,7 +409,7 @@ queries = [
   "SETI completeness cosmic haystack fraction searched 2026",
   "all-sky technosignature survey COSMIC VLA SKA results 2026",
 ]
-found = "No comprehensive all-sky, all-frequency search is complete; the COSMIC survey on the Very Large Array had passed 950,000 pointings by September 2024 with no detection. Mason, Garrett and Siemion (2025-11-25) show past surveys covered far more stars than their target lists suggest, which shrinks the glass-of-water argument a little; Crawford (2026-05-30) argues for artefact searches that probe accumulated time; Vidal and others (2026-05-20) map what has and has not been searched. Logged three."
+found = "No comprehensive all-sky, all-frequency search is complete; the COSMIC survey on the Very Large Array had passed 950,000 pointings by September 2024 with no detection. Mason, Garrett and Siemion (2025-11-25) show past surveys covered far more stars than their target lists suggest, which shrinks the glass-of-water argument a little; Crawford (2026-05-30) argues for artifact searches that probe accumulated time; Vidal and others (2026-05-20) map what has and has not been searched. Logged three."
 sources = ["https://arxiv.org/abs/2511.20231", "https://arxiv.org/abs/2606.00463", "https://arxiv.org/abs/2605.21093"]
 publications = ["mason-2025", "crawford-2026", "vidal-2026"]
 
@@ -429,7 +429,7 @@ queries = [
   "galactic plane transient radio technosignature survey pulse 2026 result",
   "beacon duty cycle SETI survey sensitivity intermittent signals paper 2026",
 ]
-found = "No brief repeating artificial pulse from the plane of the galaxy, and no published count of past searches' sensitivity to intermittent signals beyond the 2023 Galactic Centre fast-folding search. The LOFAR weekly technosignature survey has a conference abstract and no results."
+found = "No brief repeating artificial pulse from the plane of the galaxy, and no published count of past searches' sensitivity to intermittent signals beyond the 2023 Galactic Center fast-folding search. The LOFAR weekly technosignature survey has a conference abstract and no results."
 
 [[item]]
 record = "simulation"
@@ -464,7 +464,7 @@ queries = [
   "Dyson sphere infrared excess survey technosignature result 2026",
   "galactic center infrared anomalous heat technosignature survey 2026",
 ]
-found = "No artificial object or signal, and no anomalous heat found: the Dyson-sphere candidates of 2024 are unconfirmed with two explained as background galaxies (Korn and others, 2026-07-28), nearby galaxies show no galaxy-scale waste heat (Huang and others, 2026-01), and no Galactic Centre heat survey appeared. On the argument's side, Garrett (2025, 2026) and Ivliev (2026) each describe machine civilisations our searches would miss, and Garrett's cold-computing paper gives the first concrete test. Logged five."
+found = "No artificial object or signal, and no anomalous heat found: the Dyson-sphere candidates of 2024 are unconfirmed with two explained as background galaxies (Korn and others, 2026-07-28), nearby galaxies show no galaxy-scale waste heat (Huang and others, 2026-01), and no Galactic Center heat survey appeared. On the argument's side, Garrett (2025, 2026) and Ivliev (2026) each describe machine civilizations our searches would miss, and Garrett's cold-computing paper gives the first concrete test. Logged five."
 sources = ["https://arxiv.org/abs/2607.25701", "https://arxiv.org/abs/2601.07297", "https://arxiv.org/abs/2608.31153", "https://arxiv.org/abs/2509.23632", "https://arxiv.org/abs/2606.13914"]
 publications = ["korn-2026", "huang-2026", "garrett-2026", "garrett-2025", "ivliev-2026"]
 
@@ -475,7 +475,7 @@ queries = [
   "transcension hypothesis Smart black holes 2026",
   "transcension hypothesis Fermi paradox new paper 2026 compression inward civilisations",
 ]
-found = "No black hole with properties that natural formation cannot explain. Reiss and Feng (Acta Astronautica, 2026) show that a civilisation could live on tolerable orbits near the galaxy's central black hole in a frame where time runs ten thousand times slower, a worked-out version of the inward withdrawal this explanation describes; a July 2026 unreviewed preprint restates the idea in formal logic and is not logged. Logged Reiss and Feng."
+found = "No black hole with properties that natural formation cannot explain. Reiss and Feng (Acta Astronautica, 2026) show that a civilization could live on tolerable orbits near the galaxy's central black hole in a frame where time runs ten thousand times slower, a worked-out version of the inward withdrawal this explanation describes; a July 2026 unreviewed preprint restates the idea in formal logic and is not logged. Logged Reiss and Feng."
 sources = ["https://arxiv.org/abs/2510.00377"]
 publications = ["reiss-2025"]
 

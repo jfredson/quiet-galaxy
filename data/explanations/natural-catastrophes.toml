@@ -3,7 +3,7 @@
 # (/explanations/natural-catastrophes/) and is never renamed.
 
 id = "natural-catastrophes"
-name = "Natural catastrophes: asteroid strikes, giant eruptions and nearby exploding stars end civilisations before they can last long enough to be noticed"
+name = "Natural catastrophes: asteroid strikes, giant eruptions and nearby exploding stars end civilizations before they can last long enough to be noticed"
 family = "gone"
 proposed_by = "No single author; Milan Ćirković's 2004 paper is the treatment cited here"
 proposed_in = 2004
@@ -11,13 +11,13 @@ proposed_source = "Ćirković, 'Earths – Rare in Time, Not in Space', Journal 
 summary = """
 Earth's history is punctuated by disasters that killed most of the species alive at the
 time: the rock that ended the dinosaurs, the eruptions that caused the worst extinction
-of all, and perhaps the radiation from nearby dying stars. A civilisation is a far more
+of all, and perhaps the radiation from nearby dying stars. A civilization is a far more
 fragile thing than a biosphere. If disasters of this kind strike every few tens of
-millions of years, and smaller ones far more often, then a civilisation needs not just to
+millions of years, and smaller ones far more often, then a civilization needs not just to
 arise but to survive long enough between blows to be heard, and most may not. On this
 view the galaxy is quiet because the universe keeps knocking its inhabitants down."""
 body = """
-The idea that the natural world could end a civilisation is as old as the stories of
+The idea that the natural world could end a civilization is as old as the stories of
 floods and fires, but it became a scientific position in 1980, when Luis and Walter
 Alvarez showed that the extinction which ended the age of dinosaurs coincided with the
 impact of a large asteroid or comet. The fossil record has since been read as a series of
@@ -31,38 +31,38 @@ has only just learned to build telescopes, is less kind.
 The Serbian astronomer Milan Ćirković took up the Fermi question in a 2004 paper titled
 'Earths: Rare in Time, Not in Space'. Its abstract says it compares Ward and Brownlee's Rare
 Earth argument with Annis's phase-transition picture, examines how long the galaxy stays
-habitable, including a galactic habitable zone that varies with time, and slightly favours the
+habitable, including a galactic habitable zone that varies with time, and slightly favors the
 phase-transition picture. The title carries the idea this page is about: the right question
 may be less whether Earth-like planets are rare in space than whether long, uninterrupted
 stretches of habitability are rare in time. A planet may be the right size, in the right
 orbit, with water and air, and still be hit hard enough every so often that nothing
-complicated lasts. The frequency of the blows would set a ceiling on how long a civilisation
+complicated lasts. The frequency of the blows would set a ceiling on how long a civilization
 can expect to have, and that ceiling, together with the galaxy's violent youth, would explain
-why civilisations might all be young and few. That last step is this page's own reasoning from
+why civilizations might all be young and few. That last step is this page's own reasoning from
 the idea; the paper's abstract does not state it.
 
 The bearing on the Drake Equation is on the last factor, the detectable lifetime, which
 natural disasters would cut short. The sister explanation on this site, the hostile
 galaxy, applies the same disasters to the earlier steps, where they prevent intelligence
-from appearing at all; this page is about what they do to a civilisation that has already
+from appearing at all; this page is about what they do to a civilization that has already
 appeared.
 
-The main objection is that a civilisation at our level or beyond is less fragile than a
+The main objection is that a civilization at our level or beyond is less fragile than a
 species. Humans already track asteroids and could, with effort, deflect one. A
-civilisation spread across even a few worlds would survive any single disaster. And
-impacts large enough to end a civilisation are rare, roughly one every hundred million
+civilization spread across even a few worlds would survive any single disaster. And
+impacts large enough to end a civilization are rare, roughly one every hundred million
 to a few hundred million years for the dinosaur-killer class, which is long compared with the time it takes to get
 off a planet. The reply is that smaller events, a large volcanic eruption or a modest
-impact, could collapse a civilisation without ending its species, that recovery is not
+impact, could collapse a civilization without ending its species, that recovery is not
 guaranteed, and that most of the galaxy's history was more violent than the recent past.
 Few researchers think disasters alone explain the silence, but most grant that they
 shorten the expected lifetime in the equation."""
-standing = "Accepted as a real contributor to a shorter average lifetime, and part of most serious discussions of the question; rarely offered as a full explanation on its own, because disasters large enough to end a spacefaring civilisation are rare."
-would_strengthen = "A better record of how often civilisation-ending events strike a typical planet, showing them to be more frequent than Earth's recent history suggests; geological evidence linking more of Earth's extinctions to astronomical causes; signs of a civilisation around another star that ended suddenly."
-would_weaken = "Evidence that most planetary systems are calmer than ours; a civilisation detected that has survived for millions of years; a demonstration that a civilisation at roughly our level can reliably protect itself against impacts and eruptions."
+standing = "Accepted as a real contributor to a shorter average lifetime, and part of most serious discussions of the question; rarely offered as a full explanation on its own, because disasters large enough to end a spacefaring civilization are rare."
+would_strengthen = "A better record of how often civilization-ending events strike a typical planet, showing them to be more frequent than Earth's recent history suggests; geological evidence linking more of Earth's extinctions to astronomical causes; signs of a civilization around another star that ended suddenly."
+would_weaken = "Evidence that most planetary systems are calmer than ours; a civilization detected that has survived for millions of years; a demonstration that a civilization at roughly our level can reliably protect itself against impacts and eruptions."
 related = ["hostile-galaxy", "self-destruction", "ships-in-the-night", "great-filter-ahead"]
 
-notes = "Corrected 2026-10-16. (1) The title of Ćirković's paper was given as 'Earths: rare in time, not space?'; the British Interplanetary Society's catalogue lists it as 'Earths – Rare in Time, Not in Space', Journal of the British Interplanetary Society 57, 53-59 (2004), reference 2004.57.53 (https://bis-space.com/shop/?p=7666). (2) The text put the dinosaur-killer impact rate at about one per hundred million years. A NASA Jet Propulsion Laboratory briefing gives 'every 100 million years (or so)' (Chodas, https://kiss.caltech.edu/workshops/neo/presentations/ShortCourse_Chodas-Protecting_Earth.pdf) and a 2022 National Academies workshop gives 'every few hundred million years' (https://www.nationalacademies.org/read/26698/chapter/9), so the text now gives that range. Confirmed unchanged: Alvarez, Alvarez, Asaro and Michel, Science 208, 1095-1108 (1980-06-06). Not changed but flagged in verify: the paper's abstract describes a comparison of the rare-Earth idea with Annis's phase-transition idea, which is about timing across the whole galaxy, not about disasters ending civilisations. Checked 2026-10-17: the only text of Ćirković's paper that could be opened is its abstract in the Society's catalogue (https://bis-space.com/shop/?p=7666); a ResearchGate copy refused access and no arXiv version exists, so the full text was not read. The body is therefore rewritten to say only what the abstract and title say and to mark the ceiling-on-lifetime step as this page's own reasoning; the earlier wording credited that argument to Ćirković and 'his colleagues', but the paper has a single author. The explanation's framing as Ćirković's argument is now weaker, and whether the full text, once read, restores or removes it is still open."
+notes = "Corrected 2026-10-16. (1) The title of Ćirković's paper was given as 'Earths: rare in time, not space?'; the British Interplanetary Society's catalog lists it as 'Earths – Rare in Time, Not in Space', Journal of the British Interplanetary Society 57, 53-59 (2004), reference 2004.57.53 (https://bis-space.com/shop/?p=7666). (2) The text put the dinosaur-killer impact rate at about one per hundred million years. A NASA Jet Propulsion Laboratory briefing gives 'every 100 million years (or so)' (Chodas, https://kiss.caltech.edu/workshops/neo/presentations/ShortCourse_Chodas-Protecting_Earth.pdf) and a 2022 National Academies workshop gives 'every few hundred million years' (https://www.nationalacademies.org/read/26698/chapter/9), so the text now gives that range. Confirmed unchanged: Alvarez, Alvarez, Asaro and Michel, Science 208, 1095-1108 (1980-06-06). Not changed but flagged in verify: the paper's abstract describes a comparison of the rare-Earth idea with Annis's phase-transition idea, which is about timing across the whole galaxy, not about disasters ending civilizations. Checked 2026-10-17: the only text of Ćirković's paper that could be opened is its abstract in the Society's catalog (https://bis-space.com/shop/?p=7666); a ResearchGate copy refused access and no arXiv version exists, so the full text was not read. The body is therefore rewritten to say only what the abstract and title say and to mark the ceiling-on-lifetime step as this page's own reasoning; the earlier wording credited that argument to Ćirković and 'his colleagues', but the paper has a single author. The explanation's framing as Ćirković's argument is now weaker, and whether the full text, once read, restores or removes it is still open."
 
 [[bears_on]]
 factor = "lifetime"

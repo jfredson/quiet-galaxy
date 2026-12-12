@@ -10,11 +10,11 @@ title = "Autonomous AI-Cosmoindustry and the Quiet Expansion Filter: A Threshold
 venue = "arXiv:2606.13914 (astro-ph.IM, with physics.soc-ph), 28 pages; submitted to Acta Astronautica"
 link = "https://arxiv.org/abs/2606.13914"
 finding = """
-Proposes that once a civilisation's industry runs itself off its planet, spreading between stars
+Proposes that once a civilization's industry runs itself off its planet, spreading between stars
 becomes too cheap and useful to refuse, but it spreads quietly: small probes, robotic seed factories
-and slow replication rather than star-harvesting empires. One such civilisation would saturate its
-reachable neighbourhood within about ten million years, so the fact that none has reached us means
-none arose within reach. The traces to look for are weak artefacts and local probes, not galaxy-scale
+and slow replication rather than star-harvesting empires. One such civilization would saturate its
+reachable neighborhood within about ten million years, so the fact that none has reached us means
+none arose within reach. The traces to look for are weak artifacts and local probes, not galaxy-scale
 energy use. A preprint, not yet reviewed."""
 factors = []
 explanations = ["no-interest-in-contact", "expansion-stalls", "they-became-machines"]

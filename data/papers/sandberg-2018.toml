@@ -11,7 +11,7 @@ venue = "arXiv:1806.02404 (physics.pop-ph), Future of Humanity Institute, Oxford
 link = "https://arxiv.org/abs/1806.02404"
 finding = """
 Run with a range for each factor instead of a single value, the Drake Equation gives a
-median of 0.32 detectable civilisations in the galaxy, a 52% chance that we are alone in
+median of 0.32 detectable civilizations in the galaxy, a 52% chance that we are alone in
 the galaxy and a 38% chance that we are alone in the observable universe (their Table 2,
 'no update' row). Taking the silence itself into account raises those to between 53% and
 99.6%, and between 39% and 85%, depending on what the silence is taken to show. The paper's

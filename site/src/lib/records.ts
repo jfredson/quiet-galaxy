@@ -70,12 +70,12 @@ export interface Estimate {
 }
 
 export interface Range {
-  low: number;             // the pessimistic end; for a log-normal-rate range, the chance one spread below the centre
+  low: number;             // the pessimistic end; for a log-normal-rate range, the chance one spread below the center
   high: number;            // the optimistic end; 1 for a log-normal-rate range
   shape: 'log-uniform' | 'uniform' | 'log-normal-rate';
-  median?: number;         // log-normal-rate only: starts of life per planet at the centre of the bell curve
+  median?: number;         // log-normal-rate only: starts of life per planet at the center of the bell curve
   spread_orders?: number;  // log-normal-rate only: the curve's spread, in powers of ten
-  middle: number;          // where a slider starts: the middle of the range, or the chance at the centre rate
+  middle: number;          // where a slider starts: the middle of the range, or the chance at the center rate
   words: string;           // the range in plain words (log-normal-rate only; else empty and rangeWords is used)
   short: string;           // the same, short enough for the equation strip
   status: 'first-pass' | 'reviewed';
@@ -252,7 +252,7 @@ export const shapeWords: Record<Range['shape'], string> = {
 };
 
 /** The range in plain words: "0.1 to 1 planets per star", or for the shape with no ends,
-    the words the export wrote ("a rate centred on one start per planet, spread over fifty orders
+    the words the export wrote ("a rate centered on one start per planet, spread over fifty orders
     of magnitude"). `short` picks the form for the equation strip. */
 export function rangeText(range: Range, unit: string, short = false): string {
   if (range.shape === 'log-normal-rate' && range.words) return short ? range.short || range.words : range.words;
@@ -340,15 +340,15 @@ export function rangeWords(low: number, high: number, unit: string): string {
   return `${a} to ${b}${unitWords(unit)}`;
 }
 
-/** The middle estimate of detectable civilisations, said so that a number below one reads
-    plainly: "about one detectable civilisation per 450 million galaxies like ours". */
+/** The middle estimate of detectable civilizations, said so that a number below one reads
+    plainly: "about one detectable civilization per 450 million galaxies like ours". */
 export function medianWords(n: number): string {
-  if (n >= 1.5) return `about ${plainNumber(n)} detectable civilisations in our galaxy`;
-  if (n >= 0.5) return 'about one detectable civilisation in our galaxy';
+  if (n >= 1.5) return `about ${plainNumber(n)} detectable civilizations in our galaxy`;
+  if (n >= 0.5) return 'about one detectable civilization in our galaxy';
   // A count of galaxies is a whole number to a reader: 64, not 63.57.
   const per = 1 / n;
   const perWords = per < 1000 ? String(Math.round(per)) : plainNumber(per).replace(/^about /, '');
-  return `about one detectable civilisation per ${perWords} galaxies like ours`;
+  return `about one detectable civilization per ${perWords} galaxies like ours`;
 }
 
 /** An estimate's number: a single value or a range, in the factor's unit. */

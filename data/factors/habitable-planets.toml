@@ -13,7 +13,7 @@ planets of roughly Earth's size orbit where water could be liquid on the surface
 mission turned this from a guess into a measurement for Sun-like stars and for red dwarfs,
 with the answer coming out between a tenth and one such planet per star. What the surveys
 cannot count is whether such a planet also has the other things Earth has, such as a large
-moon, moving continents and a quiet neighbourhood, which is where the argument over this
+moon, moving continents and a quiet neighborhood, which is where the argument over this
 factor now lives."""
 what_would_move_this = "A new count of rocky planets in the habitable zone per star from Kepler, TESS, Gaia or PLATO data, or a measurement of how often such planets keep an atmosphere and liquid water (the TRAPPIST-1 and K2-18b results bear on this)."
 
@@ -74,7 +74,7 @@ high = 0.40
 source = "Hsu, Ford, Ragozzine and Ashby, 'Occurrence Rates of Planets Orbiting FGK Stars: Combining Kepler DR25, Gaia DR2, and Bayesian Inference', Astronomical Journal 158, 109 (2019) (hsu-2019)"
 link = "https://arxiv.org/abs/1902.01417"
 publication = "hsu-2019"
-method = "Kepler's final planet catalogue combined with Gaia's measurements of the stars: for planets of 0.75 to 1.5 Earth radii on orbits of 237 to 500 days around Sun-like stars, a rate of less than 0.27 per star, which could be lower by a factor of about two because some candidates are false alarms; the authors recommend planning for a true rate anywhere from 0.03 to 0.40, which is the span used here. Added on 2026-10-17 (outside review, item 8)."
+method = "Kepler's final planet catalog combined with Gaia's measurements of the stars: for planets of 0.75 to 1.5 Earth radii on orbits of 237 to 500 days around Sun-like stars, a rate of less than 0.27 per star, which could be lower by a factor of about two because some candidates are false alarms; the authors recommend planning for a true rate anywhere from 0.03 to 0.40, which is the span used here. Added on 2026-10-17 (outside review, item 8)."
 
 [[estimate]]
 who = "Steve Bryson and 81 colleagues (the Kepler team)"
@@ -83,7 +83,7 @@ low = 0.16
 high = 1.5
 source = "Bryson et al., 'The occurrence of rocky habitable zone planets around solar-like stars from Kepler data', Astronomical Journal 161, 36 (2021); posted 2020-10-28 (bryson-2020)"
 link = "https://arxiv.org/abs/2010.14812"
-method = "The Kepler mission's final planet catalogue combined with Gaia's measurements of the stars, corrected for what the catalogue missed and for false detections: between 0.37 (0.16 to 0.85) and 0.60 (0.24 to 1.50) planets of half to one and a half Earth radii per Sun-like star in the strictly defined habitable zone, the two figures reflecting two ways of extrapolating to orbits Kepler could not see; the generous habitable zone gives 0.58 to 0.88. The nearest such planet is estimated to be about 20 light-years away."
+method = "The Kepler mission's final planet catalog combined with Gaia's measurements of the stars, corrected for what the catalog missed and for false detections: between 0.37 (0.16 to 0.85) and 0.60 (0.24 to 1.50) planets of half to one and a half Earth radii per Sun-like star in the strictly defined habitable zone, the two figures reflecting two ways of extrapolating to orbits Kepler could not see; the generous habitable zone gives 0.58 to 0.88. The nearest such planet is estimated to be about 20 light-years away."
 
 [[estimate]]
 who = "Anders Sandberg, Eric Drexler and Toby Ord"
@@ -114,7 +114,7 @@ extras: it does not. Their one percent to one thousandth of a percent (Rare Eart
 to 270) is the share of all stars with an Earth-like habitat, their own reading of the ordinary
 equation, written before any count of habitable-zone planets existed. The Kepler counts since have
 overtaken the part of it that counts orbits, and what survives of Rare Earth is the argument about
-extras (a large moon, plate tectonics, a quiet neighbourhood), which is an argument and not a count,
+extras (a large moon, plate tectonics, a quiet neighborhood), which is an argument and not a count,
 and which the explanation page carries. Evenly spread across powers of ten, as in the 2018 paper.
 The reason was rewritten on 2026-10-17 (decided 2026-10-17 on the outside review, item 7); the
 number was not changed."""

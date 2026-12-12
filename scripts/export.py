@@ -101,7 +101,7 @@ FAMILY_BLURBS: dict[str, str] = {
     "never-there": "Explanations that say the early pieces of the equation are small: planets like ours, "
                    "life, or intelligence are rarer than they look, so nobody else ever arose nearby.",
     "gone": "Explanations that say others arose but did not last: the last piece of the equation, how "
-            "long a civilisation stays detectable, is short.",
+            "long a civilization stays detectable, is short.",
     "unseen": "Explanations that leave the equation alone and say the silence is about us: they are out "
               "there, and we cannot see them, have not looked properly, or are being kept from looking.",
 }
@@ -155,15 +155,15 @@ def number_words(x: float) -> str:
 
 def range_words(rng: dict) -> tuple[str, str]:
     """(long, short) plain words for a range with no ends, the log-normal-rate shape: "a rate
-    centred on one start per planet, spread over fifty orders of magnitude". Empty for the other
+    centered on one start per planet, spread over fifty orders of magnitude". Empty for the other
     shapes, whose words the site builds from low, high and the unit."""
     if rng.get("shape") != "log-normal-rate":
         return "", ""
     med = float(rng["median"])
-    centre = "one start per planet" if med == 1 else f"{med:g} starts per planet"
+    center = "one start per planet" if med == 1 else f"{med:g} starts per planet"
     spread = number_words(rng["spread_orders"])
-    return (f"a rate centred on {centre}, spread over {spread} orders of magnitude",
-            f"centred on {centre}, {spread} orders of magnitude wide")
+    return (f"a rate centered on {center}, spread over {spread} orders of magnitude",
+            f"centered on {center}, {spread} orders of magnitude wide")
 
 
 # ---------------------------------------------------------------- the headline
@@ -173,7 +173,7 @@ def load_headline(data_dir: Path, path: Path | None) -> dict | None:
     """Read the headline numbers written by `compute.py run`, if they exist.
 
     `compute.py run` (Saturday session A, 2026-10-16) writes data/headline.json. This reads it
-    (or --headline FILE) and keeps: median (detectable civilisations in the galaxy, the middle of
+    (or --headline FILE) and keeps: median (detectable civilizations in the galaxy, the middle of
     the spread), alone_in_galaxy and alone_in_universe (0 to 1), runs, computed_on, mean,
     percentiles, any_range_first_pass, verify_open, the method block (runs, seed, independent
     draws, galaxy count, and its status line), life_sensitivity (the headline under each

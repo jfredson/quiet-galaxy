@@ -24,7 +24,7 @@ ALLOWED = [
     "The Quiet Galaxy, by John Andrew Fredrickson, a Sentient Horizons project",
     "The radio astronomer John Ball proposed the idea in a three-page paper in 1973.",
     "The mathematician John von Neumann had shown in the 1940s that a machine could copy itself.",
-    "the catalogue traces it to John Ball's 1973 paper",
+    "the catalog traces it to John Ball's 1973 paper",
     "Read 2026-11-14 from photographs of the book's copyright page.",
     "he gave his own conclusion that space travel would stay within our planetary system",
     "The journal's own page refused an automatic fetch.",
