@@ -13,6 +13,31 @@ import { records, plainNumber, percent, longDate, medianWords, REPO } from '../l
 
 const head = records.headline;
 const c = records.counts;
+
+// For "Why the two chances are so close" (added 2026-12-11): every figure is read from the run, so
+// the paragraph stays true when a range moves. The galaxy-count check and the narrow-life row are
+// optional, and their sentences are left out if the run did not report them.
+const close = head.available && head.method?.galaxies ? (() => {
+  const g = head.method.galaxies as number;
+  const p5 = head.percentiles?.['5'];
+  const p95 = head.percentiles?.['95'];
+  const byG = head.alone_universe_by_galaxies ?? {};
+  const fewer = byG[(g / 10).toExponential()];
+  const more = byG[(g * 10).toExponential()];
+  const narrow = head.life_sensitivity?.find((r) => r.label.startsWith('every power of ten from 0.001 up to 1'));
+  const oneDecimal = (p: number) => (p * 100).toFixed(1) + '%';
+  return {
+    galaxies: g,
+    steps: Math.round(Math.log10(g)),
+    universeMedian: head.median * g,
+    // The gap as the reader sees it: the two rounded percentages subtracted, so 58% and 39% give 19.
+    between: Math.round(head.alone_galaxy * 100) - Math.round(head.alone_universe * 100),
+    width: p5 && p95 ? Math.round(Math.log10(p95 / p5)) : undefined,
+    fewer: fewer !== undefined ? oneDecimal(fewer) : undefined,
+    more: more !== undefined ? oneDecimal(more) : undefined,
+    narrow: narrow ? narrow.alone_in_universe : undefined,
+  };
+})() : null;
 const docs = [
   {
     title: 'How the headline is computed',
@@ -98,6 +123,25 @@ const docs = [
       <p class="dim">
         The numbers are not computed yet. {head.reason} The method above is settled; the run's own settings, such as how many times the multiplication is repeated, are reported here once it exists, and the code is public.
       </p>
+    )}
+
+    {head.available && close && (
+      <>
+        <h2 id="why-the-two-chances-are-close">Why the two chances are so close</h2>
+        <p>
+          The observable universe holds about {plainNumber(close.galaxies)} galaxies' worth of stars, so it can look strange that the chance we are alone in it, {percent(head.alone_universe)}, is not much lower than the chance we are alone in our own galaxy, {percent(head.alone_galaxy)}. The number of civilisations does grow with the size of the universe. In every run, the count for the whole observable universe is the count for our galaxy multiplied by {plainNumber(close.galaxies)}, which puts the middle of the spread for the universe at about {plainNumber(close.universeMedian)} detectable civilisations. What stays close is the chance of finding none at all, and that is a different question from how many there are.
+        </p>
+        <p>
+          The reason is how wide the spread of runs is.{close.width !== undefined && <> Mostly because the chance that life starts may be anywhere across fifty powers of ten, nine runs in ten land somewhere across about {close.width} powers of ten, from far fewer than one civilisation in all the galaxies there are up to millions in ours.</>} Multiplying by {plainNumber(close.galaxies)} lifts every run by {close.steps} powers of ten. That is a large number, but it is a short step on a scale that wide. The only runs whose answer changes are the ones that landed inside that {close.steps}-step band, which means fewer than one civilisation in our galaxy but at least one in the universe. They are about {close.between} in every 100 runs, and they make up the whole gap between the two chances. The other runs in which we are alone in the galaxy landed so far below the band that even {plainNumber(close.galaxies)} galaxies do not add up to a single civilisation.
+        </p>
+        {(close.fewer || close.narrow !== undefined) && (
+          <p>
+            {close.fewer && close.more && <>The size of the universe hardly matters to this. With ten times fewer galaxies the chance we are alone in the universe would be {close.fewer}, and with ten times more it would be {close.more}. </>}
+            {close.narrow !== undefined && <>What matters is the chance that life starts. If it were held between 1 in 1,000 and certain, the chance we are alone in the universe would be {percent(close.narrow)}, and the two chances would be far apart, as intuition expects. </>}
+            The two are close because the method leaves room for life to be so rare that no amount of extra space makes up for it. <a href="/factors/life/">The page for the chance life starts</a> shows the headline under each way of setting it.
+          </p>
+        )}
+      </>
     )}
 
     <h2 id="where-the-ranges-come-from">Where the ranges come from</h2>
