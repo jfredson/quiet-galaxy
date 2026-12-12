@@ -195,6 +195,7 @@ export type Headline =
       verify_open?: number;
       method?: { after?: string; runs?: number; seed?: number; independent_draws?: boolean; galaxies?: number; status?: string };
       life_sensitivity?: { label: string; in_use: boolean; median: number; alone_in_galaxy: number; alone_in_universe: number }[];
+      alone_universe_by_galaxies?: Record<string, number>;  // galaxy count (as "1e+10") to the chance we are alone in the universe
     };
 
 export interface Records {

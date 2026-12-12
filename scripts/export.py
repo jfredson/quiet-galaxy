@@ -177,7 +177,9 @@ def load_headline(data_dir: Path, path: Path | None) -> dict | None:
     the spread), alone_in_galaxy and alone_in_universe (0 to 1), runs, computed_on, mean,
     percentiles, any_range_first_pass, verify_open, the method block (runs, seed, independent
     draws, galaxy count, and its status line), life_sensitivity (the headline under each
-    alternative for the chance life starts, for that factor's page),
+    alternative for the chance life starts, for that factor's page), alone_universe_by_galaxies
+    (the chance we are alone in the universe at a tenth of and ten times the galaxy count, for
+    the method page's note on why the two chances are close),
     and the width of the argument from extremes.from_estimates (optimist and pessimist: N with
     every factor at its most hopeful and its most pessimistic published estimate) with the same
     from the ranges' ends beside it. The older key names alone_galaxy and alone_universe are
@@ -209,6 +211,7 @@ def load_headline(data_dir: Path, path: Path | None) -> dict | None:
             "any_range_first_pass": ("any_range_first_pass",),
             "verify_open": ("verify_open",),
             "life_sensitivity": ("life_sensitivity",),
+            "alone_universe_by_galaxies": ("alone_in_universe_by_galaxy_count",),
         }
         out: dict = {}
         for key, names in aliases.items():
