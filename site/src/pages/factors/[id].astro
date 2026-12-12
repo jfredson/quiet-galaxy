@@ -104,14 +104,14 @@ const inTheNews = await postsAbout(f.id); // rule 4.14: computed from the posts,
           </p>
           <div class="table-scroll">
             <table class="ptable">
-              <thead><tr><th>How the chance life starts is picked</th><th>Middle estimate</th><th>Alone in the galaxy</th><th>Alone in the observable universe</th></tr></thead>
+              <thead><tr><th>How the chance life starts is picked</th><th>Middle estimate</th><th>Chance of others in the galaxy</th><th>Chance of others in the observable universe</th></tr></thead>
               <tbody>
                 {sensitivity.map((row) => (
                   <tr>
                     <td>{row.label}{row.in_use && <span class="src">The one this site uses.</span>}</td>
                     <td class="num">{plainNumber(row.median)}</td>
-                    <td class="num">{percent(row.alone_in_galaxy)}</td>
-                    <td class="num">{percent(row.alone_in_universe)}</td>
+                    <td class="num">{percent(1 - row.alone_in_galaxy)}</td>
+                    <td class="num">{percent(1 - row.alone_in_universe)}</td>
                   </tr>
                 ))}
               </tbody>
