@@ -1,10 +1,10 @@
 # Record schema and data format
 
-Drafted 2026-10-16 (weekend step 2 of `docs/2026-10-16-kickoff.md`) and **DECIDED the same day**: Claude proposed the layout below with a confidence level and the strongest alternative for each choice, recorded at the end under "Decisions", and John accepted all twelve as proposed on 2026-10-16. This document is the source of truth for the record layout, and `scripts/compute.py validate` refuses any file that does not follow it. A change to the layout is a new proposal, made the same way.
+Drafted 2026-10-16 (weekend step 2 of `docs/2026-10-16-kickoff.md`) and **DECIDED the same day**: Claude proposed the layout below with a confidence level and the strongest alternative for each choice, recorded at the end under "Decisions", and John accepted all twelve as proposed on 2026-10-16. A thirteenth, the weekly reading as a fifth kind of record, was proposed that evening and ruled by John on 2026-12-13. This document is the source of truth for the record layout, and `scripts/compute.py validate` refuses any file that does not follow it. A change to the layout is a new proposal, made the same way.
 
 ## What a record is
 
-The data is the project. There are four kinds of record, one TOML file per record, under four folders in `data/`:
+The data is the project. There are five kinds of record, one TOML file per record, under five folders in `data/`:
 
 | Kind | Folder | What one record is | Its id is also |
 |---|---|---|---|
@@ -12,12 +12,13 @@ The data is the project. There are four kinds of record, one TOML file per recor
 | explanation | `data/explanations/` | One explanation for the silence | the explanation page address (`/explanations/dark-forest/`), **never renamed** |
 | library | `data/library/` | One book, film, show, game or video that dramatises a factor or an explanation | the library entry's address |
 | publication | `data/papers/` | One scientific paper or discovery that bears on the calculation, in an append-only log | the citation key other records link with |
+| reading | `data/readings/` | One weekly reading of the records against what was published, named for the date it ran, written once and never edited | the reading's date |
 
-A fifth kind, the **weekly reading** (`data/readings/`, one file per run, named for the date it ran), was added on the evening of 2026-10-16 with the weekly reading itself (`docs/weekly-reading.md`); its layout is under "The reading record" below, and the choice to make it a kind rather than a file outside the kinds is decision 13. **Proposed, not yet ruled.**
+A fifth kind, the **weekly reading** (`data/readings/`, one file per run, named for the date it ran), was added on the evening of 2026-10-16 with the weekly reading itself (`docs/weekly-reading.md`); its layout is under "The reading record" below, and the choice to make it a kind rather than a file outside the kinds is decision 13, ruled by John on 2026-12-13 after the reading had run weekly on this layout since 2026-10-16.
 
 A further file, `data/retired.toml`, lists ids that once existed and were retired or replaced. It is how an id is taken out of service without ever being renamed.
 
-The links between the four kinds point one way. A library entry says which explanations and factors it illustrates; a publication says which factors and explanations it bears on; a factor's estimates may name the publication they come from; an explanation names the factors it bears on and the explanations related to it. A page for a factor or an explanation gathers the papers and library entries that point at it. Nothing is stored in two places.
+The links between the kinds point one way. A library entry says which explanations and factors it illustrates; a publication says which factors and explanations it bears on; a factor's estimates may name the publication they come from; an explanation names the factors it bears on and the explanations related to it; a reading names the records it read and the publications it logged. A page for a factor or an explanation gathers the papers and library entries that point at it. Nothing is stored in two places.
 
 ## File format and layout
 
@@ -42,8 +43,11 @@ TOML, one file per record, read by Python's standard library (`tomllib`, present
       papers/
         sandberg-2018.toml            one file per paper, named first author and year
         ...
+      readings/
+        2026-10-16.toml               one file per weekly reading, named for the date it ran
+        ...
 
-**Ids.** Every record has an `id`: lowercase letters, digits and single dashes, like `dark-forest` or `sandberg-2018`. The file is named `<id>.toml`, and the validator refuses a file whose name and id disagree: that is the first guard against renaming. Ids are unique across all four kinds, so a link is never ambiguous. Factor ids are the seven plain-word names above and nothing else. Publication ids are the first author's surname and the year (`sandberg-2018`), with a word added when two collide (`hanson-2021-grabby`).
+**Ids.** Every record has an `id`: lowercase letters, digits and single dashes, like `dark-forest` or `sandberg-2018`. The file is named `<id>.toml`, and the validator refuses a file whose name and id disagree: that is the first guard against renaming. Ids are unique across all five kinds, so a link is never ambiguous. Factor ids are the seven plain-word names above and nothing else. Publication ids are the first author's surname and the year (`sandberg-2018`), with a word added when two collide (`hanson-2021-grabby`).
 
 **Dates.** A date the project writes (when a range was set, when a paper was logged, when a revision was made) is a TOML date, `2026-10-16`. A date the world supplies (when an estimate was published, when a paper appeared) is text, because old papers often have only a year or a year and month: `"1961"`, `"2012-01"` or `"2012-01-12"`, nothing else.
 
@@ -69,6 +73,8 @@ TOML, one file per record, read by Python's standard library (`tomllib`, present
 | `notes` | no | Anything else worth keeping with the factor. |
 
 ### Worked example: `data/factors/planets.toml`
+
+This shows the record as first written on 2026-10-16, with its first-pass range and an open `verify` entry. The live file has moved on since (its range is now 0.5 to 1, reviewed, with nothing left to verify); the example is kept as it was because it shows every field in use.
 
     id = "planets"
     symbol = "fp"
@@ -250,7 +256,7 @@ The publications log is append-only: a record is added when a paper is read and 
 
 ## The reading record
 
-Added 2026-10-16 (proposed, not yet ruled; decision 13). One file per weekly reading of the records against the news, under `data/readings/`, written once and never edited. The procedure that writes it, the four verdicts and the limits on what a reading may do are in `docs/weekly-reading.md`.
+Added 2026-10-16 (decision 13, ruled by John 2026-12-13). One file per weekly reading of the records against the news, under `data/readings/`, written once and never edited. The procedure that writes it, the four verdicts and the limits on what a reading may do are in `docs/weekly-reading.md`.
 
 | Field | Required | Meaning |
 |---|---|---|
@@ -309,8 +315,8 @@ Abridged; the file in `data/` is the first reading, with 39 items.
 
 `python3 scripts/compute.py validate` reads every record and refuses to continue on any failure, listing everything wrong in plain language.
 
-1. Every file under the four folders is valid TOML, and every record has every required field with a non-empty value; every enumerated field has an allowed value; no record carries a field not listed above.
-2. Ids are lowercase slugs, unique across all four kinds, and each file is named for its id.
+1. Every file under the five folders is valid TOML, and every record has every required field with a non-empty value; every enumerated field has an allowed value; no record carries a field not listed above.
+2. Ids are lowercase slugs, unique across all five kinds, and each file is named for its id.
 3. Factor ids are the seven known ones, and `symbol`, `order` and `unit` match the id.
 4. Every estimate has `who`, `when`, `source` and `method`, and either `value` or both `low` and `high` with `low <= high`. A fraction's estimates lie between 0 and 1.
 5. Every factor has a range with an allowed `shape` and `status`, a `set_on` date and a `why`. A log-uniform or uniform range has `low <= high`; a log-uniform range has `low > 0`; a fraction's range lies between 0 and 1. A log-normal-rate range has `median` and `spread_orders` above 0, no `low` or `high`, and belongs to a factor measured as a fraction; a range of any other shape may not carry `median` or `spread_orders`.
@@ -319,7 +325,7 @@ Abridged; the file in `data/` is the first reading, with 39 items.
 8. Every library entry and every publication names at least one factor or explanation.
 9. A publication with `moved_range = true` is named by a revision on some factor.
 10. No id is renamed. The file name must equal the id; and a data file that was committed to the repository before and is now gone must have an entry in `data/retired.toml` (the script reads the repository's history for this, and skips the check with a note when the data folder is not in a git repository). A current record may not reuse a retired id.
-11. (Added 2026-10-16, proposed.) Every reading's id is a date and matches its `date`; every item names a factor or explanation that exists, once; every verdict is one of the four; every item lists at least two searches, and a `reused` line quotes one of them and gives a reason; every verdict but quiet cites a source; a noted or moved item names a publication that exists; a moved item is a factor whose record carries a revision dated the reading's day naming one of those publications, and that publication says `moved_range = true`; a flagged item has a `for_john` line and no other item does; `records_read` equals the number of items and `searches` the number of distinct searches.
+11. (Added 2026-10-16; ruled by John 2026-12-13 with decision 13.) Every reading's id is a date and matches its `date`; every item names a factor or explanation that exists, once; every verdict is one of the four; every item lists at least two searches, and a `reused` line quotes one of them and gives a reason; every verdict but quiet cites a source; a noted or moved item names a publication that exists; a moved item is a factor whose record carries a revision dated the reading's day naming one of those publications, and that publication says `moved_range = true`; a flagged item has a `for_john` line and no other item does; `records_read` equals the number of items and `searches` the number of distinct searches.
 
 `python3 scripts/compute.py run` validates first, refuses with a plain message until all seven factor records exist, and otherwise plays the equation out and writes `data/headline.json`. How it does that, and the parameters proposed for it on 2026-10-16, are in `docs/method.md`.
 
@@ -340,7 +346,7 @@ Proposed by Claude with a confidence level and the strongest alternative for eac
 11. **Unknown fields are refused.** High confidence; standard practice for a strict validator. Alternative: ignore them, which lets a misspelt `source` become a factor with no source that passes.
 12. **The `verify` list is carried over from The Belt Equation.** High confidence; it is the mechanism behind the ground rule that facts from memory are marked for checking.
 
-## Decision 13 (2026-10-16, evening; proposed, not ruled)
+## Decision 13 (proposed 2026-10-16, evening; ruled by John 2026-12-13)
 
 **The weekly reading's record is a fifth kind of record in `data/readings/`, validated by `compute.py` with the other four, rather than a file outside the kinds checked by the export script as The Belt Equation does.** High confidence. The validator already refuses any folder of TOML it does not know; the reading has an id, a file named for it, links to records and publications that must resolve, and a history check (a reading that disappears must be retired), all of which the existing machinery gives for free, and "every record passes `compute.py validate`" stays true. Standard practice: one validator for all the data. Alternative: a file outside the kinds checked by `scripts/export.py`, which keeps `compute.py` smaller at the cost of two validators and a reading that the validate command would not see. The other choices behind the reading (the cap, the schedule, every record every week) are in `docs/weekly-reading.md`.
 
