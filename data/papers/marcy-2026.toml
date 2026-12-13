@@ -1,0 +1,25 @@
+# Publication record. Layout in docs/record-schema.md. Logged by the weekly reading of 2026-12-12.
+# Publication records are appended and never edited except to fix an error, with a changelog line.
+
+id = "marcy-2026"
+date = "2026-12-07"
+added_on = 2026-12-12
+authors = ["Geoffrey W. Marcy"]
+title = "Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere"
+venue = "arXiv:2612.12114 (preprint, 14 pages, 3 tables, 4 figures)"
+link = "https://arxiv.org/abs/2612.12114"
+finding = """
+An argument that no civilization within 100 light years of Earth is trying to talk to us. Any
+advanced civilization that close could see Earth's signs of life, and its oceans and continents,
+with space telescopes, so one that wanted contact could aim a narrow radio or laser beacon at us.
+The paper works out how bright such beacons would arrive and finds that one powered at only tens of
+megawatts would already have been picked up, both by searches for alien signals and by ordinary sky
+surveys from radio waves to gamma rays; the author's own spectra of hundreds of thousands of nearby
+stars show no laser beacon. It concludes that persistent beacons aimed at Earth from that volume are
+unlikely, and notes that no probe sent to Earth has been found either. It limits deliberate,
+persistent signals from nearby, not leakage or civilizations that choose not to send."""
+factors = ["detectable"]
+explanations = ["everyone-listens-nobody-transmits", "listening-the-wrong-way", "not-looked-long-enough"]
+moved_range = false
+
+notes = "Logged by the weekly reading of 2026-12-12 (data/readings/2026-12-12.toml), which found it in arXiv's listing by date (submitted 2026-12-07) and read the abstract on arXiv's page; the full text was not read. It is a preprint: its venue is to be checked once a journal publishes it. It bounds deliberate beacons from within 100 light years, which is a limit on the product of all seven pieces rather than an argument isolating how often civilizations stay quiet, so no range is argued for."

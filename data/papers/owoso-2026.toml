@@ -1,0 +1,25 @@
+# Publication record. Layout in docs/record-schema.md. Logged by the weekly reading of 2026-12-12.
+# Publication records are appended and never edited except to fix an error, with a changelog line.
+
+id = "owoso-2026"
+date = "2026-12-11"
+added_on = 2026-12-12
+authors = ["Samuel D. Owoso", "Ronald N. Zuckermann", "Ken A. Dill", "Donghui Zhang"]
+title = "Random hydrophobic–polar chains collapse and catalyze: Implications for origins of life"
+venue = "Proceedings of the National Academy of Sciences 123 (52), e2624518123"
+link = "https://doi.org/10.1073/pnas.2624518123"
+finding = """
+A laboratory test of the idea that life's first catalysts did not need special sequences. The team
+made random chains of two kinds of building block, one that avoids water and one that mixes with it,
+using protein-like molecules called peptoids. Large parts of the space of random sequences, including
+chains only 12 units long, folded into compact single-chain shapes in water, with folding energies
+comparable to modern proteins, and under a steady supply of building blocks and cycling acidity they
+helped link amino acids into chains up to 60 units long. The authors read this as a route from
+chemistry to biology that draws on whole haystacks of sequences rather than rare needles. It shows
+folding and help with chain-building, not a molecule that copies itself, and gives no number for how
+improbable the start of life is."""
+factors = ["life"]
+explanations = ["rare-life"]
+moved_range = false
+
+notes = "Logged by the weekly reading of 2026-12-12 (data/readings/2026-12-12.toml), which found it in Crossref's listing of the journal by date (published online 2026-12-11). The publisher's page refused the fetch, so it was judged on the abstract in Crossref's record (abstract only); the full text was not read. The range for the chance life starts is not moved by a reading."

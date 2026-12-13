@@ -1,0 +1,406 @@
+# The weekly reading of 2026-12-12 (docs/weekly-reading.md). Written once and never edited.
+
+id = "2026-12-12"
+date = 2026-12-12
+ran_at = "2026-12-13T03:13:00Z"
+run_by = "scheduled"
+window = "The 14 days from 2026-11-28 to 2026-12-12 (the newest earlier reading, 2026-12-05, is shorter); preprints submitted from 2026-11-25 were also treated as candidates, since arXiv announces a day or two late."
+pages_opened = "4 pages tried by WebFetch, 3 opened: the page test (https://arxiv.org/abs/2607.09460, Project Hephaistos IV, opened, title confirmed, submitted 2026-07-10) and the arXiv abstract pages of 2612.12114 (Marcy) and 2612.05154 (Tao and colleagues). The publisher's page for Owoso and colleagues in the Proceedings of the National Academy of Sciences refused the fetch (HTTP 403), so its abstract in Crossref was read instead. By curl: the 43 arXiv listings, whose in-window entries were read by their abstracts in arXiv's record, one arXiv record lookup for the two papers above, the 22 Crossref journal listings (two retried after an empty reply), and 6 Crossref records of journal candidates."
+journals_checked = "All ten journals of step 1a listed through Crossref for 2026-11-28 to 2026-12-12, each by publication date and by online date (20 listings; the International Journal of Astrobiology's publication-date listing and Acta Astronautica's online-date listing returned an empty reply the first time and nothing on retry): 40 titles read (International Journal of Astrobiology 2, Astrobiology 1, Nature Astronomy 8, Science Advances 0, Nature 2, Science 3, PNAS 3, The Astrophysical Journal 1, Icarus 13, Acta Astronautica 7), 5 looked up in Crossref: Owoso and colleagues on random chains that fold and help build chains (PNAS, abstract only), handed to the records on whether life starts and on rare life; Naraoka and colleagues on polyphosphates in Bennu samples (Nature Astronomy, abstract only), handed to the record on whether life starts; Salazar and Wordsworth on Venus's lost habitability (Nature Astronomy, no abstract), handed to the record on habitable planets; Sneed and colleagues on ultraviolet light and biosignatures for TRAPPIST-1 e (The Astrophysical Journal, abstract only), handed to the record on rare life; and Garrett's 'Beyond the Beacon' on competition after a detection (Acta Astronautica, no abstract), which by its title bears on no record's test. The other titles, among them the four already seen in the reading of 2026-12-05 (Atencio; Szocik and colleagues; Ehlmann and Wordsworth; Myburgh and colleagues), were judged by title."
+limits = "The web search tool cannot filter by date and returned nothing dated inside the window that bore on any test except Marcy's preprint, so the web-search findings rest on search extracts with pages not opened. The arXiv listings are date-sorted but cover arXiv only; most returned nothing newer than the window's start, several caught unrelated papers by a shared word, and in-window entries were judged by their abstracts in arXiv's record. Journals were listed for the ten journals of step 1a only, and the publisher's page for the PNAS paper would not open. Mission pages and news archives were not checked, and claims-to-check lists were not worked, as the procedure says."
+records_read = 40
+searches = 84
+commit_before = "af3a7ef"
+
+
+[[item]]
+record = "star-formation"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22star+formation+history%22+AND+%28abs%3AGalaxy+OR+abs%3A%22Milky+Way%22%29+AND+abs%3Adisc&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "Milky Way star formation rate measurement new study 2026",
+]
+found = "The only in-window entry in the disc star-formation listing was a survey of dwarf galaxies 10 to 45 megaparsecs away with the MUSE spectrograph (arXiv 2612.11140, 2026-12-07), which measures other galaxies, not this one. The web search's newest relevant items were a February 2026 study of the galaxy's star-formation history (peak 9 to 10 billion years ago) and the aluminum-26 estimate of four to eight solar masses a year, both inside the range and seen in search extracts only."
+
+[[item]]
+record = "planets"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22occurrence+rate%22+AND+%28abs%3Amicrolensing+OR+abs%3A%22radial+velocity%22%29+AND+abs%3Aplanets&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "fraction of red dwarf stars without planets survey published December 2026",
+]
+found = "The occurrence-rate listing's newest entry was still the predicted Webb yields of giant planets around white dwarfs (arXiv 2611.36571, 2026-11-26), which gives no share of stars without planets. The web search returned only older red-dwarf counts, such as the Harvard-Smithsonian finding that giant planets orbit fewer than 2% of small red dwarfs, from a search extract with no date in the window."
+
+[[item]]
+record = "habitable-planets"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22habitable+zone%22+AND+%28abs%3A%22occurrence+rate%22+OR+abs%3A%22occurrence+rates%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "rocky exoplanet atmosphere JWST TRAPPIST-1 result December 2026",
+  "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date:2026-11-28,until-pub-date:2026-12-12&rows=100&select=DOI,title,published,published-online,type",
+]
+found = "The habitable-zone occurrence-rate listing still ended at an entry of 2026-08-19, so there is no new count per star. Crossref listed Salazar and Wordsworth's 'No recent long-lived habitable states on Venus due to spin–climate interaction' (Nature Astronomy, 2026-12-07; no abstract in the record), judged by its title as being about Venus alone, and the web search returned only TRAPPIST-1 results from 2023 to 2025, from search extracts."
+
+[[item]]
+record = "life"
+verdict = "noted"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3Aabiogenesis+OR+abs%3A%22origin+of+life%22%29+AND+%28abs%3Aself-replicating+OR+abs%3Areplicator+OR+abs%3Aautocatalytic%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "biosignature evidence life beyond Earth news December 2026",
+  "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date:2026-11-28,until-pub-date:2026-12-12&rows=100&select=DOI,title,published,published-online,type&query.bibliographic=life+biosignature+habitable+extraterrestrial+technosignature+Mars+Enceladus+Europa+exoplanet",
+  "https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date:2026-11-28,until-pub-date:2026-12-12&rows=100&select=DOI,title,published,published-online,type",
+]
+reused = ["\"https://api.crossref.org/journals/2397-3366/works?filter=from-pub-date:2026-11-28,until-pub-date:2026-12-12&rows=100&select=DOI,title,published,published-online,type\" was first run for habitable-planets; the same Nature Astronomy listing carried the Bennu polyphosphate paper, which reports chemistry beyond Earth that this factor's test on chemical signatures of life asks to be weighed."]
+found = "Crossref's listing of the Proceedings of the National Academy of Sciences carried Owoso and colleagues' experiment (published 2026-12-11, abstract only), in which random chains of water-avoiding and water-loving units folded like small proteins and helped build chains up to 60 units long: a laboratory step on how life's chemistry might start, though not a self-copying molecule, so it is logged and the range, which a reading may not move, stays. Polyphosphates in samples from asteroid Bennu (Naraoka and colleagues, Nature Astronomy, 2026-12-11, abstract read in Crossref) are chemistry without life. The self-copying-chemistry listing had nothing newer than 2026-11-04, and the web search found no sign of life announced in the window."
+sources = ["https://doi.org/10.1073/pnas.2624518123", "https://api.crossref.org/works/10.1073/pnas.2624518123"]
+publications = ["owoso-2026"]
+
+[[item]]
+record = "intelligence"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22technological+intelligence%22+OR+abs%3A%22intelligent+life%22%29+AND+%28abs%3Aprobability+OR+abs%3Aevolution+OR+abs%3Aconvergence%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "evolution of intelligence probability study complex life fossil record December 2026",
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22hard+steps%22+OR+%28abs%3A%22Great+Filter%22+AND+abs%3Aevolution%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+]
+reused = ["\"https://export.arxiv.org/api/query?search_query=abs%3A%22hard+steps%22+OR+%28abs%3A%22Great+Filter%22+AND+abs%3Aevolution%29&sortBy=submittedDate&sortOrder=descending&max_results=25\" was first run for great-filter-behind-us; here it was read for any new number on how often intelligence follows from life, and it showed only Díaz-Pachón's bounds, already logged under this factor."]
+found = "The technological-intelligence listing had nothing newer than 2026-11-14. The hard-steps listing again returned Díaz-Pachón's analysis of 2026-12-03 (arXiv 2612.04955), already in the log since the reading of 2026-12-05, and nothing newer that bears on the test; the web search returned only older work such as the 2023 'Children of time' paper, from search extracts."
+
+[[item]]
+record = "detectable"
+verdict = "noted"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Breakthrough+Listen%22+OR+ti%3ASETI+OR+ti%3Atechnosignatures%29+AND+%28abs%3Atransmitters+OR+abs%3A%22EIRP%22+OR+abs%3Anon-detection%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "Breakthrough Listen SETI technosignature search limits new paper December 2026",
+  "https://export.arxiv.org/api/query?search_query=abs%3Abeacon+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignature+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+]
+reused = ["\"https://export.arxiv.org/api/query?search_query=abs%3Abeacon+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignature+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25\" was first run for everyone-listens-nobody-transmits; it returned Marcy's limit on beacons aimed at Earth from nearby stars, which is the kind of survey limit on nearby transmitters this factor's test says is logged here."]
+found = "Marcy's 'Extraterrestrial Silence within 100 Light Years Despite Earth's Detectable Biosphere' (arXiv 2612.12114, submitted 2026-12-07, abstract read on arXiv's page) argues that beacons of only tens of megawatts aimed at Earth from within 100 light years would already have been seen, so none is likely there. It limits deliberate signals from the whole chain of factors rather than isolating how often civilizations stay quiet, so it is logged and the range stays. The MeerKAT galaxy-cluster search (Uno and colleagues, 2026-12-01) is already in the log, and the FAST search toward K2-18 (Tao and colleagues, arXiv 2612.05154, 2026-12-03) found no candidate but states no power limit."
+sources = ["https://arxiv.org/abs/2612.12114", "https://arxiv.org/abs/2612.05154"]
+publications = ["marcy-2026"]
+
+[[item]]
+record = "lifetime"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Great+Filter%22+OR+abs%3A%22civilization+lifetime%22+OR+abs%3A%22civilisation+lifetime%22+OR+abs%3A%22existential+risk%22%29+AND+%28abs%3ASETI+OR+abs%3AFermi+OR+abs%3ADrake+OR+abs%3Aextraterrestrial%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "how long do technological civilizations last estimate study 2026",
+]
+found = "The lifetime listing had nothing newer than 2026-11-24. The web search's newest items were Rahvar and Rouhani's upper bound of about 5,000 years (arXiv 2602.22252, February 2026) and the April 2026 preprint on collapse and recovery of Earth's technosphere (arXiv 2604.13774), both older than the window and seen in search extracts."
+
+[[item]]
+record = "complex-cells-are-rare"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22eukaryotic+cell%22+AND+%28abs%3Aevolution+OR+abs%3Amitochondria+OR+abs%3Aenergetics%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "eukaryote origin endosymbiosis complex cells new discovery 2026",
+]
+found = "The listing on the origin of complex cells had nothing newer than 2025-09-24. The web search's newest relevant item was a September 2026 Il Foglio report on a Nature paper about an archaeon and a bacterium living together, a possible step toward the first complex cell, which is not a second origin and falls outside the window; it was seen in a search extract only."
+
+[[item]]
+record = "great-filter-behind-us"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22hard+steps%22+OR+%28abs%3A%22Great+Filter%22+AND+abs%3Aevolution%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "Great Filter Fermi paradox new paper hard step argument late 2026",
+]
+found = "The hard-steps listing's in-window entries were Díaz-Pachón's analysis (arXiv 2612.04955, 2026-12-03), already in the log, and a paper on language-model agents that matched only the words 'hard step' (arXiv 2612.11030, 2026-12-07). The web search's newest item was Prokopenko and colleagues' May 2026 preprint on the hard steps (arXiv 2605.04498), seen in a search extract."
+
+[[item]]
+record = "hostile-galaxy"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22galactic+habitable+zone%22+OR+%28abs%3A%22gamma-ray+bursts%22+AND+abs%3Alife%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "gamma-ray burst supernova mass extinction Earth evidence study 2026",
+]
+found = "The gamma-ray-burst listing had nothing newer than 2026-10-14. The web search found a March 2026 preprint modeling how bursts affect complex life (arXiv 2603.18250), which says life under water is expected to survive the first blast, and older supernova work by Fields and colleagues; none is dated in the window, all from search extracts."
+
+[[item]]
+record = "no-paradox-just-wide-ranges"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22Sandberg%22+OR+%28abs%3A%22Drake+equation%22+AND+abs%3Aprobability%29+OR+abs%3A%22alone+in+the+galaxy%22&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "Drake equation uncertainty alone in galaxy new analysis 2026",
+]
+found = "The Drake-equation uncertainty listing had nothing newer than 2026-10-01. The web search's newest item was Baak and Snoek's March 2026 preprint treating humanity's existence as data (arXiv 2603.02372), outside the window and seen in a search extract."
+
+[[item]]
+record = "rare-earth"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22terrestrial+exoplanet%22+OR+abs%3A%22rocky+exoplanet%22%29+AND+%28abs%3A%22secondary+atmosphere%22+OR+abs%3A%22bare+rock%22+OR+abs%3Aobliquity%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "plate tectonics on exoplanets rare Earth study 2026",
+]
+found = "The rare-Earth listing had nothing newer than 2026-11-12. The web search returned a 2026 Space Science Reviews article by Spohn and colleagues treating plate tectonics as possibly important but rare, and a 2026 Europlanet abstract, both undated within the year and seen in search extracts; nothing in the window measures how common moving continents or kept atmospheres are."
+
+[[item]]
+record = "rare-intelligence"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3Acognition+OR+abs%3A%22brain+size%22%29+AND+%28abs%3Aextraterrestrial+OR+abs%3Aastrobiology+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "animal tool use cumulative culture convergent intelligence study December 2026",
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22great+filter%22+OR+abs%3A%22hard+steps%22&sortBy=submittedDate&sortOrder=descending&max_results=25",
+]
+reused = ["\"https://export.arxiv.org/api/query?search_query=abs%3A%22great+filter%22+OR+abs%3A%22hard+steps%22&sortBy=submittedDate&sortOrder=descending&max_results=25\" was first run for great-filter-ahead; for this record it was checked for any new argument that intelligence on Earth needed an unlikely chain of steps, and the only such paper was already logged."]
+found = "The convergent-intelligence listing had nothing newer than 2026-08-18, and the web search returned only reviews of animal culture from 2018 to 2021, from search extracts. The Great Filter listing showed Díaz-Pachón's hard-steps analysis of 2026-12-03, already in the log, and nothing new."
+
+[[item]]
+record = "rare-life"
+verdict = "noted"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22prebiotic%22+OR+abs%3A%22RNA+world%22%29+AND+%28abs%3Areplicator+OR+abs%3Aautocatalytic+OR+abs%3A%22emergence+of+life%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "origin of life chemistry experiment self-replicating RNA breakthrough December 2026",
+  "https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date:2026-11-28,until-pub-date:2026-12-12&rows=100&select=DOI,title,published,published-online,type&query.bibliographic=life+biosignature+habitable+extraterrestrial+technosignature+Mars+Enceladus+Europa+exoplanet",
+  "https://api.crossref.org/journals/1538-4357/works?filter=from-pub-date:2026-11-28,until-pub-date:2026-12-12&rows=100&select=DOI,title,published,published-online,type&query.bibliographic=life+biosignature+habitable+extraterrestrial+technosignature+Mars+Enceladus+Europa+exoplanet",
+]
+reused = ["\"https://api.crossref.org/journals/1091-6490/works?filter=from-pub-date:2026-11-28,until-pub-date:2026-12-12&rows=100&select=DOI,title,published,published-online,type&query.bibliographic=life+biosignature+habitable+extraterrestrial+technosignature+Mars+Enceladus+Europa+exoplanet\" was first run for life; it carried Owoso and colleagues' experiment, which tests whether working chemistry needs rare special sequences, the question of how readily life's chemistry arises that weakens this explanation."]
+found = "Owoso and colleagues (Proceedings of the National Academy of Sciences, 2026-12-11, abstract only) found that random, unselected chains fold and help build longer chains, which bears on this record's weakening test of life's chemistry arising readily, though it stops short of self-copying chemistry. Sneed and colleagues (The Astrophysical Journal, 2026-12-10, abstract only) show that uncertainty in TRAPPIST-1's ultraviolet light can make a lifeless planet's air look like a living one's, a modeling result rather than a survey of planets. The origin-of-life listing had nothing newer than 2026-11-07, and the web search's newest item was a Quanta piece of 2026-11-09 on the RNA world, from a search extract."
+sources = ["https://doi.org/10.1073/pnas.2624518123", "https://api.crossref.org/works/10.1073/pnas.2624518123"]
+publications = ["owoso-2026"]
+
+[[item]]
+record = "rare-technology"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22ocean+planet%22+OR+abs%3A%22land+fraction%22+OR+abs%3A%22subaerial+land%22%29+AND+%28abs%3Ahabitability+OR+abs%3Atechnology%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "ocean worlds water worlds common exoplanets no land technology study 2026",
+]
+found = "The ocean-world listing had nothing newer than 2026-08-12. The web search found only the long-running debate over how common water worlds are, including an ETH Zürich study finding deep-water sub-Neptunes unlikely, with no date in the window, from search extracts."
+
+[[item]]
+record = "we-are-early"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22TRAPPIST-1%22+OR+abs%3A%22LHS+1140%22%29+AND+abs%3Aatmosphere+AND+abs%3AJWST&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "grabby aliens we are early red dwarf habitability new paper 2026",
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22hard+steps%22+OR+%28abs%3A%22Great+Filter%22+AND+abs%3Aevolution%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+]
+reused = ["\"https://export.arxiv.org/api/query?search_query=abs%3A%22hard+steps%22+OR+%28abs%3A%22Great+Filter%22+AND+abs%3Aevolution%29&sortBy=submittedDate&sortOrder=descending&max_results=25\" was first run for great-filter-behind-us; read here for timing arguments about when observers like us should appear, it returned only the already-logged Díaz-Pachón analysis."]
+found = "The red-dwarf listing's newest entry was Amaro and colleagues' study of TRAPPIST-1's changing brightness in Hubble data (arXiv 2612.17311, 2026-12-10), about the star's activity, not whether its planets can be lived on. The web search returned Kipping's October 2025 'Solar Hegemony' paper and 2026 flare studies, outside the window."
+
+[[item]]
+record = "berserkers"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22technosignature%22+AND+%28abs%3A%22solar+system%22+OR+abs%3Aprobe+OR+abs%3Aartifact%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "self-replicating probes berserker hypothesis artificial object solar system 2026",
+]
+found = "The listing's only in-window entry was the MeerKAT galaxy-cluster search of 2026-12-01, already in the log, which says nothing of destroyed civilizations. The web search's newest item was Ellery's 2025 preprint on traces self-copying probes might leave (arXiv 2510.00082), from a search extract."
+
+[[item]]
+record = "civilisations-burn-out"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22sustainability%22+AND+%28abs%3Aexocivilization+OR+abs%3A%22technological+civilization%22+OR+abs%3A%22planetary+boundaries%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "civilization collapse model sustainability planet coupled model study 2026",
+]
+found = "The civilization-and-planet listing had nothing newer than 2026-11-03. The web search returned an August 2026 review of 314 social-environmental models on the Copernicus preprint server and older work by Frank and colleagues, none in the window, from search extracts."
+
+[[item]]
+record = "great-filter-ahead"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22great+filter%22+OR+abs%3A%22hard+steps%22&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "artificial intelligence technology inevitable dangerous Great Filter ahead of us argument 2026",
+]
+found = "The Great Filter listing's in-window entries were Díaz-Pachón's analysis (2026-12-03), already in the log, and an unrelated paper on language-model agents (2026-12-07). The web search's newest papers were Dougan's February 2026 preprint on population decline as a filter (arXiv 2602.08188) and older work on artificial intelligence as the filter, from search extracts."
+
+[[item]]
+record = "natural-catastrophes"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22gamma-ray+burst%22+OR+abs%3Asupernova+OR+abs%3Asuperflare%29+AND+%28abs%3A%22extinction%22+OR+abs%3Abiosphere%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "asteroid impact supervolcano frequency planetary defense civilization risk study 2026",
+]
+found = "The listing's only in-window entry was early observations of a type Ia supernova in another galaxy, SN 2026ahvu (arXiv 2612.16661, 2026-12-10), which says nothing about how often planets are struck. The web search returned a September 2026 explainer on a Yellowstone eruption and older comment by Cassidy and Mani, from search extracts."
+
+[[item]]
+record = "self-destruction"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22civilization%22+OR+abs%3A%22civilisation%22%29+AND+%28abs%3A%22self-destruction%22+OR+abs%3A%22collapse%22+OR+abs%3A%22catastrophic+risk%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "extinction risk existential catastrophe estimate this century new study December 2026",
+  "industrial pollution technosignature exoplanet atmosphere CFC NO2 detectability 2026",
+]
+found = "The self-destruction listing had nothing newer than 2026-11-06. The web searches returned only older risk estimates, such as Ord's one in six by 2120, and work from 2021 to 2025 on detecting industrial gases in other planets' air, all from search extracts and none dated in the window."
+
+[[item]]
+record = "ships-in-the-night"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22SETI%22+OR+abs%3Atechnosignature%29+AND+%28abs%3Alongevity+OR+abs%3Alifetime+OR+abs%3A%22transient%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "civilizations detectable lifetime overlap in time SETI argument 2026",
+]
+found = "The listing on overlapping lifetimes had nothing newer than 2026-10-30. The web search's newest item was Rahvar and Rouhani's argument of February 2026 that civilizations must be short-lived if common, with older work by Grimaldi and Balbi, from search extracts."
+
+[[item]]
+record = "aestivation"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Kardashev%22+OR+abs%3A%22Dyson%22%29+AND+%28abs%3A%22cosmic+expansion%22+OR+abs%3A%22far+future%22+OR+abs%3A%22waste+heat%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "aestivation hypothesis computation cold universe Sandberg critique 2026",
+]
+found = "The aestivation listing had nothing newer than 2026-10-15. The web search found only the 2017 proposal and the 2019 reply by Bennett, Hanson and Riedel, from search extracts."
+
+[[item]]
+record = "dark-forest"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22METI%22+OR+abs%3A%22messaging+extraterrestrial%22+OR+abs%3A%22active+SETI%22%29+OR+%28abs%3A%22concealment%22+AND+abs%3Atechnosignature%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "dark forest hypothesis game theory silence model paper 2026",
+]
+found = "The listing's in-window entries matched only by shared words: a study of detecting forming planets in dusty disks (arXiv 2612.04001, 2026-12-02) and a paper on parallel mining of digital ledgers (arXiv 2612.03741, 2026-12-02). The web search returned undated game-theory essays and unreviewed Zenodo records, from search extracts."
+
+[[item]]
+record = "everyone-listens-nobody-transmits"
+verdict = "noted"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3Abeacon+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignature+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "Marcy extraterrestrial silence 100 light years beacons Earth biosphere",
+]
+found = "The listing returned Marcy's preprint of 2026-12-07 (arXiv 2612.12114), which argues that any civilization within 100 light years could see Earth's life and that a beacon from one would have been found, so none is sending to us; that bears directly on the claim that nobody transmits, and it is logged. The web search found it reported by Astrobiology.com on 2026-12-10, from a search extract."
+sources = ["https://arxiv.org/abs/2612.12114"]
+publications = ["marcy-2026"]
+
+[[item]]
+record = "expansion-stalls"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22Fermi+paradox%22+AND+%28abs%3Asettlement+OR+abs%3Acolonization+OR+abs%3Aexpansion+OR+abs%3Avoids%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "percolation galactic settlement simulation voids expansion civilizations 2026",
+]
+found = "The settlement-front listing had nothing newer than 2026-10-21. The web search returned the European Space Agency's galactic-settlements project page of September 2025 and older percolation models, from search extracts."
+
+[[item]]
+record = "interstellar-travel-impractical"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22interstellar+flight%22+OR+abs%3A%22interstellar+travel%22+OR+abs%3A%22relativistic+spacecraft%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "interstellar probe light sail dust erosion Breakthrough Starshot study 2026",
+]
+found = "The interstellar-flight listing had nothing newer than 2026-11-07. The web search's newest item was a Caltech-led sail-material paper of 2026-07-22, about light absorption rather than dust damage, from a search extract."
+
+[[item]]
+record = "inward-turn"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Dyson+sphere%22+OR+abs%3Amegastructure+OR+abs%3AKardashev%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "declining public interest space exploration virtual reality turning inward civilization study 2026",
+]
+found = "The listing had nothing newer than 2026-10-27. The web search returned 2026 opinion polls on space travel, such as a spring survey finding 24% of travelers interested in visiting the Moon, which are polls rather than a measured turn inward, from search extracts."
+
+[[item]]
+record = "life-under-ice"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3AEnceladus+OR+abs%3AEuropa%29+AND+%28abs%3Abiosignature+OR+abs%3A%22life+detection%22+OR+abs%3Ahydrothermal+OR+abs%3Aplume%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "Enceladus Europa ocean life detection Europa Clipper news December 2026",
+]
+found = "The ice-moon listing had nothing newer than 2026-10-13, and the web search's newest item was the October 2025 report of new organic molecules from Enceladus, with no claim of life. Icarus listed 'Tale of two sugars: Trehalose and hyaluronic acid in a frozen Enceladus-analog brine' (December 2026), a laboratory study judged by its title as not bearing on whether the oceans hold life."
+
+[[item]]
+record = "listening-the-wrong-way"
+verdict = "noted"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3Atechnosignature+OR+abs%3Atechnosignatures%29+AND+%28abs%3Aradio+OR+abs%3Aoptical+OR+abs%3Alaser+OR+abs%3Ainfrared%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "new SETI method technosignature detection novel signal type 2026",
+  "https://export.arxiv.org/api/query?search_query=abs%3Abeacon+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignature+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+]
+reused = ["\"https://export.arxiv.org/api/query?search_query=abs%3Abeacon+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignature+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25\" was first run for everyone-listens-nobody-transmits; its result argues that nearby civilizations would have strong reasons to send recognizable beacons and that the standard methods would catch them, which is named as weakening this explanation."]
+found = "The listing's in-window entry was Tao and colleagues' new filtering method for FAST's narrowband searches, applied to K2-18 with no credible candidate (arXiv 2612.05154, 2026-12-03, abstract read). Marcy's preprint of 2026-12-07 argues that a civilization able to see Earth's life would have reason to beacon to us and that standard radio and laser searches would have caught one, which bears on this record's weakening test and is logged. The web search returned 2026 proposals for broadband searches, from search extracts."
+sources = ["https://arxiv.org/abs/2612.12114", "https://arxiv.org/abs/2612.05154"]
+publications = ["marcy-2026"]
+
+[[item]]
+record = "no-interest-in-contact"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Fermi+paradox%22+OR+abs%3A%22great+silence%22+OR+abs%3Aextraterrestrial%29+AND+%28abs%3Amotive+OR+abs%3Aincentive+OR+abs%3Abehavior+OR+abs%3Asociological+OR+abs%3A%22game+theory%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "METI messaging extraterrestrial intelligence debate why aliens would not contact us 2026",
+]
+found = "The listing's only in-window entry was a model of iron meteoroids entering Earth's air (arXiv 2612.07468, 2026-12-04), caught by a shared word. The web search returned the older debate over sending messages, with no 2026 development, from search extracts."
+
+[[item]]
+record = "not-looked-long-enough"
+verdict = "noted"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3ASETI+AND+%28abs%3A%22all-sky%22+OR+abs%3A%22upper+limit%22+OR+abs%3A%22non-detection%22+OR+abs%3A%22transmitter%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "how much of the sky has SETI searched completeness haystack fraction 2026",
+  "https://export.arxiv.org/api/query?search_query=abs%3Abeacon+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignature+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+]
+reused = ["\"https://export.arxiv.org/api/query?search_query=abs%3Abeacon+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignature+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25\" was first run for everyone-listens-nobody-transmits; Marcy sums how complete past searches are for beacons from nearby stars, which is the measure of how far searching has gone that this explanation turns on."]
+found = "Marcy's preprint of 2026-12-07 (arXiv 2612.12114) argues that searches already made are sensitive enough to rule out beacons of tens of megawatts aimed at Earth from within 100 light years, a claim of completeness for one kind of signal nearby, and it is logged. The listing's in-window entry was the MeerKAT galaxy-cluster search of 2026-12-01, already in the log, and the web search found only Wright and colleagues' 2018 estimate of how little of the search space has been covered."
+sources = ["https://arxiv.org/abs/2612.12114"]
+publications = ["marcy-2026"]
+
+[[item]]
+record = "planetarium"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22planetarium+hypothesis%22+OR+%28abs%3A%22violation%22+AND+abs%3A%22isotropy%22+AND+abs%3A%22cosmological+principle%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "planetarium hypothesis anomaly cosmology tension unexplained sky observation 2026",
+]
+found = "The listing had nothing newer than 2026-04-15. The web search returned reviews of cosmology's open tensions, such as the January 2026 review by Di Valentino and colleagues, which are not seams in the sky at a fixed distance, from search extracts."
+
+[[item]]
+record = "quiet-maturity"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Dyson+swarm%22+OR+abs%3A%22partial+Dyson%22%29+AND+%28abs%3Ainfrared+OR+abs%3A%22waste+heat%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "Dyson sphere waste heat infrared candidates computing civilization search 2026",
+]
+found = "The partial-swarm listing had nothing newer than 2026-08-31. The web search's newest items were the Project Hephaistos papers of July 2026, which trace two candidates to background galaxies, and a January 2026 limit on galaxies hosting waste heat, both outside the window."
+
+[[item]]
+record = "shouting-is-costly"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3ASETI+AND+%28abs%3Aintermittent+OR+abs%3A%22duty+cycle%22+OR+abs%3A%22transient+signals%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "galactic plane radio transient survey brief repeating artificial pulse SETI 2026",
+]
+found = "The listing had nothing newer than 2026-11-24. The web search returned astrophysical transient surveys of the galactic plane, such as the Galactic Plane Monitor's 72 epochs from 2022 to 2025, and no search for brief artificial pulses dated in the window."
+
+[[item]]
+record = "simulation"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22simulation+hypothesis%22+OR+abs%3A%22simulated+reality%22+OR+%28abs%3A%22discrete+spacetime%22+AND+abs%3Atest%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "is the universe a simulation physics test discrete spacetime result 2026",
+]
+found = "The listing had nothing newer than 2026-10-07. The web search returned only unreviewed 2026 preprints on discrete spacetime and the 2012 lattice-simulation test by Beane and colleagues, from search extracts."
+
+[[item]]
+record = "they-are-already-here"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%223I%2FATLAS%22+AND+%28abs%3Anongravitational+OR+abs%3Aanomal%2A+OR+abs%3Aartificial%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "3I/ATLAS interstellar object anomaly natural explanation study December 2026",
+]
+found = "The listing had nothing newer than 2026-10-28. The web search returned 2025 and early-2026 coverage of the interstellar comet 3I/ATLAS, which most agencies class as natural, and nothing dated in the window, from search extracts."
+
+[[item]]
+record = "they-became-machines"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=%28abs%3A%22post-biological%22+OR+abs%3A%22machine+intelligence%22+OR+abs%3A%22artificial+superintelligence%22%29+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignatures%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "post-biological machine civilizations alien AI SETI paper 2026",
+]
+found = "The listing had nothing newer than 2026-04-23. The web search found a November 2026 preprint on preprints.org proposing cold, far-infrared radiators as a sign of machine civilizations, a proposal rather than a detection, seen only in a search extract."
+
+[[item]]
+record = "transcension"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22transcension+hypothesis%22+OR+%28abs%3A%22black+holes%22+AND+abs%3A%22extraterrestrial+civilizations%22%29+OR+%28abs%3A%22black+hole%22+AND+abs%3Atechnosignature%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "transcension hypothesis black holes advanced civilizations inner space paper 2026",
+]
+found = "The listing had nothing newer than 2026-10-27. The web search's newest item was a Cambridge Open Engage preprint of 2026-07-07, 'The Fermi paradox and the supercivilization hypothesis', which is an argument rather than evidence, from a search extract."
+
+[[item]]
+record = "zoo-hypothesis"
+verdict = "quiet"
+queries = [
+  "https://export.arxiv.org/api/query?search_query=abs%3A%22zoo+hypothesis%22+OR+abs%3A%22great+silence%22+OR+%28abs%3A%22Fermi+paradox%22+AND+abs%3Adeliberate%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+  "zoo hypothesis aliens watching Earth deliberate avoidance new argument 2026",
+]
+found = "The listing had nothing newer than 2026-05-30. The web search returned Crawford and Schulze-Makuch's 2024 'zoo hypothesis or nothing' paper and older coverage, from search extracts."
