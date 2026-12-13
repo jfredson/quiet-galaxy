@@ -4,6 +4,7 @@ Every change to a range, a record, the method or the site, with absolute dates. 
 
 ## 2026-12-13
 
+- **The headline now says plainly what it counts, and the About page no longer adopts the 2018 paper's claim that the silence is not a paradox** (Drift Review, first sitting on The Quiet Galaxy). The About page's "The three numbers" section gains a paragraph: all three figures count only civilizations that could be detected now, so one that died out or never became detectable counts as none, and the chance that life exists elsewhere, or that anyone else has ever existed, is at least as high and is not estimated. The home page's panel says the same in one line, linked to that section. In "Why a spread, not a point", the paper's claim stays as theirs; the site's own sentence now says only that on its ranges a quiet sky is the more likely result, that this rests mainly on how uncertain the start of life is, and that the method does not use the silence as evidence. Wording only; no range, figure or record moves.
 - **The site now uses American spelling, and one news post has a new address.** The post on three radio searches that found nothing moved to /news/2026-12-11-three-radio-searches-for-other-civilizations-found-nothing/ so that its address matches its title. The old address, and the old address of its share image, now forward to the new ones permanently, so links already shared still work. The explanation that civilizations burn out keeps its address, /explanations/civilisations-burn-out/. No range, estimate or number changes.
 
 ## 2026-12-12
