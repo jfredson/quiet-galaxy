@@ -1,0 +1,22 @@
+# Publication record. Layout in docs/record-schema.md. Logged 2026-12-13 from a review of
+# origin-of-life research against the life factor. Append-only.
+
+id = "moody-2024"
+date = "2024-07-12"
+added_on = 2026-12-13
+authors = ["Edmund R. R. Moody", "Sandra Álvarez-Carretero", "Tara A. Mahendrarajah", "James W. Clark", "Holly C. Betts", "Nina Dombrowski", "Lénárd L. Szánthó", "Richard A. Boyle", "Stuart Daines", "Xi Chen", "Nick Lane", "Ziheng Yang", "Graham A. Shields", "Gergely J. Szöllősi", "Anja Spang", "Davide Pisani", "Tom A. Williams", "Timothy M. Lenton", "Philip C. J. Donoghue"]
+title = "The nature of the last universal common ancestor and its impact on the early Earth system"
+venue = "Nature Ecology & Evolution 8, 1654-1666 (2024), doi 10.1038/s41559-024-02461-1"
+link = "https://doi.org/10.1038/s41559-024-02461-1"
+finding = """
+Dates the last common ancestor of all living things to about 4.2 billion years ago (4.09 to 4.33),
+from the timing of genes that were copied before it lived. By then it was already a microbe of
+modern grade, with a genome of about 2,600 proteins and an early immune system, living in an
+established community of other microbes. If so, life was running within about 400 million years of
+Earth forming, which is the evidence optimists read as a sign that life starts easily; with one
+example, it shows the start was quick here, not how often it happens elsewhere."""
+factors = ["life"]
+explanations = ["rare-life", "great-filter-behind-us"]
+moved_range = false
+
+notes = "Venue, authors and date checked on 2026-12-13 against the Crossref record; the finding against the abstract (Europe PMC)."

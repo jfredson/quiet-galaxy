@@ -1,0 +1,20 @@
+# Library record: Sara Imari Walker's book. Layout in docs/record-schema.md. Written 2026-12-13.
+
+id = "life-as-no-one-knows-it"
+title = "Life as No One Knows It: The Physics of Life's Emergence"
+maker = "Sara Imari Walker"
+year = 2024
+kind = "book"
+explanations = ["rare-life"]
+factors = ["life"]
+link = "https://www.bookbrowse.com/bb_briefs/detail/index.cfm/ezine_preview_number/19232/life-as-no-one-knows-it"
+how = """
+The physicist and astrobiologist argues that we cannot say how common life is until we can say what
+life is, and that the answer is not a chemistry but a history: life is whatever builds objects so
+intricate that only a long chain of selection could have made them. Assembly theory, which she
+developed with the chemist Lee Cronin, counts the fewest steps needed to build an object, and offers
+a way to recognize life that shares none of Earth's chemistry. That is the test the chance that life
+starts most needs, though the theory's threshold for life is disputed."""
+worth_the_time = "Yes, for readers who want the case for measuring life before guessing how common it is; abstract in places."
+
+notes = "Written 2026-12-13. Published August 2024, 272 pages (BookBrowse listing)."
