@@ -115,7 +115,7 @@ const SHORT: Record<string, string> = {
         <span><strong>{head.available ? percent(1 - head.alone_universe) : NOT_YET}</strong> the chance there are others somewhere in the observable universe</span>
         <span>{head.available ? <><strong>{plainNumber(head.median)}</strong> detectable civilizations in our galaxy at the middle of the spread: {medianWords(head.median).replace(/^about one detectable civilization/, 'one')}</> : <><strong>{NOT_YET}</strong> detectable civilizations in our galaxy at the middle of the spread</>}</span>
       </p>
-      <p class="number-foot">{head.available ? <>Played out {plainNumber(head.runs ?? 0)} times from the seven ranges. {head.any_range_first_pass ? 'Every range is a first pass until the outside review has run.' : ''}</> : <>The number appears once the seven pieces have ranges.</>}</p>
+      <p class="number-foot">{head.available ? <>Played out {plainNumber(head.runs ?? 0)} times from the seven ranges. It counts only civilizations that could be detected now: <a href="/about/#the-three-numbers">one that has died out counts as none</a>. {head.any_range_first_pass ? 'Every range is a first pass until the outside review has run.' : ''}</> : <>The number appears once the seven pieces have ranges.</>}</p>
     </aside>
     {latestNews.length > 0 && (
       <aside class="side-news" aria-labelledby="side-news-title">

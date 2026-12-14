@@ -91,7 +91,7 @@ const docs = [
     <h2 id="why-a-spread">Why a spread, not a point</h2>
     <p>
       For decades people plugged a single favorite value into each piece and multiplied, and got whatever number they had hoped for. The trouble is that for most of the seven the honest answer is "somewhere between this and that", and the gap between this and that is often not a factor of two but a factor of a thousand, or a million, or far more. A single value hides that. In 2018 the researchers Anders Sandberg, Eric Drexler and Toby Ord, in a paper called "Dissolving the Fermi Paradox", showed what happens when you keep the uncertainty in: the answer is not a number but a wide spread, and a large part of that spread sits below one civilization per galaxy. On their reading, the silence is not a paradox at all; it is roughly what you should expect given how little we know.
-      {head.available && <> This site's own run gives the same picture: the chance that there are other detectable civilizations in our galaxy right now comes out at {percent(1 - head.alone_galaxy)}.</>}
+      {head.available && <> This site's own run points the same way, but claims less. The chance that there are other detectable civilizations in our galaxy right now comes out at {percent(1 - head.alone_galaxy)}{head.alone_galaxy > 0.5 && <>, so on the ranges used here a quiet sky is the more likely result, not a surprising one</>}. That rests mainly on how uncertain the start of life is (<a href="/factors/life/">its page</a> shows how far the answer moves on that one choice), and the method does not use the silence itself as evidence. So the site does not claim the puzzle is solved.</>}
     </p>
     <p>
       This site follows that method. Each of the seven pieces carries a range, set from the published estimates listed on its page, with a written reason. The multiplication is then run many thousands of times. Each time, a value is picked at random from every piece's range, the seven are multiplied, and the result is kept. The thousands of results are the spread.
@@ -105,6 +105,9 @@ const docs = [
     <h2 id="the-three-numbers">The three numbers, and the width</h2>
     <p>
       From the spread come the three numbers on the home page. The first is the middle of the spread: the value of N such that half the results came out above it and half below. The second is the share of results that came out at one or more, which is the chance that there are other detectable civilizations in our galaxy right now. The third is the same for the whole observable universe: the share of results that, multiplied by the number of galaxies there are, come to at least one.
+    </p>
+    <p>
+      All three count only civilizations that could be detected now. A civilization that arose and died out, or one that never made itself detectable, counts as none. So the chance that life exists somewhere else, or that anyone else has ever existed, is at least as high as these figures, and the method does not estimate it.
     </p>
     <p>
       Beside them sits the width of the argument. Take the most hopeful published estimate of every piece and multiply, then the most pessimistic and multiply. The two results are the ends of the argument as it has actually been made, and the gap between them is the thing a single number hides.
