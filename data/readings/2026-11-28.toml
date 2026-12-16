@@ -20,7 +20,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22star+formation+history%22+AND+%28abs%3AGalaxy+OR+abs%3A%22Milky+Way%22%29+AND+abs%3Adisc&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Milky Way star formation rate new measurement November 2026",
 ]
-found = "The disc star-formation-history listing had nothing submitted on or after 2026-11-11; its newest entry was still the 2026-10-27 paper on cosmic rays in galaxy halos (arXiv 2610.38061). The web search returned only older figures, from Elia and colleagues' Herschel estimate of about 1.7 solar masses a year (2022) to the aluminium-26 estimate of 4 to 8, all inside the range and known from search extracts with no page opened."
+found = "The disc star-formation-history listing had nothing submitted on or after 2026-11-11; its newest entry was still the 2026-10-27 paper on cosmic rays in galaxy halos (arXiv 2610.38061). The web search returned only older figures, from Elia and colleagues' Herschel estimate of about 1.7 solar masses a year (2022) to the aluminum-26 estimate of 4 to 8, all inside the range and known from search extracts with no page opened."
 
 [[item]]
 record = "planets"
@@ -67,7 +67,7 @@ queries = [
   "https://export.arxiv.org/api/query?id_list=2611.32084",
   "how long do technological civilizations last estimate new paper November 2026",
 ]
-found = "The Great Filter and existential-risk listing returned Yu's 'The algorithmic behavioral sink' (arXiv 2611.32084, 2026-11-24, abstract read in arXiv's record), which models falling birth rates as a 'behavioral Great Filter' but gives no number for how long civilisations last. The web search's newest relevant item was Rahvar and Rouhani's February 2026 upper bound of about 5,000 years, already in the log."
+found = "The Great Filter and existential-risk listing returned Yu's 'The algorithmic behavioral sink' (arXiv 2611.32084, 2026-11-24, abstract read in arXiv's record), which models falling birth rates as a 'behavioral Great Filter' but gives no number for how long civilizations last. The web search's newest relevant item was Rahvar and Rouhani's February 2026 upper bound of about 5,000 years, already in the log."
 
 [[item]]
 record = "detectable"
@@ -77,7 +77,7 @@ queries = [
   "https://export.arxiv.org/api/query?id_list=2611.31943",
   "SETI survey no technosignatures found limits nearby stars VLA Sky Survey 2026",
 ]
-found = "Croft (arXiv 2611.31943, submitted 2026-11-24; abstract page opened) searched 210,191 nearby stars for broadband radio in every pass of the VLA Sky Survey from 2017 to 2026 and found no transmitter, so that fewer than about 1.5 in 10,000 Sun-like single stars host a steady one above 10^9 watts per hertz. It is a survey limit, not an argument about how often civilisations go quiet, so it is logged and the range stays. The web search's newest other item was the July 2026 VLA and MeerKAT search of K2-18b, from a search extract."
+found = "Croft (arXiv 2611.31943, submitted 2026-11-24; abstract page opened) searched 210,191 nearby stars for broadband radio in every pass of the VLA Sky Survey from 2017 to 2026 and found no transmitter, so that fewer than about 1.5 in 10,000 Sun-like single stars host a steady one above 10^9 watts per hertz. It is a survey limit, not an argument about how often civilizations go quiet, so it is logged and the range stays. The web search's newest other item was the July 2026 VLA and MeerKAT search of K2-18b, from a search extract."
 sources = ["https://arxiv.org/abs/2611.31943"]
 publications = ["croft-2026"]
 
@@ -106,7 +106,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22galactic+habitable+zone%22+OR+%28abs%3A%22gamma-ray+bursts%22+AND+abs%3Alife%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "gamma-ray burst or nearby supernova life extinction galaxy habitability new research November 2026",
 ]
-found = "The listing on the galactic habitable zone and gamma-ray bursts still stopped at Tsumura's civilisation-network paper of 2026-10-14 (arXiv 2610.20475). The web search's newest item was the March 2026 Bar-Ilan preprint on bursts and extinction (arXiv 2603.18250), which earlier readings have seen; nothing from the window came back."
+found = "The listing on the galactic habitable zone and gamma-ray bursts still stopped at Tsumura's civilization-network paper of 2026-10-14 (arXiv 2610.20475). The web search's newest item was the March 2026 Bar-Ilan preprint on bursts and extinction (arXiv 2603.18250), which earlier readings have seen; nothing from the window came back."
 
 [[item]]
 record = "no-paradox-just-wide-ranges"
@@ -181,7 +181,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22sustainability%22+AND+%28abs%3Aexocivilization+OR+abs%3A%22technological+civilization%22+OR+abs%3A%22planetary+boundaries%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "civilization collapse planetary limits model exoplanet industrial pollution technosignature study 2026",
 ]
-found = "The sustainability listing had nothing newer than 'Limits to research in astrophysics' of 2026-11-03 (arXiv 2611.04727), which is not about civilisations and planets. The web search returned the 2024 papers on waste heat and habitability (arXiv 2409.06737) and on ten scenarios for Earth's next 1,000 years (arXiv 2409.00067), neither from the window, from extracts."
+found = "The sustainability listing had nothing newer than 'Limits to research in astrophysics' of 2026-11-03 (arXiv 2611.04727), which is not about civilizations and planets. The web search returned the 2024 papers on waste heat and habitability (arXiv 2409.06737) and on ten scenarios for Earth's next 1,000 years (arXiv 2409.00067), neither from the window, from extracts."
 
 [[item]]
 record = "great-filter-ahead"
@@ -226,7 +226,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Kardashev%22+OR+abs%3A%22Dyson%22%29+AND+%28abs%3A%22cosmic+expansion%22+OR+abs%3A%22far+future%22+OR+abs%3A%22waste+heat%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "aestivation hypothesis civilizations waiting cold universe computation new analysis 2026",
 ]
-found = "The aestivation listing's newest entry was the 2026-10-15 paper on millimetre-wave SETI with ALMA (arXiv 2610.22266), before the window and not about dormant civilisations. The web search returned only the 2017 paper by Sandberg, Armstrong and Ćirković and the 2019 critique by Bennett, Hanson and Riedel, from extracts."
+found = "The aestivation listing's newest entry was the 2026-10-15 paper on millimeter-wave SETI with ALMA (arXiv 2610.22266), before the window and not about dormant civilizations. The web search returned only the 2017 paper by Sandberg, Armstrong and Ćirković and the 2019 critique by Bennett, Hanson and Riedel, from extracts."
 
 [[item]]
 record = "dark-forest"
@@ -235,7 +235,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22METI%22+OR+abs%3A%22messaging+extraterrestrial%22+OR+abs%3A%22active+SETI%22%29+OR+%28abs%3A%22concealment%22+AND+abs%3Atechnosignature%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "civilization hiding waste heat emissions dark forest strategy model paper 2026",
 ]
-found = "The dark-forest listing's in-window entries were unrelated, such as a Jupiter-like planet paper for direct imaging (arXiv 2611.31419, 2026-11-23) and two computing papers. The web search returned a Cambridge preprint on 'thermodynamic camouflage' by very efficient civilisations and a 2026 WISE limit on galaxy-scale waste heat, neither dated inside the window and both from extracts with no page opened."
+found = "The dark-forest listing's in-window entries were unrelated, such as a Jupiter-like planet paper for direct imaging (arXiv 2611.31419, 2026-11-23) and two computing papers. The web search returned a Cambridge preprint on 'thermodynamic camouflage' by very efficient civilizations and a 2026 WISE limit on galaxy-scale waste heat, neither dated inside the window and both from extracts with no page opened."
 
 [[item]]
 record = "everyone-listens-nobody-transmits"
@@ -253,7 +253,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22Fermi+paradox%22+AND+%28abs%3Asettlement+OR+abs%3Acolonization+OR+abs%3Aexpansion+OR+abs%3Avoids%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "galactic settlement simulation colonization fronts voids stellar motion Fermi paradox 2026 study",
 ]
-found = "The settlement listing's newest entry was still the 2026-10-21 essay on post-biological colonisation of cyberspace (arXiv 2610.29038). The web search returned only the 2019 Carroll-Nellenback and colleagues simulations and a 2024 preprint by Roudenko and Pierre-Boyer, nothing from the window, from extracts."
+found = "The settlement listing's newest entry was still the 2026-10-21 essay on post-biological colonization of cyberspace (arXiv 2610.29038). The web search returned only the 2019 Carroll-Nellenback and colleagues simulations and a 2024 preprint by Roudenko and Pierre-Boyer, nothing from the window, from extracts."
 
 [[item]]
 record = "interstellar-travel-impractical"
@@ -365,7 +365,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22post-biological%22+OR+abs%3A%22machine+intelligence%22+OR+abs%3A%22artificial+superintelligence%22%29+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignatures%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "post-biological machine civilizations cold computing galactic centre heat search result 2026",
 ]
-found = "The machine-civilisation listing still stopped at the Dyson Minds workshop report of 2026-04-23 (arXiv 2604.21886). The web search pointed to a November 2026 preprint on preprints.org arguing that cold places suit efficient machine computing; its page refused the fetch, so it is known only from a search extract and would be theory, not the evidence of cold computing the test names."
+found = "The machine-civilization listing still stopped at the Dyson Minds workshop report of 2026-04-23 (arXiv 2604.21886). The web search pointed to a November 2026 preprint on preprints.org arguing that cold places suit efficient machine computing; its page refused the fetch, so it is known only from a search extract and would be theory, not the evidence of cold computing the test names."
 
 [[item]]
 record = "transcension"

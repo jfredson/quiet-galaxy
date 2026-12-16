@@ -3,7 +3,7 @@
 # (/explanations/they-are-already-here/) and is never renamed.
 
 id = "they-are-already-here"
-name = "They are already here: visitors or their machines have reached the solar system, now or long ago, and we have not recognised them"
+name = "They are already here: visitors or their machines have reached the solar system, now or long ago, and we have not recognized them"
 family = "unseen"
 proposed_by = "Many; the sober form is one Michael Hart listed and rejected in 1975, and Robert Freitas and others turned it into searches of the solar system in the 1980s"
 proposed_in = 1975
@@ -24,7 +24,7 @@ the problem ever since. Michael Hart, whose 1975 paper made the question scienti
 listed it among the possible explanations and set it aside: if the galaxy had been
 settled, he argued, Earth would have been settled too, not merely visited, and there is no
 sign of that. The serious form of the idea has been narrower ever since. It asks whether
-an artefact, rather than a population, might be in the solar system now.
+an artifact, rather than a population, might be in the solar system now.
 
 Robert Freitas and Francisco Valdes reported searches in 1980 and 1983 (the telescope
 work was done in 1979 and in 1981 and 1982) for objects at the points in the Earth-Moon
@@ -34,7 +34,7 @@ telescopes could see, which left room for anything small. The idea has
 been revisited as instruments improved. In 2019 James Benford proposed searching the
 near-Earth asteroids that share Earth's orbit, which a long-term observer would find
 convenient, and coined the word lurkers for the probes such a search might find. The
-Galileo Project, begun in 2021, set out to look for artefacts in the solar system with
+Galileo Project, begun in 2021, set out to look for artifacts in the solar system with
 purpose-built instruments. The passage through the solar system in 2017 of the first
 object known to have come from another star, named 'Oumuamua, with properties nobody
 fully explained, gave the question a brief public prominence, though most astronomers
@@ -43,7 +43,7 @@ think it was a natural body.
 The ancient-visitor version, that someone came in the geological or human past and left
 signs, has a worse record. Claims that monuments or myths record visits do not survive
 scrutiny, and a 2018 study by Gavin Schmidt and Adam Frank asked, as a thought
-experiment, whether an industrial civilisation on Earth millions of years ago would even
+experiment, whether an industrial civilization on Earth millions of years ago would even
 be detectable in the rock record now. Their answer was that it would leave a trace, but
 one that does not differ greatly, in many respects, from natural events already in the
 record, so telling the two apart would be hard. That cuts both ways.
@@ -62,10 +62,10 @@ the subject has a long history of hoaxes and wishful thinking.
 The bearing on the Drake Equation is nil, which is why this explanation sits in the
 "unseen" family: it says the factors are whatever they are and the silence is a failure
 to notice what is near us. The honest statement of its standing is that the search of the
-solar system for artefacts is a legitimate and cheap scientific project with nothing to
+solar system for artifacts is a legitimate and cheap scientific project with nothing to
 show yet, and that everything louder than that is unsupported."""
-standing = "The search for artefacts in the solar system is respectable, inexpensive and ongoing, and has found nothing. The claims of past or present visitation are not taken seriously by researchers on the question, for want of evidence that survives examination."
-would_strengthen = "Discovery of an artificial object in the solar system that could not have been made by humans; a clearly artificial feature on the Moon or an asteroid; an interstellar object whose behaviour cannot be explained by natural physics after close study."
+standing = "The search for artifacts in the solar system is respectable, inexpensive and ongoing, and has found nothing. The claims of past or present visitation are not taken seriously by researchers on the question, for want of evidence that survives examination."
+would_strengthen = "Discovery of an artificial object in the solar system that could not have been made by humans; a clearly artificial feature on the Moon or an asteroid; an interstellar object whose behavior cannot be explained by natural physics after close study."
 would_weaken = "Thorough surveys of the Earth-Moon stable points, the asteroids that share Earth's orbit and the surface of the Moon finding nothing artificial; natural explanations for the interstellar visitors and for the remaining unexplained sightings; the continued absence of any physical evidence after decades of looking."
 related = ["zoo-hypothesis", "berserkers", "not-looked-long-enough", "planetarium"]
 
@@ -73,7 +73,7 @@ notes = """
 Checked against sources on 2026-10-16. Corrected: (1) Schmidt and Frank, 'The Silurian
 hypothesis', International Journal of Astrobiology 18, 142-150 (online 2018,
 doi 10.1017/S1473550418000095, https://arxiv.org/abs/1804.03748): the authors say the geological
-signature of an industrial civilisation 'will not differ greatly in many respects from other known
+signature of an industrial civilization 'will not differ greatly in many respects from other known
 events in the geological record'; the text had said the answer was 'barely' detectable, and now
 says the trace would be hard to tell from natural events. (2) The United States government
 reports: the 2021 preliminary assessment

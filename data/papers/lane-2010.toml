@@ -1,0 +1,21 @@
+# Publication record. Layout in docs/record-schema.md. Logged 2026-12-13: the explanation that
+# complex cells are rare already cited this paper, but it had no record in the log. Append-only.
+
+id = "lane-2010"
+date = "2010-10-20"
+added_on = 2026-12-13
+authors = ["Nick Lane", "William Martin"]
+title = "The energetics of genome complexity"
+venue = "Nature 467, 929-934 (2010), doi 10.1038/nature09486"
+link = "https://doi.org/10.1038/nature09486"
+finding = """
+Argues that bacteria-like cells stay simple because their energy supply limits how many genes they
+can use, and that the merger which gave complex cells their mitochondria lifted that limit, allowing
+about a 200,000-fold expansion in the number of genes expressed. Complex cells arose only once in
+four billion years, and on this argument that merger was the step that made all complex life
+possible, which would make it a hard step on the way to intelligence."""
+factors = ["intelligence"]
+explanations = ["complex-cells-are-rare", "great-filter-behind-us", "rare-intelligence"]
+moved_range = false
+
+notes = "Venue, authors and date checked on 2026-12-13 against the Crossref record (first online 2010-10-20; issue of 2010-10-21); the finding against the abstract (Europe PMC). The 200,000-fold figure was already checked against the abstract on 2026-10-16 for the explanation's notes."

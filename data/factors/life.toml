@@ -45,7 +45,7 @@ dominates, and the evidence is consistent with an arbitrarily low chance) are bo
 Koonin and Totani figures are as described above, which differs from the first draft. The range's
 reason below, written earlier, says Kipping's 'three-to-one' (the paper gives 2.8 to 1) and
 that Koonin and Totani place the chance 'without giving a usable number'; neither changes the
-range, but both should be revisited at the outside review. Written 2026-10-16. Outside review, 2026-10-17: widening the spread from 50 to at least 1,000 powers of ten (item 9) was declined, because Koonin's and Totani's figures bound one mechanism and would, as a spread, put nearly half the weight below one start per observable universe; the engine also cannot draw a spread above about 80 (the draw overflows), which is a limit for the method's own review. Koonin (2007) and Totani (2020) now have records in the publications log (koonin-2007, totani-2020) and are linked from this factor, but stay in these notes and not in the estimate list (item 10), since an estimate here is a number the width can use and a chance of one in ten to the 1,018 is not one. The test line now asks for a second, independent origin (item 11). The reviewer's proposal to add a survey of exoplanets showing life but no technology to this line (item 14) was declined: that bounds the product of this factor, the next and the lifetime, not this one alone."""
+range, but both should be revisited at the outside review. Written 2026-10-16. Outside review, 2026-10-17: widening the spread from 50 to at least 1,000 powers of ten (item 9) was declined, because Koonin's and Totani's figures bound one mechanism and would, as a spread, put nearly half the weight below one start per observable universe; the engine also cannot draw a spread above about 80 (the draw overflows), which is a limit for the method's own review. Koonin (2007) and Totani (2020) now have records in the publications log (koonin-2007, totani-2020) and are linked from this factor, but stay in these notes and not in the estimate list (item 10), since an estimate here is a number the width can use and a chance of one in ten to the 1,018 is not one. The test line now asks for a second, independent origin (item 11). The reviewer's proposal to add a survey of exoplanets showing life but no technology to this line (item 14) was declined: that bounds the product of this factor, the next and the lifetime, not this one alone. Added 2026-12-13, after a review of origin-of-life research. Two things bear on this factor's test without changing its range. First, how a second origin would be recognized: the leading proposal is assembly theory (Marshall and colleagues 2021, Nature Communications 12, 3033; Sharma and colleagues 2023, Nature 622, 321), from Sara Imari Walker and Lee Cronin, which counts the fewest steps needed to build a molecule and holds that a molecule needing 15 or more, found in quantity, could only have been made by life, whatever its chemistry. Hazen and colleagues (2024, Journal of the Royal Society Interface 21, 20230632) found molecule-like clusters in minerals, made without life, with counts as high as 21, so on their reading a count of 15 or more is not on its own a sign of life; other critics argue the measure renames older measures of how compressible a structure is. Second, a note for the next outside review: Totani's chains of about 32 units, against the 40 to 100 he says a copying molecule needs, now sit beside QT45 (gianni-2026), a copying RNA of 45 units found by searching random sequences, which narrows that gap to about 13 units. The two halves of QT45's copying cycle have not yet been joined, and what that does to the floor of this range is for the review to argue."""
 
 [[estimate]]
 who = "Frank Drake and the Green Bank meeting"
@@ -77,7 +77,7 @@ low = 1e-50
 high = 1.0
 source = "Sandberg, Drexler and Ord, 'Dissolving the Fermi Paradox', arXiv:1806.02404 (2018), section 3.1 (sandberg-2018)"
 link = "https://arxiv.org/abs/1806.02404"
-method = "Not a value but a spread: the number of times life starts per habitable planet over its life was given a bell curve in its powers of ten, centred on once per planet and fifty powers of ten wide, following the rate model of Spiegel and Turner (2012). The resulting chance has a mean of 0.5 and a median of 0.63, with half its weight near 1 and the other half spread evenly across fifty powers of ten below; the low figure here marks one standard deviation below the centre."
+method = "Not a value but a spread: the number of times life starts per habitable planet over its life was given a bell curve in its powers of ten, centered on once per planet and fifty powers of ten wide, following the rate model of Spiegel and Turner (2012). The resulting chance has a mean of 0.5 and a median of 0.63, with half its weight near 1 and the other half spread evenly across fifty powers of ten below; the low figure here marks one standard deviation below the center."
 
 [[estimate]]
 who = "Tom Westby and Christopher Conselice"
@@ -85,7 +85,7 @@ when = "2020-06"
 value = 1
 source = "Westby and Conselice, 'The Astrobiological Copernican Weak and Strong Limits for Intelligent Life', Astrophysical Journal 896, 58 (2020) (westby-2020)"
 link = "https://arxiv.org/abs/2004.03968"
-method = "Assumed: their 'Copernican' approach takes it that life, intelligence and communication follow on any Earth-like planet around a star of Sun-like composition that is old enough, so that the count of civilisations depends only on the galaxy's stars and their ages."
+method = "Assumed: their 'Copernican' approach takes it that life, intelligence and communication follow on any Earth-like planet around a star of Sun-like composition that is old enough, so that the count of civilizations depends only on the galaxy's stars and their ages."
 
 [range]
 shape = "log-normal-rate"
@@ -99,12 +99,12 @@ The widest range in the equation, and the one that most decides the headline, so
 matters most here. The shape is the 2018 paper's (Sandberg, Drexler and Ord, section 3.1),
 used here since 2026-10-16: instead of a low and a high for the chance
 itself, the number of times life starts on a habitable planet over its life is given a bell curve
-in its powers of ten, centred on one start per planet and fifty powers of ten wide, and the chance
+in its powers of ten, centered on one start per planet and fifty powers of ten wide, and the chance
 is one minus e to the minus that number. Half the weight then sits near 1 (Drake's and Westby and
 Conselice's assumption, with Lineweaver and Davis's 95% floor of 0.13 and Kipping's three-to-one
 for 'life starts easily' close behind), and the other half is spread evenly across fifty powers
 of ten below, which is where the published pessimists (Koonin 2007, Totani 2020) place it without
-giving a usable number. The centre at one start per planet is the paper's, taken from life's early
+giving a usable number. The center at one start per planet is the paper's, taken from life's early
 start on Earth; the fifty-power spread is the paper's reading of how little is known about the
 chemistry. A plain low-to-high range cannot carry this two-sided argument: the first pass used
 one (every power of ten from one in ten to the 22 up to 1), and docs/method.md shows that the

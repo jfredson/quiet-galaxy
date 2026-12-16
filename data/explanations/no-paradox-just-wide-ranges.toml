@@ -11,14 +11,14 @@ proposed_in = 2018
 proposed_source = "'Dissolving the Fermi Paradox', arXiv:1806.02404 (2018)"
 summary = """
 The Fermi question feels like a paradox because people multiply seven best guesses together
-and get a galaxy with thousands of civilisations, then look up and see none. But a best
+and get a galaxy with thousands of civilizations, then look up and see none. But a best
 guess is the wrong thing to multiply. Several of the factors, above all the chance that
 life starts on a suitable planet, are uncertain not by a factor of a few but by tens or
 even hundreds of powers of ten, and when you run the equation with honest ranges instead
 of single best guesses, a large share of the outcomes have the galaxy empty and a good
 share have the whole observable universe empty. On this view there was never anything to explain: the
 silence is what you should expect from what we actually know, and the surprise was an
-artefact of false precision."""
+artifact of false precision."""
 body = """
 The argument is a point about arithmetic, made by three researchers at Oxford's Future of
 Humanity Institute in 2018. The Drake Equation multiplies seven numbers. If each is
@@ -26,16 +26,16 @@ uncertain, the right way to combine them is not to pick a middle value for each 
 multiply, but to let each vary across its plausible range, draw one value from each range
 many thousands of times, multiply each time, and look at the spread of results. They did
 it two ways. Resampling the estimates published in the literature, the middle outcome was
-about a hundred civilisations per galaxy, yet there was still about a 30% chance that we
+about a hundred civilizations per galaxy, yet there was still about a 30% chance that we
 are alone in the Milky Way. With ranges set from their own reading of current knowledge,
-the middle outcome was a fraction of a civilisation per galaxy (0.32), the chance that we
+the middle outcome was a fraction of a civilization per galaxy (0.32), the chance that we
 are alone in the Milky Way came out at 52%, and the chance that we are alone in the entire
 observable universe came out at 38%.
 
 The reason is that one or two of the factors dominate. The chance that life starts on a
 suitable planet could, on what is known, be anywhere from nearly certain to smaller than
 anyone can name: the paper spreads it as a bell curve in powers of ten, fifty powers of ten
-wide and centred on one start per planet. When a factor can be that small, the product can be that small,
+wide and centered on one start per planet. When a factor can be that small, the product can be that small,
 and no amount of optimism about stars and planets can rescue it. A single best guess hides
 this by quietly choosing a value in the middle of the range, which is where the odds are
 least likely to lie. Multiplying middles gives a confident-looking number that no
@@ -45,7 +45,7 @@ The paper's second move was to turn the argument around. If the silence is what 
 expects, then the silence is also weak evidence about the factors, and the authors updated
 their ranges on the observation that nobody is visible. The result was the same in shape:
 the probability that we are alone went up, and the bulk of the uncertainty moved further
-toward the early steps, the origin of life and of intelligence. In the catalogue's terms
+toward the early steps, the origin of life and of intelligence. In the catalog's terms
 this explanation lives with the "never there" family, because its conclusion is that the
 factors before the lifetime are probably small, but it reaches that conclusion by
 accounting rather than by any claim about biology.
@@ -70,11 +70,11 @@ galaxy and between 39% and 85% for the observable universe, but it depends on ho
 settlement is assumed to spread, for which the paper cites estimates from under a million
 to ten billion years."""
 standing = "Widely read and influential; its method is now the standard way to present the equation, and this site uses it. The strength of its conclusion is disputed, mostly over how wide a range to allow for the origin of life."
-would_strengthen = "A published argument or measurement that narrows the lower end of the origin-of-life range downward, confirming that very small values are plausible; continued absence of detections in surveys of the atmospheres of planets around other stars consistent with an empty neighbourhood."
+would_strengthen = "A published argument or measurement that narrows the lower end of the origin-of-life range downward, confirming that very small values are plausible; continued absence of detections in surveys of the atmospheres of planets around other stars consistent with an empty neighborhood."
 would_weaken = "Any discovery of life beyond Earth, which would cut the origin-of-life range at the bottom and re-crowd the galaxy in the computation; a persuasive case that the lower bounds used were placeholders rather than estimates and should be dropped."
 related = ["rare-life", "great-filter-behind-us", "we-are-early", "not-looked-long-enough"]
 
-notes = "Corrected 2026-10-16, against the paper itself (Sandberg, Drexler and Ord, 'Dissolving the Fermi Paradox', arXiv:1806.02404, read in full). Confirmed: median of 0.32 civilisations in the galaxy, 52% chance we are alone in the galaxy, 38% alone in the observable universe (sections 3.2 and the 'No update' row of Table 2), and 53%-99.6% and 39%-85% after the silence is counted (section 4). These agree with data/papers/sandberg-2018.toml and data/factors/life.toml. Wrong: (1) the claim that the lowest value used for the chance life starts was one in 10 to the 36. The paper has no such bound; it uses a bell curve in powers of ten, 50 powers of ten wide (standard deviation), centred on one start per planet, giving a mean chance of 0.5 and a median of 0.63 (section 3.1.1). The summary, body and objection text were rewritten to say that. (2) The body said the 0.32 median came from ranges drawn from the published literature; it came from the authors' own ranges (their Table 1). Resampling the literature gave a median of about 100, 30% alone in the galaxy and 10% alone in the observable universe (section 2). (3) The summary said the chance life starts was uncertain by 'a factor of one followed by a hundred zeros'; the paper says tens or hundreds of orders of magnitude (it takes 200 as a reference value), so the wording now says tens or even hundreds of powers of ten. (4) The Hart-versus-Drake objection: no published source for it was found, and the paper itself does address Hart's question in its section 4 (absence of settlement as evidence), so the sentence was reworded as an objection to the first step only and the 'critics argue' phrasing was dropped."
+notes = "Corrected 2026-10-16, against the paper itself (Sandberg, Drexler and Ord, 'Dissolving the Fermi Paradox', arXiv:1806.02404, read in full). Confirmed: median of 0.32 civilizations in the galaxy, 52% chance we are alone in the galaxy, 38% alone in the observable universe (sections 3.2 and the 'No update' row of Table 2), and 53%-99.6% and 39%-85% after the silence is counted (section 4). These agree with data/papers/sandberg-2018.toml and data/factors/life.toml. Wrong: (1) the claim that the lowest value used for the chance life starts was one in 10 to the 36. The paper has no such bound; it uses a bell curve in powers of ten, 50 powers of ten wide (standard deviation), centered on one start per planet, giving a mean chance of 0.5 and a median of 0.63 (section 3.1.1). The summary, body and objection text were rewritten to say that. (2) The body said the 0.32 median came from ranges drawn from the published literature; it came from the authors' own ranges (their Table 1). Resampling the literature gave a median of about 100, 30% alone in the galaxy and 10% alone in the observable universe (section 2). (3) The summary said the chance life starts was uncertain by 'a factor of one followed by a hundred zeros'; the paper says tens or hundreds of orders of magnitude (it takes 200 as a reference value), so the wording now says tens or even hundreds of powers of ten. (4) The Hart-versus-Drake objection: no published source for it was found, and the paper itself does address Hart's question in its section 4 (absence of settlement as evidence), so the sentence was reworded as an objection to the first step only and the 'critics argue' phrasing was dropped."
 
 
 [[bears_on]]

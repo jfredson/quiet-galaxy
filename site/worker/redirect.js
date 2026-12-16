@@ -6,10 +6,30 @@
 // served from the built site in dist/ as it is.
 const CANONICAL = 'thequietgalaxy.com';
 
+// Pages that moved to a new address, old path -> new path, each answered with a permanent
+// redirect so links already shared keep working. The radio-search post moved on 2026-12-13,
+// when the site switched to American spelling, and its share image moved with it.
+const MOVED = {
+  '/news/2026-12-11-three-radio-searches-for-other-civilisations-found-nothing/':
+    '/news/2026-12-11-three-radio-searches-for-other-civilizations-found-nothing/',
+  '/news/2026-12-11-three-radio-searches-for-other-civilisations-found-nothing-card.png':
+    '/news/2026-12-11-three-radio-searches-for-other-civilizations-found-nothing-card.png',
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const host = url.hostname;
+    const path = url.pathname.endsWith('.png') || url.pathname.endsWith('/') ? url.pathname : url.pathname + '/';
+    if (MOVED[path]) {
+      url.pathname = MOVED[path];
+      if (!host.endsWith('.workers.dev') && host !== 'localhost') {
+        url.hostname = CANONICAL;
+        url.protocol = 'https:';
+        url.port = '';
+      }
+      return Response.redirect(url.toString(), 301);
+    }
     if (host !== CANONICAL && !host.endsWith('.workers.dev') && host !== 'localhost') {
       url.hostname = CANONICAL;
       url.protocol = 'https:';

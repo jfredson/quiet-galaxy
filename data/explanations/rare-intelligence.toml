@@ -18,7 +18,7 @@ typical, then even a galaxy full of living, animal-bearing worlds would have alm
 on it who could notice us. The silence would be the silence of forests and oceans, which
 are full of life and have nothing to say."""
 body = """
-The case was made first by palaeontologists, the people who know the fossil record best.
+The case was made first by paleontologists, the people who know the fossil record best.
 George Gaylord Simpson, one of the architects of modern evolutionary theory, wrote in 1964
 that the search for other intelligences rested on a misunderstanding of evolution: there
 was no tendency toward minds, only toward whatever worked in a particular place at a
@@ -26,7 +26,7 @@ particular time, and the long chain of accidents that produced humans would not 
 Ernst Mayr, another founder of the field, said the same thing more bluntly thirty years
 later in a published argument with Carl Sagan. Of the roughly fifty billion species that
 Mayr estimated had lived on Earth, one had developed the kind of intelligence that could
-build a civilisation, and it had done so in the last few hundred thousand years. Sagan
+build a civilization, and it had done so in the last few hundred thousand years. Sagan
 replied that if Earth is a fair example, planets teem with species and, given enough time,
 at least one of them will reach intelligence and technology, and that Mayr could not count
 Earth as evidence for one point and set it aside for another. Mayr answered that life on
@@ -55,9 +55,9 @@ evolution many more chances. Third, once intelligence appears and starts to help
 owners survive, it tends to be reinforced, so the first appearance may be the hard part
 and the rest may follow. The reply is that the first appearance is exactly the step being
 argued about, and one example of it is no basis for calling it likely."""
-standing = "A mainstream position among evolutionary biologists, many of whom regard the optimism of astronomers about alien minds as naive; astronomers tend to reply that biologists are generalising from one planet. Neither side has evidence beyond Earth."
+standing = "A mainstream position among evolutionary biologists, many of whom regard the optimism of astronomers about alien minds as naive; astronomers tend to reply that biologists are generalizing from one planet. Neither side has evidence beyond Earth."
 would_strengthen = "Discovery of a second living world whose life has stayed simple or non-intelligent for billions of years; further evidence that intelligence on Earth depended on an unusual chain of events; a finding that other large-brained animals have been at their present level for tens of millions of years without change."
-would_weaken = "A detected technological civilisation anywhere; evidence that intelligence on Earth arose independently in several lineages that were converging on tool use; a clear evolutionary argument that problem-solving intelligence is strongly favoured once animals exist."
+would_weaken = "A detected technological civilization anywhere; evidence that intelligence on Earth arose independently in several lineages that were converging on tool use; a clear evolutionary argument that problem-solving intelligence is strongly favored once animals exist."
 related = ["rare-technology", "complex-cells-are-rare", "rare-earth", "great-filter-behind-us"]
 
 notes = """

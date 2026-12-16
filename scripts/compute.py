@@ -20,7 +20,7 @@ failure, and nothing downstream runs until it passes.
 
 "run" plays the Drake Equation out many thousands of times with a random draw from each
 factor's range (after Sandberg, Drexler and Ord 2018) and reports the median number of
-detectable civilisations in the galaxy, the chance we are alone in the galaxy, the chance we
+detectable civilizations in the galaxy, the chance we are alone in the galaxy, the chance we
 are alone in the observable universe, and the optimist-to-pessimist width. It writes the
 result to data/headline.json for scripts/export.py and the site. Until all seven factor
 records exist it says so and stops. The parameters (number of runs, seed, galaxy count) and
@@ -60,7 +60,7 @@ FACTORS: dict[str, tuple[int, str, str]] = {
 }
 FACTOR_ORDER = sorted(FACTORS, key=lambda k: FACTORS[k][0])
 
-# The three families of explanation: key -> plain name (the catalogue's top-level sections).
+# The three families of explanation: key -> plain name (the catalog's top-level sections).
 FAMILIES: dict[str, str] = {
     "never-there": "They were never there",
     "gone": "They are gone",
@@ -905,13 +905,13 @@ def share_below(sorted_values: list[float], threshold: float) -> float:
     return lo / len(sorted_values)
 
 
-def summarise(samples: list[float], galaxies: float = GALAXIES) -> dict:
+def summarize(samples: list[float], galaxies: float = GALAXIES) -> dict:
     """The headline numbers from a list of N values.
 
-    median: the middle estimate of detectable civilisations in the galaxy now.
+    median: the middle estimate of detectable civilizations in the galaxy now.
     alone_in_galaxy: the share of runs with N below 1.
     alone_in_universe: the share of runs with N below 1 / galaxies, i.e. fewer than one
-      civilisation across all the Milky-Way-sized galaxies' worth of stars we can see.
+      civilization across all the Milky-Way-sized galaxies' worth of stars we can see.
     Also the mean (dominated by the rare very optimistic runs, as the paper notes), a few
     percentiles, and a histogram of N by power of ten for the site to draw.
     """
@@ -982,7 +982,7 @@ LIFE_ALTERNATIVES: list[tuple[str, dict]] = [
      {"shape": "log-uniform", "low": 1e-22, "high": 1.0}),
     ("every power of ten from 1 in 10 to the 30 up to 1 equally likely", {"shape": "log-uniform", "low": 1e-30, "high": 1.0}),
     ("every power of ten from 1 in 10 to the 50 up to 1 equally likely", {"shape": "log-uniform", "low": 1e-50, "high": 1.0}),
-    ("the 2018 paper's shape: a rate centred on one start per planet, spread over fifty orders of magnitude",
+    ("the 2018 paper's shape: a rate centered on one start per planet, spread over fifty orders of magnitude",
      {"shape": "log-normal-rate", "median": 1.0, "spread_orders": 50.0}),
 ]
 
@@ -995,7 +995,7 @@ def life_sensitivity(specs: list[dict], runs: int, seed: int, galaxies: float) -
     for label, alt in LIFE_ALTERNATIVES:
         trial = list(specs)
         trial[i] = alt
-        r = summarise(simulate(trial, runs, seed), galaxies)
+        r = summarize(simulate(trial, runs, seed), galaxies)
         rows.append({
             "label": label,
             "in_use": alt == specs[i],
@@ -1033,7 +1033,7 @@ def headline(loaded: dict, runs: int = RUNS, seed: int = SEED, galaxies: float =
 
     specs = [range_spec(f) for f in ordered]
     samples = simulate(specs, runs, seed)
-    result = summarise(samples, galaxies)
+    result = summarize(samples, galaxies)
 
     pess_est, opt_est = 1.0, 1.0
     pess_rng, opt_rng = 1.0, 1.0
@@ -1089,7 +1089,7 @@ def plain_number(x: float) -> str:
 def describe(h: dict) -> str:
     lines = [
         f"Played out {h['runs']:,} times (seed {h['method']['seed']}), one independent draw per factor per run.",
-        f"  Middle estimate of detectable civilisations in the galaxy now: {plain_number(h['median'])}",
+        f"  Middle estimate of detectable civilizations in the galaxy now: {plain_number(h['median'])}",
         f"  Chance we are alone in the galaxy: {h['alone_in_galaxy']:.0%}",
         f"  Chance we are alone in the observable universe: {h['alone_in_universe']:.0%}"
         f" (taking {h['method']['galaxies']:.0e} Milky-Way-sized galaxies' worth of stars)",

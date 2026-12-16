@@ -17,7 +17,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs:%22star+formation+rate%22+AND+abs:%22Milky+Way%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "October 2026 new study Milky Way star formation rate measurement",
 ]
-found = "The arXiv listing returned Hennebelle and colleagues, \"What sets the star-formation rate in the Milky Way? I.\" (arXiv 2610.36043, submitted 2026-10-26, page opened), a simulation that says its rate is close to the one inferred for the Milky Way, so it is not a new measurement and sits inside the current range. Web search returned only older work (a 2025 Hi-GAL result, a 2010 Spitzer paper, an undated aluminium-26 story), from search extracts with pages not opened."
+found = "The arXiv listing returned Hennebelle and colleagues, \"What sets the star-formation rate in the Milky Way? I.\" (arXiv 2610.36043, submitted 2026-10-26, page opened), a simulation that says its rate is close to the one inferred for the Milky Way, so it is not a new measurement and sits inside the current range. Web search returned only older work (a 2025 Hi-GAL result, a 2010 Spitzer paper, an undated aluminum-26 story), from search extracts with pages not opened."
 [[item]]
 record = "planets"
 verdict = "quiet"
@@ -106,7 +106,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs:%22habitable+zone%22+AND+(abs:atmosphere+OR+abs:%22plate+tectonics%22)+AND+abs:rocky&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "rocky planets habitable zone atmosphere JWST result late October 2026",
 ]
-found = "Ahmed, Shaklan and Damiano (arXiv 2610.17377, 2026-10-12, abstract opened) simulate whether a starshade on the Habitable Worlds Observatory could detect ozone on Earth analogues; it forecasts instrument performance rather than surveying atmospheres, and falls two days before the window. Web search returned a 2026-07-25 aggregator report of JWST biosignature signals that could not be confirmed (search extract only) and 2025 TRAPPIST-1 e work."
+found = "Ahmed, Shaklan and Damiano (arXiv 2610.17377, 2026-10-12, abstract opened) simulate whether a starshade on the Habitable Worlds Observatory could detect ozone on Earth analogs; it forecasts instrument performance rather than surveying atmospheres, and falls two days before the window. Web search returned a 2026-07-25 aggregator report of JWST biosignature signals that could not be confirmed (search extract only) and 2025 TRAPPIST-1 e work."
 [[item]]
 record = "rare-intelligence"
 verdict = "quiet"
@@ -222,7 +222,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs:%22Fermi+paradox%22+AND+(abs:percolation+OR+abs:settlement+OR+abs:colonization+OR+abs:expansion)&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "galactic civilization settlement stalls voids Fermi paradox new model this month October 2026",
 ]
-found = "The only listing entry in the window was Romanovskaya (arXiv 2610.29038, 2026-10-21, opened), a verbal hypothesis about AI colonising cyberspaces, with no settlement map, void or simulation. Web search returned the 2019 Aurora Effect paper (arXiv 1902.04450, already cited in this record's notes) and no 2026 settlement model."
+found = "The only listing entry in the window was Romanovskaya (arXiv 2610.29038, 2026-10-21, opened), a verbal hypothesis about AI colonizing cyberspaces, with no settlement map, void or simulation. Web search returned the 2019 Aurora Effect paper (arXiv 1902.04450, already cited in this record's notes) and no 2026 settlement model."
 [[item]]
 record = "interstellar-travel-impractical"
 verdict = "quiet"
@@ -246,7 +246,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=(abs:Enceladus+OR+abs:Europa)+AND+(abs:ocean+OR+abs:habitability+OR+abs:biosignature)&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "Enceladus Europa ocean life search new findings announced October 2026",
 ]
-found = "The one listing hit inside the window is arXiv 2610.40456 (2026-10-29, opened), a design study for an Enceladus Thermal Mapper instrument, a mission concept and not a result. The next two, arXiv 2610.19242 (2026-10-13, opened; ice-shell paleo-heat flux of 60 to 350 milliwatts per square metre) and arXiv 2610.13434 (2026-10-09, opened; a model of fermentation and methanogenesis in Enceladus's plume), are before the window and are models. Web search returned Postberg and colleagues (Science Advances 12, eaee7256, 2026) and a methanogen lab test, from extracts with pages not opened."
+found = "The one listing hit inside the window is arXiv 2610.40456 (2026-10-29, opened), a design study for an Enceladus Thermal Mapper instrument, a mission concept and not a result. The next two, arXiv 2610.19242 (2026-10-13, opened; ice-shell paleo-heat flux of 60 to 350 milliwatts per square meter) and arXiv 2610.13434 (2026-10-09, opened; a model of fermentation and methanogenesis in Enceladus's plume), are before the window and are models. Web search returned Postberg and colleagues (Science Advances 12, eaee7256, 2026) and a methanogen lab test, from extracts with pages not opened."
 [[item]]
 record = "listening-the-wrong-way"
 verdict = "quiet"

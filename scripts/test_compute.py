@@ -61,7 +61,7 @@ def edit(path: Path, pattern: str, replacement: str, count: int = 1) -> None:
 
 def forget(data: Path, id_: str) -> None:
     """Remove every link to an id from every record, so a test can delete that record cleanly.
-    Added 2026-10-16 when the real explanations arrived and the dark forest gained neighbours."""
+    Added 2026-10-16 when the real explanations arrived and the dark forest gained neighbors."""
     pat = re.escape(id_)
     for path in sorted((data / "readings").glob("*.toml")) if (data / "readings").is_dir() else []:
         # A weekly reading that read this record would be left naming it; the test is about the
@@ -472,7 +472,7 @@ class TheHeadline(unittest.TestCase):
         """Their Table 2 'no update' row: median 0.32, 52% alone in the galaxy, 38% alone in the
         observable universe (N below one in ten to the ten), mean 27 million."""
         samples = compute.simulate(self.PAPER, runs=100_000, seed=1961)
-        r = compute.summarise(samples, galaxies=1e10)
+        r = compute.summarize(samples, galaxies=1e10)
         self.assertGreater(r["median"], 0.2)
         self.assertLess(r["median"], 0.5)
         self.assertAlmostEqual(r["alone_in_galaxy"], 0.52, delta=0.02)
@@ -626,7 +626,7 @@ class NewsPosts(unittest.TestCase):
                "explanations": [], "readings": []}
     GOOD = ("---\ntitle: A leaf moves\ndate: 2026-10-18\nkind: rung-reached\nsummary: It moved.\nrecords: [a-leaf]\n"
             "sources:\n  - label: The paper\n    url: https://example.org/paper\n---\n\n## What happened\n\n"
-            "On 27 April 2026 the centre [published it](https://example.org/paper).\n")
+            "On 27 April 2026 the center [published it](https://example.org/paper).\n")
 
     def run_check(self, text, name="2026-10-18-a-leaf-moves.md"):
         import check_news

@@ -12,9 +12,9 @@ finding = """
 The first full survey of the question, written by an astrophysicist who went on to be a
 novelist. Brin coins 'the Great Silence' for the fact that needs explaining, lays out
 the two camps (those who say the galaxy should be full and conclude it is empty, and
-those who say the search has barely started), and then catalogues the explanations
-offered to that point: colonisation that stalls, deadly self-replicating probes, worlds
-covered by water whose inhabitants never build radios, civilisations that keep quiet out
+those who say the search has barely started), and then catalogs the explanations
+offered to that point: colonization that stalls, deadly self-replicating probes, worlds
+covered by water whose inhabitants never build radios, civilizations that keep quiet out
 of fear, zoos, and self-destruction. He does not pick one. His own contribution is the
 observation that a galaxy with even one dangerous species in it would teach every other
 species to be quiet, which is the dark forest argument twenty-five years early."""
@@ -22,4 +22,4 @@ factors = ["detectable", "lifetime", "intelligence"]
 explanations = ["zoo-hypothesis", "berserkers", "self-destruction", "dark-forest", "expansion-stalls", "rare-earth", "shouting-is-costly"]
 moved_range = false
 
-notes = "Most of the catalogue's explanations that predate 1983 are gathered here, and the paper is the usual starting point for any later survey."
+notes = "Most of the catalog's explanations that predate 1983 are gathered here, and the paper is the usual starting point for any later survey."

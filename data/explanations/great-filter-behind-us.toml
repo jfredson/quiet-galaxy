@@ -3,13 +3,13 @@
 # (/explanations/great-filter-behind-us/) and is never renamed.
 
 id = "great-filter-behind-us"
-name = "The Great Filter is behind us: somewhere on the road from dead matter to a galaxy-spanning civilisation there is a step almost nothing passes, and we have already passed it"
+name = "The Great Filter is behind us: somewhere on the road from dead matter to a galaxy-spanning civilization there is a step almost nothing passes, and we have already passed it"
 family = "never-there"
 proposed_by = "Robin Hanson"
 proposed_in = 1998
 proposed_source = "'The Great Filter — Are We Almost Past It?', essay on Hanson's website (first draft dated 1996-09-15, online by 1998-02-20; the revised version usually cited is dated 1998-09-15)"
 summary = """
-Think of the road from a lifeless planet to a civilisation that spreads across its galaxy
+Think of the road from a lifeless planet to a civilization that spreads across its galaxy
 as a series of steps: the right planet, the first life, complex cells, animals, minds,
 technology, and finally expansion into space. The fact that the sky shows no sign of
 anyone having finished the road means that, somewhere along it, there must be a step so
@@ -19,15 +19,15 @@ origin of life or the origin of complex cells. If so, the galaxy is silent becau
 nothing gets as far as we have, and our future is open."""
 body = """
 Robin Hanson's 1998 essay did not propose a new answer to the Fermi question so much as a
-new way to organise all of them. Start from the observation: nothing in the sky looks like
-the work of a civilisation that has expanded across many stars. Combine it with the number
+new way to organize all of them. Start from the observation: nothing in the sky looks like
+the work of a civilization that has expanded across many stars. Combine it with the number
 of planets in the galaxy that have had time to produce one, which is enormous. The
 conclusion is that the chance of any one planet making it all the way is tiny, which means
 that at least one of the steps along the way must be tiny too. Hanson's contribution was
 to point out that it matters enormously which step it is, and that we do not know.
 
 If the hard step is behind us, we are a rare success. The candidates are the ones this
-catalogue lists under the "never there" family: a planet with the right long-term climate,
+catalog lists under the "never there" family: a planet with the right long-term climate,
 life starting at all, the single merger that made complex cells, animals, intelligence,
 technology. Each has a case. The origin of life has never been reproduced and happened
 once as far as we know. Complex cells appeared once in four billion years. Intelligence of
@@ -46,8 +46,8 @@ share of suitable planets on which life starts and the share of living planets o
 intelligence appears, since those are the leading candidates. The argument makes no claim
 about the number of stars or planets.
 
-The main objection is to the premise that any civilisation that could expand would, and
-would do so visibly. Every explanation in the "unseen" family of this catalogue denies
+The main objection is to the premise that any civilization that could expand would, and
+would do so visibly. Every explanation in the "unseen" family of this catalog denies
 exactly that, and if any of them is right, the silence proves nothing about a Filter. A
 second objection is that the Filter need not be one step: the overall odds could be the
 product of many steps each merely unlikely, in which case there is no single hard step to

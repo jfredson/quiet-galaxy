@@ -3,37 +3,37 @@
 # and is never renamed.
 
 id = "self-destruction"
-name = "Self-destruction: civilisations destroy themselves soon after they learn to build the weapons that make them detectable"
+name = "Self-destruction: civilizations destroy themselves soon after they learn to build the weapons that make them detectable"
 family = "gone"
 proposed_by = "Sebastian von Hoerner"
 proposed_in = 1961
 proposed_source = "'The Search for Signals from Other Civilizations', Science 134, 1839–1843 (1961); the same worry runs through Shklovskii and Sagan, Intelligent Life in the Universe (1966), and Sagan's later writing"
 summary = """
-The technology that lets a civilisation be heard across space, radio, rockets and the
+The technology that lets a civilization be heard across space, radio, rockets and the
 physics behind them, arrives in the same package as the technology that can end it.
 Humans learned to send radio signals into space and to build hydrogen bombs within a
-few years of each other. If most civilisations that reach this point destroy themselves
+few years of each other. If most civilizations that reach this point destroy themselves
 within a few centuries, through war, engineered plagues or a machine that gets out of
 hand, then at any given moment almost none are left to be heard. The galaxy may have
-produced thousands of civilisations and have only a handful alive at once, each shouting
+produced thousands of civilizations and have only a handful alive at once, each shouting
 briefly into a silence made of everyone else's ruins."""
 body = """
 This was the first explanation anyone took seriously, because it was born alongside the
-question. When Frank Drake wrote his equation in 1961 to organise the first meeting on
+question. When Frank Drake wrote his equation in 1961 to organize the first meeting on
 searching for signals, the factor with the widest spread of guesses was the last one: how
-long a civilisation stays detectable. The meeting's own educated guesses ran from a
+long a civilization stays detectable. The meeting's own educated guesses ran from a
 thousand to a hundred million years, and Drake's own was about ten thousand. The meeting
 took place at the height of the Cold War, and the physicist Philip Morrison, who had
 worked on the first atomic bomb, worried that societies might become detectable at about the
-time they gained the power to destroy themselves: he reckoned that if a typical civilisation
+time they gained the power to destroy themselves: he reckoned that if a typical civilization
 lasted only about a decade, there would be just one in the galaxy at any time. Sagan
 answered that some could reach stability and last hundreds of millions or billions of
 years. The German astronomer Sebastian von Hoerner, writing in Science the same year, worked
-through the ways a technical civilisation might end, destruction of all life, destruction
+through the ways a technical civilization might end, destruction of all life, destruction
 of higher life only, physical or mental decline, and loss of interest in science, and put
 the average detectable lifetime at perhaps six and a half thousand years, with the outcome
 dominated by how many destroyed themselves early. Carl Sagan made the idea famous: in his
-telling, the whole search for other civilisations was also a test of whether anyone
+telling, the whole search for other civilizations was also a test of whether anyone
 survives what he called technological adolescence.
 
 The argument depends on a coincidence that may not be one. The energy needed to be heard
@@ -46,21 +46,21 @@ to destroy grows faster than the wisdom to refrain.
 
 The bearing on the Drake Equation is entirely on the last factor, the detectable lifetime,
 which this view sets at centuries rather than the millions of years the optimists hoped
-for. Since the number of civilisations detectable at once is roughly the rate at which
+for. Since the number of civilizations detectable at once is roughly the rate at which
 they appear multiplied by how long each lasts, a lifetime of a few hundred years leaves
-the galaxy nearly empty however often civilisations arise.
+the galaxy nearly empty however often civilizations arise.
 
-Objections: it requires almost every civilisation to fail, not most, because a single
+Objections: it requires almost every civilization to fail, not most, because a single
 survivor with a long life would eventually dominate the count and could spread across
 the galaxy; humanity has had nuclear weapons for eighty years without using them again,
-which is weak evidence but not nothing; and a civilisation that destroys itself may leave
+which is weak evidence but not nothing; and a civilization that destroys itself may leave
 ruins, changed atmospheres or stray probes that could still be found, so self-destruction
 does not entirely explain a clean silence. The reply is that eighty years is nothing, that
 the weapons keep getting cheaper and the failure modes more numerous, and that ruins on
 another planet would be far harder to see than a working transmitter."""
 standing = "The oldest and still one of the most widely held explanations among the public and among many scientists; its weakness, that it needs nearly everyone to fail, is well known and has pushed much of the research community toward other answers."
-would_strengthen = "Evidence of a civilisation that existed and ended, such as an atmosphere bearing the traces of industry around a star with no present signal; a demonstration that some dangerous technology is both cheap and hard to control; further close calls in humanity's own record."
-would_weaken = "A detected civilisation that has been broadcasting for a very long time; a long run of human survival with nuclear and biological weapons under control; evidence that most civilisations that reach the technical stage expand off their home planet, which makes a single disaster less likely to end them."
+would_strengthen = "Evidence of a civilization that existed and ended, such as an atmosphere bearing the traces of industry around a star with no present signal; a demonstration that some dangerous technology is both cheap and hard to control; further close calls in humanity's own record."
+would_weaken = "A detected civilization that has been broadcasting for a very long time; a long run of human survival with nuclear and biological weapons under control; evidence that most civilizations that reach the technical stage expand off their home planet, which makes a single disaster less likely to end them."
 related = ["great-filter-ahead", "civilisations-burn-out", "natural-catastrophes", "ships-in-the-night", "berserkers"]
 
 notes = """
@@ -78,7 +78,7 @@ technological adolescence"
 Corrected 2026-10-16: the body said several people at the 1961 Green Bank meeting thought the
 lifetime might be a few decades, and that this factor worried everyone in the room. No source
 supports "several". The meeting's guesses for the lifetime ran from 1,000 to 100,000,000 years
-(summarised at https://en.wikipedia.org/wiki/Drake_equation; Drake's own account was not
+(summarized at https://en.wikipedia.org/wiki/Drake_equation; Drake's own account was not
 reached). The one documented short estimate is Philip Morrison's, about a decade, with Sagan's
 reply and Drake's own guess of 10,000 years, in Lee Billings's account
 (https://slate.com/technology/2013/09/green-bank-conference-seti-frank-drakes-equation-for-estimating-the-extraterrestrial-life.html,

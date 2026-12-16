@@ -1,0 +1,20 @@
+# Library record: Nick Lane's book. Layout in docs/record-schema.md. Written 2026-12-13.
+
+id = "the-vital-question"
+title = "The Vital Question"
+maker = "Nick Lane"
+year = 2015
+kind = "book"
+explanations = ["complex-cells-are-rare", "rare-life"]
+factors = ["life", "intelligence"]
+link = "https://en.wikipedia.org/wiki/The_Vital_Question"
+how = """
+The biochemist behind the explanation that complex cells are rare makes his whole case for a
+general reader. Life, he argues, starts from ordinary chemistry in the warm alkaline vents found on
+any wet, rocky planet, driven by the same kind of electrical charge across a membrane that every
+cell still runs on. That would make the start common. The bottleneck comes later: complex cells
+needed one merger of two simple cells, which happened once on Earth in four billion years. The book
+is the fullest statement of the view that the galaxy is full of microbes and short of anything more."""
+worth_the_time = "Yes, for readers willing to follow some biochemistry; the clearest single account of why the hard step might be complex cells rather than life itself."
+
+notes = "Written 2026-12-13. The 2010 paper the argument rests on is lane-2010."

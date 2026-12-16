@@ -20,4 +20,4 @@ factors = ["habitable-planets", "planets"]
 explanations = ["rare-earth"]
 moved_range = false
 
-notes = "Written 2026-10-16. Superseded for the project's purposes by bryson-2020, which uses the full Kepler catalogue and the mission's final reliability figures, but kept because it is the number people remember."
+notes = "Written 2026-10-16. Superseded for the project's purposes by bryson-2020, which uses the full Kepler catalog and the mission's final reliability figures, but kept because it is the number people remember."

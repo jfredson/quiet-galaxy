@@ -102,7 +102,7 @@
     {
       "id": "lifetime",
       "symbol": "L",
-      "name": "How long a civilisation stays detectable, in years",
+      "name": "How long a civilization stays detectable, in years",
       "unit": "years",
       "shape": "log-uniform",
       "low": 100.0,
@@ -159,7 +159,7 @@
       "alone_in_universe": 0.729715
     },
     {
-      "label": "the 2018 paper's shape: a rate centred on one start per planet, spread over fifty orders of magnitude",
+      "label": "the 2018 paper's shape: a rate centered on one start per planet, spread over fifty orders of magnitude",
       "in_use": true,
       "median": 0.021425000653317983,
       "alone_in_galaxy": 0.57955,

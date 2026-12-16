@@ -52,7 +52,7 @@ Enceladus landers, will begin to test it in the 2030s. If Europa's ocean turns o
 inhabited, this explanation moves from clever suggestion to serious contender."""
 standing = "A recent and appealing suggestion from a prominent planetary scientist; it has not been worked out in detail and is usually mentioned alongside the rare-technology argument rather than as a position in its own right."
 would_strengthen = "Life found in the ocean of Europa or Enceladus; a census of planetary systems showing interior-ocean worlds greatly outnumbering surface-ocean ones; evidence that complex life can thrive on the energy available under ice."
-would_weaken = "Sterile oceans under the ice of Europa and Enceladus despite suitable chemistry; evidence that interior oceans have too little energy to support anything beyond microbes; a detected technological civilisation, showing that at least some life does reach the sky."
+would_weaken = "Sterile oceans under the ice of Europa and Enceladus despite suitable chemistry; evidence that interior oceans have too little energy to support anything beyond microbes; a detected technological civilization, showing that at least some life does reach the sky."
 related = ["rare-technology", "rare-earth", "rare-life", "no-interest-in-contact"]
 
 

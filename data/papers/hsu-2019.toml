@@ -9,7 +9,7 @@ title = "Occurrence Rates of Planets Orbiting FGK Stars: Combining Kepler DR25, 
 venue = "The Astronomical Journal 158, 109 (2019); arXiv:1902.01417"
 link = "https://arxiv.org/abs/1902.01417"
 finding = """
-Combines the Kepler mission's final planet catalogue with Gaia's measurements of the stars and finds,
+Combines the Kepler mission's final planet catalog with Gaia's measurements of the stars and finds,
 for planets of 0.75 to 1.5 Earth radii on orbits of 237 to 500 days around Sun-like stars, a rate of
 less than 0.27 planets per star (the 84th percentile), which could be lower by a factor of about two
 because some candidates are false alarms. For planning missions to find rocky planets in or near the

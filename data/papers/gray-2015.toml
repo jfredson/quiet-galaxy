@@ -11,11 +11,11 @@ link = "https://doi.org/10.1089/ast.2014.1247"
 finding = """
 A history paper that checks the story. Going back to the recollections of the people at
 the 1950 Los Alamos lunch where Fermi asked 'where is everybody?', Gray finds that Fermi
-was asking about interstellar travel, not doubting that other civilisations exist, and
+was asking about interstellar travel, not doubting that other civilizations exist, and
 that the argument now called the Fermi paradox (they would be here by now, so they do not
 exist) was made by Hart in 1975 and Tipler in 1980. He also argues it is not a paradox
-but an argument with disputable premises, mainly that every civilisation would colonise
-and that colonisation would be fast and complete. The paper is the reason this project
+but an argument with disputable premises, mainly that every civilization would colonize
+and that colonization would be fast and complete. The paper is the reason this project
 calls the thing the silence rather than the paradox where it can."""
 factors = ["detectable"]
 explanations = ["not-looked-long-enough", "expansion-stalls", "interstellar-travel-impractical"]

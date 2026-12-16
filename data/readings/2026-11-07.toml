@@ -18,7 +18,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22star+formation+rate%22+AND+abs%3A%22Milky+Way%22+AND+abs%3A%22Galactic%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "Milky Way star formation rate new measurement November 2026",
 ]
-found = "The arXiv listing's newest in-window entry, Fujimoto and colleagues on beryllium-10 in the galactic disc (arXiv 2611.03808, submitted 2026-11-02, page opened), only says the galaxy's star formation rate was possibly higher 4.6 billion years ago and gives no number; Hennebelle and colleagues (arXiv 2610.36043, 2026-10-26, page opened) is a simulation that gives no rate either. The web search returned older rates (Licquia and Newman 1.65 solar masses a year, Spitzer, Herschel, aluminium-26 gamma rays), from extracts, pages not opened."
+found = "The arXiv listing's newest in-window entry, Fujimoto and colleagues on beryllium-10 in the galactic disc (arXiv 2611.03808, submitted 2026-11-02, page opened), only says the galaxy's star formation rate was possibly higher 4.6 billion years ago and gives no number; Hennebelle and colleagues (arXiv 2610.36043, 2026-10-26, page opened) is a simulation that gives no rate either. The web search returned older rates (Licquia and Newman 1.65 solar masses a year, Spitzer, Herschel, aluminum-26 gamma rays), from extracts, pages not opened."
 
 [[item]]
 record = "planets"
@@ -66,7 +66,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22technosignature%22+AND+abs%3A%22upper+limit%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "technosignature search result fraction of civilizations detectable limits announced November 2026",
 ]
-found = "The in-window listing hit was Henrique, Sheikh and Fields on searching planetary surfaces for artificial design (arXiv 2610.28687, 2026-10-20, page opened), a method paper with no number on how often civilisations are detectable; the first, broader query's newest entry was 2026-10-15. The web search returned February and March 2026 papers (Grimaldi on past contacts, Gajjar and Brown on linewidth), from extracts, pages not opened."
+found = "The in-window listing hit was Henrique, Sheikh and Fields on searching planetary surfaces for artificial design (arXiv 2610.28687, 2026-10-20, page opened), a method paper with no number on how often civilizations are detectable; the first, broader query's newest entry was 2026-10-15. The web search returned February and March 2026 papers (Grimaldi on past contacts, Gajjar and Brown on linewidth), from extracts, pages not opened."
 
 [[item]]
 record = "lifetime"
@@ -121,7 +121,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22plate+tectonics%22+AND+abs%3A%22exoplanet%22+OR+abs%3A%22rocky+exoplanet+atmosphere%22+AND+abs%3A%22habitable+zone%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "rocky exoplanets without atmospheres hot rocks survey JWST Rocky Worlds DDT result 2026",
 ]
-found = "The listing's newest entry was dated 2025-12-10, so nothing fell in the window. The web search returned the Rocky Worlds programme's GJ 3929 b bare-rock result and a 2026 reanalysis, neither dated inside the window, from extracts, pages not opened."
+found = "The listing's newest entry was dated 2025-12-10, so nothing fell in the window. The web search returned the Rocky Worlds program's GJ 3929 b bare-rock result and a 2026 reanalysis, neither dated inside the window, from extracts, pages not opened."
 
 [[item]]
 record = "rare-intelligence"
@@ -166,7 +166,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22von+Neumann+probe%22+OR+abs%3A%22self-replicating+probe%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "von Neumann probe self-replicating spacecraft search solar system 2026",
 ]
-found = "The listing returned ten entries, the newest dated 2026-06-02. The web search returned a Centauri Dreams post of 2026-07-10 doubting self-replicating probes and explainers, with no artificial object or ended civilisation, from extracts, pages not opened."
+found = "The listing returned ten entries, the newest dated 2026-06-02. The web search returned a Centauri Dreams post of 2026-07-10 doubting self-replicating probes and explainers, with no artificial object or ended civilization, from extracts, pages not opened."
 
 [[item]]
 record = "civilisations-burn-out"
@@ -230,7 +230,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22dark+forest%22+OR+abs%3A%22METI%22+AND+abs%3A%22risk%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "dark forest hypothesis METI risk silence strategy civilizations hide waste heat 2026",
 ]
-found = "The listing's newest entry was dated 2026-09-23, before the window. The web search returned a Monist paper, a 2025 Zenodo preprint on cooperative equilibria and popular pieces, none showing a civilisation hiding its emissions, from extracts, pages not opened."
+found = "The listing's newest entry was dated 2026-09-23, before the window. The web search returned a Monist paper, a 2025 Zenodo preprint on cooperative equilibria and popular pieces, none showing a civilization hiding its emissions, from extracts, pages not opened."
 
 [[item]]
 record = "everyone-listens-nobody-transmits"
@@ -340,7 +340,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22interstellar+object%22+AND+abs%3A%22artificial%22+OR+abs%3A%221I%2F%22+OR+abs%3A%223I%2FATLAS%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
   "3I/ATLAS artificial or natural Avi Loeb latest November 2026",
 ]
-found = "The listing found two 3I/ATLAS papers in the window, both opened: Krolikowska and colleagues (arXiv 2610.38485, 2026-10-28) on its nongravitational acceleration and Bolin and colleagues (arXiv 2610.32972, 2026-10-23) on its comet-like colours and spectra. Neither says the object is artificial or argues a natural explanation outright, so they fall short of a test. The web search returned only late-2025 and early 2026 coverage of Loeb's claims, from extracts, pages not opened."
+found = "The listing found two 3I/ATLAS papers in the window, both opened: Krolikowska and colleagues (arXiv 2610.38485, 2026-10-28) on its nongravitational acceleration and Bolin and colleagues (arXiv 2610.32972, 2026-10-23) on its comet-like colors and spectra. Neither says the object is artificial or argues a natural explanation outright, so they fall short of a test. The web search returned only late-2025 and early 2026 coverage of Loeb's claims, from extracts, pages not opened."
 
 [[item]]
 record = "they-became-machines"

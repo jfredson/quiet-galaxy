@@ -1,6 +1,6 @@
 # The radio-searches essay: sources and the check against the model
 
-The post: `site/src/content/news/2026-12-11-three-radio-searches-for-other-civilisations-found-nothing.md`,
+The post: `site/src/content/news/2026-12-11-three-radio-searches-for-other-civilizations-found-nothing.md`,
 an essay naming the records `detectable` and `not-looked-long-enough`. Drafted 2026-12-11 from candidate 1 of
 the recent-news review (`timeassembler/docs/drafts/news-review-2026-12-10/quiet-galaxy.md`), at John's go of
 the same day. Not published until John approves it.

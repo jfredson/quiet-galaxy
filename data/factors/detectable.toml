@@ -12,7 +12,7 @@ description = """
 Given an intelligent species, how likely it is to do something we could notice from here:
 leak or send radio, light up its planet, change its atmosphere, build things in space. Drake
 had deliberate radio messages in mind; the modern reading is broader, since our own radar,
-television and city lights have made Earth detectable to a neighbour with a good enough
+television and city lights have made Earth detectable to a neighbor with a good enough
 telescope without our choosing it. The factor also covers the choice not to be found, which is
 where several of the explanations for the silence live. Nothing here is measured; every figure
 is an assumption."""
@@ -21,7 +21,7 @@ what_would_move_this = "A published argument with a number on how often technolo
 notes = """
 The founding pessimist papers, Hart (1975, hart-1975) and Tipler (1980, tipler-1980), do not
 estimate this factor; they argue from the absence of visitors and of self-copying probes that
-no detectable civilisation exists in the galaxy at all, and Brin's 1983 survey of the silence
+no detectable civilization exists in the galaxy at all, and Brin's 1983 survey of the silence
 (brin-1983) collects the answers. Those are explanations and are written up as such. Tarter (2001, page 544)
 notes that searches at today's sensitivity could detect the equivalent of strong television
 transmitters at 1 light-year, military radars at 300 and the Arecibo planetary radar at 3,000,
@@ -39,7 +39,7 @@ when = "1961"
 low = 0.1
 high = 0.2
 source = "Green Bank meeting of November 1961, as reported by Pearman in the first printed account of it (Interstellar Communication, 1963), page 291 (drake-1961); Drake's own account of the meeting gives the same value, Drake and Sobel, Is Anyone Out There? (1992; Delta paperback, 1994), pages 59 to 61"
-method = "Pearman: about 0.2 of intelligent cultures reach the communicative state, from counting between one and five independent attempts on Earth at large-scale social organisation, one of which has got there (an argument the meeting called vulnerable and anthropocentric); whether such a society would be interested in signalling is conjecture, and 0.1 to 0.2 was suggested."
+method = "Pearman: about 0.2 of intelligent cultures reach the communicative state, from counting between one and five independent attempts on Earth at large-scale social organization, one of which has got there (an argument the meeting called vulnerable and anthropocentric); whether such a society would be interested in signaling is conjecture, and 0.1 to 0.2 was suggested."
 
 [[estimate]]
 who = "Anders Sandberg, Eric Drexler and Toby Ord"
@@ -56,7 +56,7 @@ when = "2020-06"
 value = 1
 source = "Westby and Conselice, 'The Astrobiological Copernican Weak and Strong Limits for Intelligent Life', Astrophysical Journal 896, 58 (2020) (westby-2020)"
 link = "https://arxiv.org/abs/2004.03968"
-method = "Assumed: every civilisation that develops as ours did is taken to be communicating, for an average of 100 years."
+method = "Assumed: every civilization that develops as ours did is taken to be communicating, for an average of 100 years."
 
 [[estimate]]
 who = "Alex De Visscher"

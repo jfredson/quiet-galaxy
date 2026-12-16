@@ -9,14 +9,14 @@ title = "The transcension hypothesis: Sufficiently advanced civilizations invari
 venue = "Acta Astronautica 78, 55–68 (2012)"
 link = "https://doi.org/10.1016/j.actaastro.2011.11.006"
 finding = """
-Smart proposes that technological civilisations do not expand outward but inward: each
+Smart proposes that technological civilizations do not expand outward but inward: each
 step of progress packs more computation into less space, time, energy and matter, and
-the end of that road is something like a black hole, where a civilisation would find the
+the end of that road is something like a black hole, where a civilization would find the
 densest possible computing and, perhaps, a way out of this universe altogether. If that
-is the universal pattern, every advanced civilisation disappears from view at roughly
+is the universal pattern, every advanced civilization disappears from view at roughly
 the same stage, shortly after ours, and the galaxy's silence is what a developmental law
 looks like from outside. He draws the practical conclusion that sending messages is
-pointless and that the search should look for the brief signatures of civilisations in
+pointless and that the search should look for the brief signatures of civilizations in
 transition."""
 factors = ["detectable", "lifetime"]
 explanations = ["transcension", "inward-turn", "they-became-machines"]

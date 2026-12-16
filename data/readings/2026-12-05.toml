@@ -20,7 +20,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22star+formation+history%22+AND+%28abs%3AGalaxy+OR+abs%3A%22Milky+Way%22%29+AND+abs%3Adisc&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Milky Way star formation rate solar masses per year new estimate December 2026",
 ]
-found = "The disc star-formation-history listing still had nothing newer than the paper on cosmic rays in galaxy halos of 2026-10-27 (arXiv 2610.38061). The web search returned only older figures, Siegert and colleagues' aluminium-26 estimate of four to eight solar masses a year and the Herschel estimate of about two, both inside the range and seen in search extracts with no page opened."
+found = "The disc star-formation-history listing still had nothing newer than the paper on cosmic rays in galaxy halos of 2026-10-27 (arXiv 2610.38061). The web search returned only older figures, Siegert and colleagues' aluminum-26 estimate of four to eight solar masses a year and the Herschel estimate of about two, both inside the range and seen in search extracts with no page opened."
 
 [[item]]
 record = "planets"
@@ -71,7 +71,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Great+Filter%22+OR+abs%3A%22civilization+lifetime%22+OR+abs%3A%22civilisation+lifetime%22+OR+abs%3A%22existential+risk%22%29+AND+%28abs%3ASETI+OR+abs%3AFermi+OR+abs%3ADrake+OR+abs%3Aextraterrestrial%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "lifespan of technological civilization estimate paper published late 2026",
 ]
-found = "The Great Filter and existential-risk listing returned Borisenko's 'Strategy for the Search for Communicative Benevolent Extraterrestrial Intelligence for Mitigation of Anthropogenic Risks' (arXiv 2611.35029, 2026-11-24, abstract read in arXiv's record), which argues for a contact strategy and gives no number for how long civilisations last, and Yu's demographic-collapse model (arXiv 2611.32084), already judged on 2026-11-28. The web search's newest relevant item was still Rahvar and Rouhani's February 2026 bound of about 5,000 years, already in the log."
+found = "The Great Filter and existential-risk listing returned Borisenko's 'Strategy for the Search for Communicative Benevolent Extraterrestrial Intelligence for Mitigation of Anthropogenic Risks' (arXiv 2611.35029, 2026-11-24, abstract read in arXiv's record), which argues for a contact strategy and gives no number for how long civilizations last, and Yu's demographic-collapse model (arXiv 2611.32084), already judged on 2026-11-28. The web search's newest relevant item was still Rahvar and Rouhani's February 2026 bound of about 5,000 years, already in the log."
 
 [[item]]
 record = "detectable"
@@ -80,7 +80,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Breakthrough+Listen%22+OR+ti%3ASETI+OR+ti%3Atechnosignatures%29+AND+%28abs%3Atransmitters+OR+abs%3A%22EIRP%22+OR+abs%3Anon-detection%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "MeerKAT galaxy clusters technosignature search two trillion stars no signals",
 ]
-found = "Uno and colleagues (arXiv 2612.01554, submitted 2026-12-01, accepted by The Astronomical Journal; abstract page opened) searched 18 galaxy clusters, about two million million stars, with MeerKAT and found no transmitter, so fewer than about two in a million million of those stars host a steady one aimed at Earth above about 5 x 10^28 watts. It is a survey limit on very powerful transmitters in other galaxies, not an argument about how often civilisations go quiet, so it is logged and the range stays. The web search found only the team's 2025 conference abstract on the same search, from an extract."
+found = "Uno and colleagues (arXiv 2612.01554, submitted 2026-12-01, accepted by The Astronomical Journal; abstract page opened) searched 18 galaxy clusters, about two million million stars, with MeerKAT and found no transmitter, so fewer than about two in a million million of those stars host a steady one aimed at Earth above about 5 x 10^28 watts. It is a survey limit on very powerful transmitters in other galaxies, not an argument about how often civilizations go quiet, so it is logged and the range stays. The web search found only the team's 2025 conference abstract on the same search, from an extract."
 sources = ["https://arxiv.org/abs/2612.01554"]
 publications = ["uno-2026"]
 
@@ -172,7 +172,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22hard+steps%22+OR+%28abs%3A%22Great+Filter%22+AND+abs%3Aevolution%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
 ]
 reused = ["\"https://export.arxiv.org/api/query?search_query=abs%3A%22hard+steps%22+OR+%28abs%3A%22Great+Filter%22+AND+abs%3Aevolution%29&sortBy=submittedDate&sortOrder=descending&max_results=25\" was first run for great-filter-behind-us; it returned Díaz-Pachón's reworking of Carter's hard-steps model, and further support for that picture of the timing of evolution is named in this record's test."]
-found = "The TRAPPIST-1 and LHS 1140 listing had nothing newer than 2026-10-22, and the web search returned only the 2025 TRAPPIST-1 e results, from extracts. Through the listing borrowed from the Great Filter behind us, Díaz-Pachón (arXiv 2612.04955, 2026-12-03, abstract page opened) gives a new defence of the hard-steps picture of evolution's timing, which this record's test names as support, so it is logged."
+found = "The TRAPPIST-1 and LHS 1140 listing had nothing newer than 2026-10-22, and the web search returned only the 2025 TRAPPIST-1 e results, from extracts. Through the listing borrowed from the Great Filter behind us, Díaz-Pachón (arXiv 2612.04955, 2026-12-03, abstract page opened) gives a new defense of the hard-steps picture of evolution's timing, which this record's test names as support, so it is logged."
 sources = ["https://arxiv.org/abs/2612.04955"]
 publications = ["diaz-pachon-2026"]
 
@@ -221,7 +221,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22civilization%22+OR+abs%3A%22civilisation%22%29+AND+%28abs%3A%22self-destruction%22+OR+abs%3A%22collapse%22+OR+abs%3A%22catastrophic+risk%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Doomsday Clock nuclear risk existential catastrophe report late November 2026",
 ]
-found = "The civilisation-collapse listing had nothing newer than 2026-11-06. The web search returned only the Bulletin of the Atomic Scientists' setting of 2026-01-27, 85 seconds to midnight, with no new close call or demonstration of a cheap uncontrollable technology in the window, from search extracts."
+found = "The civilization-collapse listing had nothing newer than 2026-11-06. The web search returned only the Bulletin of the Atomic Scientists' setting of 2026-01-27, 85 seconds to midnight, with no new close call or demonstration of a cheap uncontrollable technology in the window, from search extracts."
 
 [[item]]
 record = "ships-in-the-night"
@@ -257,7 +257,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3Abeacon+AND+%28abs%3Aextraterrestrial+OR+abs%3Atechnosignature+OR+abs%3ASETI%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Earth radio leakage visible from nearby stars detectability study published late 2026",
 ]
-found = "The beacon listing returned Borisenko (arXiv 2611.35029, 2026-11-24, abstract read in arXiv's record), who argues that a benevolent civilisation's beacon would be intermittent or faint, an argument with no detection and no survey of Earth's detectability. The web search's newest relevant item was the 2023 study of Earth's mobile-tower leakage as seen from nearby stars, from a search extract."
+found = "The beacon listing returned Borisenko (arXiv 2611.35029, 2026-11-24, abstract read in arXiv's record), who argues that a benevolent civilization's beacon would be intermittent or faint, an argument with no detection and no survey of Earth's detectability. The web search's newest relevant item was the 2023 study of Earth's mobile-tower leakage as seen from nearby stars, from a search extract."
 
 [[item]]
 record = "expansion-stalls"
@@ -266,7 +266,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22Fermi+paradox%22+AND+%28abs%3Asettlement+OR+abs%3Acolonization+OR+abs%3Aexpansion+OR+abs%3Avoids%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "galactic colonization simulation percolation settlement wave Fermi paradox new model December 2026",
 ]
-found = "The settlement listing had nothing newer than 2026-10-21. The web search returned only Landis's percolation model, the 2014 solar-neighbourhood study and Roudenko and Pierre-Boyer's 2024 preprint, from search extracts."
+found = "The settlement listing had nothing newer than 2026-10-21. The web search returned only Landis's percolation model, the 2014 solar-neighborhood study and Roudenko and Pierre-Boyer's 2024 preprint, from search extracts."
 
 [[item]]
 record = "interstellar-travel-impractical"
@@ -350,7 +350,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3ASETI+AND+%28abs%3Aintermittent+OR+abs%3A%22duty+cycle%22+OR+abs%3A%22transient+signals%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "intermittent beacon SETI sensitivity pulsed signals Galactic plane survey Borisenko benevolent extraterrestrial",
 ]
-found = "The intermittent-signal listing returned Borisenko (arXiv 2611.35029, 2026-11-24, abstract read in arXiv's record), who asserts that current searches have a negligible chance of catching an intermittent beacon but gives no count of their sensitivity, so it falls short of the test. The web search returned only older Galactic Centre and Galactic plane beacon searches, the newest from 2023, from extracts."
+found = "The intermittent-signal listing returned Borisenko (arXiv 2611.35029, 2026-11-24, abstract read in arXiv's record), who asserts that current searches have a negligible chance of catching an intermittent beacon but gives no count of their sensitivity, so it falls short of the test. The web search returned only older Galactic Center and Galactic plane beacon searches, the newest from 2023, from extracts."
 
 [[item]]
 record = "simulation"

@@ -21,7 +21,7 @@ queries = [
   "Galactic star formation rate measurement solar masses per year study published November 2026",
   "https://export.arxiv.org/api/query?search_query=ti%3A%22star+formation%22+AND+%28abs%3A%22Galactic+disk%22+OR+abs%3A%22Galactic+disc%22+OR+abs%3A%22whole+Galaxy%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
 ]
-found = "Neither arXiv listing had anything submitted on or after 2026-11-04. The newest disc star-formation-history entry was a 2026-10-27 paper on cosmic rays in galaxy halos (2610.38061), and the newest title-search entry was dated 2026-09-02. The web search turned up only the familiar older figures (about 2 solar masses a year as the standard value, 4 to 8 from aluminium-26, and Evans's 2022 range of 0.5 to 5.9); these come from search extracts and no page was opened."
+found = "Neither arXiv listing had anything submitted on or after 2026-11-04. The newest disc star-formation-history entry was a 2026-10-27 paper on cosmic rays in galaxy halos (2610.38061), and the newest title-search entry was dated 2026-09-02. The web search turned up only the familiar older figures (about 2 solar masses a year as the standard value, 4 to 8 from aluminum-26, and Evans's 2022 range of 0.5 to 5.9); these come from search extracts and no page was opened."
 
 [[item]]
 record = "planets"
@@ -76,7 +76,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Breakthrough+Listen%22+OR+ti%3ASETI+OR+ti%3Atechnosignatures%29+AND+%28abs%3Atransmitters+OR+abs%3A%22EIRP%22+OR+abs%3Anon-detection%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "SETI radio search no signals found limits on alien transmitters new results November 2026",
 ]
-found = "Sheikh and colleagues (arXiv 2611.17376, submitted 2026-11-11; The Astronomical Journal 172, 288, online 2026-11-03; abstract and full text opened) report the trial run of the Allen Telescope Array's anti-solar-point survey: about 17 hours on three nights between 1.06 and 2.38 GHz found no narrowband signal, a limit of 115 to 936 jansky that rules out an Arecibo-like transmitter within 44 to 124 light-years in that strip of sky. It is a survey limit for one small strip, not a count of transmitters and not an argument about civilisations going quiet, so it is logged and the range stays. The web search's newest item was the June 2026 report of no signals from comet 3I/ATLAS, from a search extract."
+found = "Sheikh and colleagues (arXiv 2611.17376, submitted 2026-11-11; The Astronomical Journal 172, 288, online 2026-11-03; abstract and full text opened) report the trial run of the Allen Telescope Array's anti-solar-point survey: about 17 hours on three nights between 1.06 and 2.38 GHz found no narrowband signal, a limit of 115 to 936 jansky that rules out an Arecibo-like transmitter within 44 to 124 light-years in that strip of sky. It is a survey limit for one small strip, not a count of transmitters and not an argument about civilizations going quiet, so it is logged and the range stays. The web search's newest item was the June 2026 report of no signals from comet 3I/ATLAS, from a search extract."
 sources = ["https://arxiv.org/abs/2611.17376", "https://doi.org/10.3847/1538-3881/aeaa59"]
 publications = ["sheikh-2026"]
 [[item]]
@@ -105,7 +105,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22galactic+habitable+zone%22+OR+%28abs%3A%22gamma-ray+bursts%22+AND+abs%3Alife%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "gamma-ray burst sterilise planets Milky Way galactic habitable zone study published November 2026",
 ]
-found = "The listing on the galactic habitable zone and gamma-ray bursts stopped at Tsumura's civilisation-network paper (arXiv 2610.20475, 2026-10-14), and the EAGLE habitable-zone simulation (arXiv 2610.07450, 2026-10-05) and the March 2026 paper on bursts and extinction (arXiv 2603.18250) came before it; earlier readings have already seen all three. The web search returned only older work, Gowanlock (2016) and Piran and Jimenez (2014), from extracts; no pages opened."
+found = "The listing on the galactic habitable zone and gamma-ray bursts stopped at Tsumura's civilization-network paper (arXiv 2610.20475, 2026-10-14), and the EAGLE habitable-zone simulation (arXiv 2610.07450, 2026-10-05) and the March 2026 paper on bursts and extinction (arXiv 2603.18250) came before it; earlier readings have already seen all three. The web search returned only older work, Gowanlock (2016) and Piran and Jimenez (2014), from extracts; no pages opened."
 
 [[item]]
 record = "no-paradox-just-wide-ranges"
@@ -169,7 +169,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22technosignature%22+AND+%28abs%3A%22solar+system%22+OR+abs%3Aprobe+OR+abs%3Aartifact%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "alien probe artifact found in solar system news November 2026",
 ]
-found = "The technosignature listing's newest entry was Garrett's 'The Ionospheric Cut-off as a Potential Radio Technosignature' (arXiv 2611.26025, 2026-11-19, page opened). It proposes a way to detect radio from a planet's surface and does not bear on probes or ended civilisations. The web search returned news of 2026-11-13 (KTVU, page opened) that the small near-Earth object 1998 KY26 might be the Soviet probe Phobos 1, lost in 1988. That claim rests on a blog post, not a paper, and the object would in any case be of known human origin."
+found = "The technosignature listing's newest entry was Garrett's 'The Ionospheric Cut-off as a Potential Radio Technosignature' (arXiv 2611.26025, 2026-11-19, page opened). It proposes a way to detect radio from a planet's surface and does not bear on probes or ended civilizations. The web search returned news of 2026-11-13 (KTVU, page opened) that the small near-Earth object 1998 KY26 might be the Soviet probe Phobos 1, lost in 1988. That claim rests on a blog post, not a paper, and the object would in any case be of known human origin."
 
 [[item]]
 record = "civilisations-burn-out"
@@ -178,7 +178,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=abs%3A%22sustainability%22+AND+%28abs%3Aexocivilization+OR+abs%3A%22technological+civilization%22+OR+abs%3A%22planetary+boundaries%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "model civilisation planet coupled collapse soft landing study published November 2026",
 ]
-found = "The newest entry in the sustainability listing was 'Limits to research in astrophysics' (arXiv 2611.04727, 2026-11-03), which is not about civilisations and planets, and the one before it dated from 2026-08-21. The web search returned only Frank and colleagues' 'The Anthropocene Generalized' (2018) and a 2021 follow-up by Savitch and colleagues, both from search extracts with pages not opened, and no new model of civilisation-and-planet collapse."
+found = "The newest entry in the sustainability listing was 'Limits to research in astrophysics' (arXiv 2611.04727, 2026-11-03), which is not about civilizations and planets, and the one before it dated from 2026-08-21. The web search returned only Frank and colleagues' 'The Anthropocene Generalized' (2018) and a 2021 follow-up by Savitch and colleagues, both from search extracts with pages not opened, and no new model of civilization-and-planet collapse."
 
 [[item]]
 record = "great-filter-ahead"
@@ -206,7 +206,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22civilization%22+OR+abs%3A%22civilisation%22%29+AND+%28abs%3A%22self-destruction%22+OR+abs%3A%22collapse%22+OR+abs%3A%22catastrophic+risk%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "nuclear near miss or bioweapon incident reported mid-November 2026",
 ]
-found = "The listing on civilisational collapse and catastrophic risk had no relevant entry newer than an agent-based model of ancient Aksum (arXiv 2610.09789, 2026-10-07); its 2026-11-06 entry is about machine-learning methods. The web search reported no nuclear or biological close call in the window, only a commentary of 2026-10-12 on a laboratory death in Irkutsk, which itself says it does not claim a release took place. These are from search extracts; pages not opened."
+found = "The listing on civilizational collapse and catastrophic risk had no relevant entry newer than an agent-based model of ancient Aksum (arXiv 2610.09789, 2026-10-07); its 2026-11-06 entry is about machine-learning methods. The web search reported no nuclear or biological close call in the window, only a commentary of 2026-10-12 on a laboratory death in Irkutsk, which itself says it does not claim a release took place. These are from search extracts; pages not opened."
 
 [[item]]
 record = "ships-in-the-night"
@@ -224,7 +224,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Kardashev%22+OR+abs%3A%22Dyson%22%29+AND+%28abs%3A%22cosmic+expansion%22+OR+abs%3A%22far+future%22+OR+abs%3A%22waste+heat%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "dormant civilisations waiting for colder universe Sandberg hypothesis news November 2026",
 ]
-found = "The listing on Kardashev, Dyson and waste-heat papers stopped at an ALMA2040 submillimetre SETI paper (arXiv 2610.22266, 2026-10-15). Before that came the logged 'Slysh haloes' paper by Garrett (2026-08-31). The web search returned only coverage from 2017 of the original paper (arXiv 1705.03394) and the critique by Bennett, Hanson and Riedel, from search extracts with pages not opened."
+found = "The listing on Kardashev, Dyson and waste-heat papers stopped at an ALMA2040 submillimeter SETI paper (arXiv 2610.22266, 2026-10-15). Before that came the logged 'Slysh haloes' paper by Garrett (2026-08-31). The web search returned only coverage from 2017 of the original paper (arXiv 1705.03394) and the critique by Bennett, Hanson and Riedel, from search extracts with pages not opened."
 
 [[item]]
 record = "dark-forest"
@@ -260,7 +260,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22interstellar+flight%22+OR+abs%3A%22interstellar+travel%22+OR+abs%3A%22relativistic+spacecraft%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Bailer-Jones physics of interstellar travel dust impacts probe November 2026",
 ]
-found = "Bailer-Jones's short semi-popular article 'The Physics of Interstellar Travel' (arXiv 2611.10651, 2026-11-07, abstract page opened) summarises his 2026 book on propulsion, dust impacts and communication for an uncrewed probe to the nearest stars and reports no new barrier; a search extract of its full text (not opened) cites simulations in which about a centimetre of graphite or quartz stops all but the largest grains. The other web results were earlier studies of dust erosion, the newest an April 2026 Proxima Centauri mission study (arXiv 2604.20182), from extracts, pages not opened."
+found = "Bailer-Jones's short semi-popular article 'The Physics of Interstellar Travel' (arXiv 2611.10651, 2026-11-07, abstract page opened) summarizes his 2026 book on propulsion, dust impacts and communication for an uncrewed probe to the nearest stars and reports no new barrier; a search extract of its full text (not opened) cites simulations in which about a centimeter of graphite or quartz stops all but the largest grains. The other web results were earlier studies of dust erosion, the newest an April 2026 Proxima Centauri mission study (arXiv 2604.20182), from extracts, pages not opened."
 
 [[item]]
 record = "inward-turn"
@@ -269,7 +269,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Dyson+sphere%22+OR+abs%3Amegastructure+OR+abs%3AKardashev%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "civilisations retreat into simulation virtual reality instead of space exploration argument published November 2026",
 ]
-found = "The megastructure listing had nothing inside the window; its newest entry was Vidal and Kadian on power density and the stellivore idea (arXiv 2611.03691, 2026-10-27), which the reading of 2026-11-07 opened and judged, before this window's preprint margin. The web search on civilisations retreating into virtual worlds returned only pieces from 2015 to 2017 and undated commentary on the transcension idea, from extracts, pages not opened."
+found = "The megastructure listing had nothing inside the window; its newest entry was Vidal and Kadian on power density and the stellivore idea (arXiv 2611.03691, 2026-10-27), which the reading of 2026-11-07 opened and judged, before this window's preprint margin. The web search on civilizations retreating into virtual worlds returned only pieces from 2015 to 2017 and undated commentary on the transcension idea, from extracts, pages not opened."
 
 [[item]]
 record = "life-under-ice"
@@ -297,7 +297,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Fermi+paradox%22+OR+abs%3A%22great+silence%22+OR+abs%3Aextraterrestrial%29+AND+%28abs%3Amotive+OR+abs%3Aincentive+OR+abs%3Abehavior+OR+abs%3Asociological+OR+abs%3A%22game+theory%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "aliens uninterested in contact or expansion mature civilisation lose drive paper November 2026",
 ]
-found = "The motives listing returned nothing on the subject inside the window: its newest entries were planetary-rover engineering papers caught by the word behaviour, and the newest relevant entry was 'Kardashev's Conundrum' (arXiv 2604.17516, 2026-04-19). The web search returned older arguments that mature civilisations stop expanding, such as Wong and Bartlett's 2022 asymptotic burnout paper and Ćirković's 2008 'Against the Empire', from extracts, pages not opened."
+found = "The motives listing returned nothing on the subject inside the window: its newest entries were planetary-rover engineering papers caught by the word behavior, and the newest relevant entry was 'Kardashev's Conundrum' (arXiv 2604.17516, 2026-04-19). The web search returned older arguments that mature civilizations stop expanding, such as Wong and Bartlett's 2022 asymptotic burnout paper and Ćirković's 2008 'Against the Empire', from extracts, pages not opened."
 
 [[item]]
 record = "not-looked-long-enough"
@@ -326,7 +326,7 @@ queries = [
   "https://export.arxiv.org/api/query?search_query=%28abs%3A%22Dyson+swarm%22+OR+abs%3A%22partial+Dyson%22%29+AND+%28abs%3Ainfrared+OR+abs%3A%22waste+heat%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
   "Dyson sphere candidates infrared excess new study November 2026",
 ]
-found = "The listing on partial swarms and waste heat had its newest entry on 2026-08-31, a paper on submillimetre waste heat from cold computing (arXiv 2608.31153). The web search returned the 2024 Project Hephaistos II candidates and the July 2026 Project Hephaistos III follow-up (arXiv 2607.25701, already in the log as Korn and colleagues 2026). Nothing new was in the window, and no pages were opened."
+found = "The listing on partial swarms and waste heat had its newest entry on 2026-08-31, a paper on submillimeter waste heat from cold computing (arXiv 2608.31153). The web search returned the 2024 Project Hephaistos II candidates and the July 2026 Project Hephaistos III follow-up (arXiv 2607.25701, already in the log as Korn and colleagues 2026). Nothing new was in the window, and no pages were opened."
 
 [[item]]
 record = "shouting-is-costly"

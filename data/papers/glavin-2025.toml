@@ -1,0 +1,23 @@
+# Publication record. Layout in docs/record-schema.md. Logged 2026-12-13 from a review of
+# origin-of-life research against the life factor. Append-only.
+
+id = "glavin-2025"
+date = "2025-01-29"
+added_on = 2026-12-13
+authors = ["Daniel P. Glavin", "Jason P. Dworkin", "Conel M. O'D. Alexander", "José C. Aponte", "Allison A. Baczynski", "Jessica J. Barnes", "Hans A. Bechtel", "Eve L. Berger", "Aaron S. Burton", "Paola Caselli", "Angela H. Chung", "Simon J. Clemett", "George D. Cody", "Gerardo Dominguez", "Jamie E. Elsila", "Kendra K. Farnsworth", "Dionysis I. Foustoukos", "Katherine H. Freeman", "Yoshihiro Furukawa", "Zack Gainsforth", "Heather V. Graham", "Tommaso Grassi", "Barbara Michela Giuliano", "Victoria E. Hamilton", "Pierre Haenecour", "Philipp R. Heck", "Amy E. Hofmann", "Christopher H. House", "Yongsong Huang", "Hannah H. Kaplan", "Lindsay P. Keller", "Bumsoo Kim", "Toshiki Koga", "Michael Liss", "Hannah L. McLain", "Matthew A. Marcus", "Mila Matney", "Timothy J. McCoy", "Ophélie M. McIntosh", "Angel Mojarro", "Hiroshi Naraoka", "Ann N. Nguyen", "Michel Nuevo", "Joseph A. Nuth", "Yasuhiro Oba", "Eric T. Parker", "Tanya S. Peretyazhko", "Scott A. Sandford", "Ewerton Santos", "Philippe Schmitt-Kopplin", "Frederic Seguin", "Danielle N. Simkus", "Anique Shahid", "Yoshinori Takano", "Kathie L. Thomas-Keprta", "Havishk Tripathi", "Gabriella Weiss", "Yuke Zheng", "Nicole G. Lunning", "Kevin Righter", "Harold C. Connolly", "Dante S. Lauretta"]
+title = "Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu"
+venue = "Nature Astronomy 9, 199-210 (2025), doi 10.1038/s41550-024-02472-9; OSIRIS-REx sample return"
+link = "https://doi.org/10.1038/s41550-024-02472-9"
+finding = """
+Samples brought back from the asteroid Bennu, never exposed to Earth's living things, hold amino
+acids (14 of the 20 that Earth life uses to build proteins), all five bases found in DNA and RNA,
+and about 10,000 nitrogen-bearing compounds, richer in carbon, nitrogen and ammonia than most
+meteorites. A companion paper in Nature the same day (McCoy and colleagues, doi
+10.1038/s41586-024-08495-6) reports salts left by an evaporating brine on Bennu's parent body. Life's
+raw ingredients form without life and are delivered to young planets; this says the ingredients are
+common, not that life starts from them."""
+factors = ["life"]
+explanations = ["rare-life"]
+moved_range = false
+
+notes = "Venue, date and authors checked on 2026-12-13 against the Crossref records of both papers; the finding against the two abstracts (Europe PMC)."
