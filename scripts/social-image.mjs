@@ -90,7 +90,9 @@ function buildPostCard(post) {
   const bg = '#05070a', text = '#e8ecf1', soft = '#b9c2cc', muted = '#7d8794', accent = '#a6d4ea';
   let lines = wrapWords(post.title, 30); let size = 56, lead = 68;
   if (lines.length > 3) { lines = wrapWords(post.title, 38); size = 46; lead = 56; }
-  lines = lines.slice(0, 4);
+  // A title too long for four lines at the smaller size is set smaller again, so that it is never cut off (2026-12-16).
+  if (lines.length > 4) { lines = wrapWords(post.title, 50); size = 36; lead = 46; }
+  lines = lines.slice(0, 5);
   const kicker = `NEWS · ${longDate(post.date).toUpperCase()} · ${(KIND_LABEL[post.kind] || post.kind).toUpperCase()}`;
   const numbers = wrapWords(post.before && post.after ? `${post.before} to ${post.after}` : (post.after || ''), 74).slice(0, 2);
   const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');

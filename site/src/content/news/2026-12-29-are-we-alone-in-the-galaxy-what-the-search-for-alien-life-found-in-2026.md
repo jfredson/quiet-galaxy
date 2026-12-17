@@ -1,8 +1,8 @@
 ---
-title: "Are we any less alone than a year ago? The Quiet Galaxy's 2026, and what to watch in 2027"
+title: "Are we alone in the galaxy? Two stars suspected of hosting alien megastructures turned out to have galaxies behind them, and what else the search for alien life found in 2026"
 date: 2026-12-29
 kind: year-in-review
-summary: In 2026 the strongest hints of other life and other minds either faded on a closer look or stayed open, three new radio searches heard nothing, and nothing published moved the ranges my model multiplies together. My estimate of the chance that we are alone in the galaxy stands at 58.0 percent, and 2027 brings the first planet-hunting season of NASA's Roman telescope and the launch of Europe's Plato.
+summary: In July 2026 the Webb telescope looked closely at two stars that had been flagged as possible homes of an alien megastructure, and found that their extra heat came from galaxies far behind them. The year's other hints of life and minds beyond Earth went the same way, fading on a closer look or staying open, and three new radio searches heard nothing. My estimate of the chance that we are alone in the galaxy stands at 58.0 percent, and nothing published in 2026 moved it. In 2027 NASA's Roman telescope begins its first planet-hunting season and Europe's Plato is due to launch.
 after: "58.0 percent alone in the galaxy, with no range moved by a 2026 finding"
 records: [planets, habitable-planets, life, intelligence, detectable]
 sources:
