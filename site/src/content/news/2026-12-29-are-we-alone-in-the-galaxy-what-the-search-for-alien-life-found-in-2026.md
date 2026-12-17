@@ -52,7 +52,7 @@ One paper in January went the other way. [Wandel](https://doi.org/10.3847/1538-4
 
 ## What the year says about the 42 percent
 
-The estimate depends most on one of the seven quantities: how likely life is to start on a planet where it could. That was true before 2026 began, and the year did not change it. To show how much it matters: if I assume that life starts on somewhere between one in a thousand such planets and every one of them, the chance that there are others in our galaxy comes out at 62 percent. If I let it go as low as one planet in a number with fifty zeros, the chance that there are others falls to 5.6 percent. The 42 percent comes from a way of spreading that uncertainty taken from [a 2018 paper](https://arxiv.org/abs/1806.02404), and [the page on that range](/factors/life/) sets out the choices in between. Nothing in 2026 measured how likely life is to start.
+The estimate depends most on one of the seven quantities: how likely life is to start on a planet where it could. That was true before 2026 began, and the year did not change it. To show how much it matters: if life starts on at least one in every thousand planets where it could, the chance that someone else in our galaxy could be detected is 62 percent. If life could be as rare as one planet in a number with fifty zeros, that chance falls to 5.6 percent. The 42 percent comes from a way of spreading that uncertainty taken from [a 2018 paper](https://arxiv.org/abs/1806.02404), and [the page on that range](/factors/life/) sets out the choices in between. Nothing in 2026 measured how likely life is to start.
 
 ## Coming up in 2027
 
