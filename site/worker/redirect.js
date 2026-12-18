@@ -8,12 +8,18 @@ const CANONICAL = 'thequietgalaxy.com';
 
 // Pages that moved to a new address, old path -> new path, each answered with a permanent
 // redirect so links already shared keep working. The radio-search post moved on 2026-12-13,
-// when the site switched to American spelling, and its share image moved with it.
+// when the site switched to American spelling, and its share image moved with it. The
+// year-end post for 2026 moved on 2026-12-17, the day it was published, when its title
+// dropped the opening "Are we alone in the galaxy?", which the post of 2026-11-20 also uses.
 const MOVED = {
   '/news/2026-12-11-three-radio-searches-for-other-civilisations-found-nothing/':
     '/news/2026-12-11-three-radio-searches-for-other-civilizations-found-nothing/',
   '/news/2026-12-11-three-radio-searches-for-other-civilisations-found-nothing-card.png':
     '/news/2026-12-11-three-radio-searches-for-other-civilizations-found-nothing-card.png',
+  '/news/2026-12-17-are-we-alone-in-the-galaxy-what-the-search-for-alien-life-found-in-2026/':
+    '/news/2026-12-17-what-the-search-for-alien-life-found-in-2026/',
+  '/news/2026-12-17-are-we-alone-in-the-galaxy-what-the-search-for-alien-life-found-in-2026-card.png':
+    '/news/2026-12-17-what-the-search-for-alien-life-found-in-2026-card.png',
 };
 
 export default {

@@ -2,6 +2,10 @@
 
 Every change to a range, a record, the method or the site, with absolute dates. Newest first. A range change always says which publication moved it and by how much.
 
+## 2026-12-17
+
+- **The year in review for 2026 is published, then retitled the same day.** The post went up as "Are we alone in the galaxy? Two stars suspected of hosting alien megastructures turned out to have galaxies behind them, and what else the search for alien life found in 2026". Read in a list beside the post of 2026-11-20, which opens with the same question, the two titles looked like one post twice, so the opening question was dropped and the post moved to /news/2026-12-17-what-the-search-for-alien-life-found-in-2026/. The worker answers the old address, and the old address of the share image, with a permanent redirect. Wording and address only; no figure changes.
+
 ## 2026-12-13
 
 - **Origin-of-life research added to the record, with no range moved.** Three papers are logged: `moody-2024` (the last common ancestor of all life lived about 4.2 billion years ago and was already a modern-grade microbe), `lane-2010` (Lane and Martin's case that complex cells needed one merger that lifted an energy limit; the explanation that complex cells are rare already cited it) and `glavin-2025` (the Bennu asteroid samples hold 14 of the 20 amino acids in Earth's proteins and all five bases of DNA and RNA). Two books join the library: Nick Lane's *The Vital Question* and Sara Imari Walker's *Life as No One Knows It*. The notes on the chance that life starts now name assembly theory as the leading proposal for recognizing life that shares none of Earth's chemistry, with Hazen and colleagues' 2024 objection beside it, and set the 45-unit copying RNA QT45 beside Totani's estimate that random chemistry reaches about 32 units, for the next outside review. No range, estimate or number changes.
