@@ -1,5 +1,5 @@
 ---
-title: "Two stars suspected of hosting alien megastructures turned out to have galaxies behind them, and what else the search for alien life found in 2026"
+title: "The year in review: what the search for alien life found in 2026, and what to watch in 2027"
 date: 2026-12-17
 kind: year-in-review
 summary: In July 2026 the Webb telescope looked closely at two stars that had been flagged as possible homes of an alien megastructure, and found that their extra heat came from galaxies far behind them. The year's other hints of life and minds beyond Earth went the same way, fading on a closer look or staying open, and three new radio searches heard nothing. My estimate of the chance that there are other civilizations in our galaxy that could be detected right now stands at 42 percent, and nothing published in 2026 gave me reason to change it. In 2027 NASA's Roman telescope begins its first planet-hunting season and Europe's Plato is due to launch.

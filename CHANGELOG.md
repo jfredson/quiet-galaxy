@@ -4,7 +4,7 @@ Every change to a range, a record, the method or the site, with absolute dates. 
 
 ## 2026-12-17
 
-- **The year in review for 2026 is published, then retitled the same day.** The post went up as "Are we alone in the galaxy? Two stars suspected of hosting alien megastructures turned out to have galaxies behind them, and what else the search for alien life found in 2026". Read in a list beside the post of 2026-11-20, which opens with the same question, the two titles looked like one post twice, so the opening question was dropped and the post moved to /news/2026-12-17-what-the-search-for-alien-life-found-in-2026/. The worker answers the old address, and the old address of the share image, with a permanent redirect. Wording and address only; no figure changes.
+- **The year in review for 2026 is published, then retitled the same day.** The post went up as "Are we alone in the galaxy? Two stars suspected of hosting alien megastructures turned out to have galaxies behind them, and what else the search for alien life found in 2026". Read in a list beside the post of 2026-11-20, which opens with the same question, the two titles looked like one post twice, so the post moved to /news/2026-12-17-what-the-search-for-alien-life-found-in-2026/ and, after one more change that day, is titled "The year in review: what the search for alien life found in 2026, and what to watch in 2027", so that it says first what kind of post it is. The worker answers the old address, and the old address of the share image, with a permanent redirect. Wording and address only; no figure changes.
 
 ## 2026-12-13
 
