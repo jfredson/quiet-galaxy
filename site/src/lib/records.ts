@@ -366,22 +366,10 @@ export function percent(p: number): string {
   return (v < 10 ? v.toFixed(1) : Math.round(v).toString()) + '%';
 }
 
-/** "16 October 2026" for the footer and the strip; the design standard writes dates out there. */
-export function longDate(iso: string): string {
-  const [y, m, d] = iso.split('-').map(Number);
-  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', {
-    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
-  });
-}
-
-/** A date the world supplied, as text: "1961", "2012-01" or "2012-01-12", written out as far as it goes. */
-export function worldDate(text: string): string {
-  const parts = text.split('-').map(Number);
-  if (parts.length === 1) return text;
-  const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  if (parts.length === 2) return `${months[parts[1] - 1]} ${parts[0]}`;
-  return `${parts[2]} ${months[parts[1] - 1]} ${parts[0]}`;
-}
+// Dates are written out by lib/dates.ts ("October 16th, 2026"), the family's form for prose a
+// stranger reads; re-exported here so every page keeps importing them from one place.
+export { longDate, worldDate, proseDates } from './dates';
+import { proseDates } from './dates';
 
 /** The year alone, from a world date. */
 export function yearOf(text: string): string {
@@ -402,6 +390,59 @@ export function paragraphs(text: string): string[] {
 }
 
 // ---------------------------------------------------------------- links
+
+/** A publication's id as a reader would say it: "kipping-2020" becomes "Kipping, 2020". */
+const pubIds = new Map<string, string>();
+for (const p of (data as unknown as { publications: { id: string; authors: string[]; title: string; date: string }[] }).publications) {
+  const who = p.authors.length ? p.authors[0].split(' ').slice(-1)[0] : p.title;
+  pubIds.set(p.id, `${who}, ${p.date.slice(0, 4)}`);
+}
+const ID_TOKEN = /\b[a-z][a-z-]*-\d{4}(?:-[a-z]+)?\b/g;
+
+/** Record text as a visitor reads it (added 2026-12-19): dates spelled out, pointers to the
+    project's own files and the lines about how the work was done taken off (lib/dates.ts), a
+    bracketed publication id dropped, and any other publication id written as author and year.
+    The record files are not changed. */
+export function readerText(text: string | null | undefined): string {
+  const t = proseDates(text);
+  return t
+    .replace(/\s*\(([a-z][a-z-]*-\d{4}(?:-[a-z]+)?)\)/g, (m, id: string) => (pubIds.has(id) ? '' : m))
+    .replace(/\(in this log as ([a-z][a-z-]*-\d{4}(?:-[a-z]+)?)\)/g, (m, id: string) => (pubIds.has(id) ? '(in this log)' : m))
+    .replace(ID_TOKEN, (id) => pubIds.get(id) ?? id);
+}
+
+/** A revision's field, in words: "range.high" becomes "top of the range". */
+const FIELD_WORDS: Record<string, string> = {
+  'range.low': 'Bottom of the range',
+  'range.high': 'Top of the range',
+  'range.middle': 'Middle of the range',
+  'range.status': 'Status of the range',
+  'range.shape': 'How a value is picked',
+  'range.why': 'Why that range',
+  'range.sources': 'What the range rests on',
+  'what_would_move_this': 'What would move this',
+  'estimate': 'The published estimates',
+  'description': 'What this piece means',
+};
+export function fieldWords(field: string): string {
+  if (FIELD_WORDS[field]) return FIELD_WORDS[field];
+  const est = field.match(/^estimate \((.+)\)(?:\.(\w+))?$/);
+  if (est) {
+    const part = est[2] === 'method' ? 'how it was reached' : est[2] === 'source' ? 'its source' : est[2] ?? '';
+    return `The estimate by ${est[1]}${part ? `: ${part}` : ''}`;
+  }
+  return field.replace(/[._]/g, ' ');
+}
+
+/** A revision's old or new value, in words: a number written out, a status in its words, a list of
+    publication ids as authors and years. */
+export function valueWords(field: string, v: unknown): string {
+  if (typeof v === 'number') return plainNumber(v);
+  const s = String(v ?? '');
+  if (field === 'range.status' && s in statusWords) return statusWords[s as Range['status']];
+  if (field === 'range.sources') return s.split(/,\s*/).map((id) => readerText(id)).join('; ');
+  return readerText(s);
+}
 
 /** The record's file in the public repository. */
 export function recordUrl(file: string): string {

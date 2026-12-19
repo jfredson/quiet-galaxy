@@ -31,7 +31,7 @@ const start = await opener();
       <ul class="news-list">
         {posts.map((p) => (
           <li class="news-item">
-            <time datetime={p.data.date}>{p.data.date}</time><span class="kind">{KIND_LABEL[p.data.kind]}</span>
+            <time datetime={p.data.date}>{longDate(p.data.date)}</time><span class="kind">{KIND_LABEL[p.data.kind]}</span>
             <h3><a href={postPath(p)}>{p.data.title}</a></h3>
             <p>{p.data.summary}</p>
           </li>

@@ -11,16 +11,16 @@
 // (components/ReadingEntries.astro), with the counts under the heading, as John approved.
 import Base from '../../layouts/Base.astro';
 import ReadingEntries from '../../components/ReadingEntries.astro';
-import { longDate } from '../../lib/records';
+import { longDate, readerText } from '../../lib/records';
 import {
   readings, latestReading, waitingOnMe, readingCounts, verdictLabel, verdictMeaning, readingSummary,
-  readingCountLine, plainCount, ranAtLabel, runByLabel, VERDICT_ORDER,
+  readingCountLine, plainCount, VERDICT_ORDER,
 } from '../../lib/readings';
 
 const older = readings.slice(1);
 
 const description = latestReading
-  ? `The Quiet Galaxy's weekly reading of its records against the news: ${readingSummary(latestReading)} on ${longDate(latestReading.date)}. Every record read, what was searched, what was found, and the verdict.`
+  ? `The Quiet Galaxy's weekly reading of its records against the news: ${readingSummary(latestReading)} on ${longDate(latestReading.date)}. Every record read, what was found, and the verdict.`
   : "The Quiet Galaxy's weekly reading of its records against the news. The first reading has not run yet.";
 ---
 
@@ -30,10 +30,10 @@ const description = latestReading
     <h1>Every piece and every explanation, read against the news each week</h1>
     {latestReading && <p class="reading-count-line">Latest reading, <a href={`#${latestReading.id}`}>{longDate(latestReading.date)}</a>: {readingCountLine(latestReading)}</p>}
     <p class="lede">
-      Each of the seven pieces of the equation says what kind of discovery would move its range, and each explanation says what would strengthen or weaken it. Once a week a fresh session searches for what was published against each of those lines and writes down what it found, whether or not anything moved.
+      Each of the seven pieces of the equation says what kind of discovery would move its range, and each explanation says what would strengthen or weaken it. Once a week what was published is searched against each of those lines, and what was found is written down, whether or not anything moved.
     </p>
     <p class="dim" style="font-size: 14px;">
-      Every paper that bears on a record is logged in <a href="/about/#story">the story so far</a>. The reading may move one end of a piece's range by a small step with a published number behind it; anything beyond that, it leaves for me and says so. Each reading is a file in the repository, written once and never edited, and the site refuses to build if one of them does not add up.
+      Every paper that bears on a record is logged in <a href="/about/#story">the story so far</a>. The reading may move one end of a piece's range by a small step with a published number behind it; anything beyond that, it leaves for me and says so. Each reading is kept as it was written and never edited.
     </p>
   </section>
 
@@ -43,7 +43,6 @@ const description = latestReading
         <h3>No reading yet</h3>
         <p>
           The first weekly reading has not run. When it does, this page fills with what it read and what it found.
-          The procedure it follows is in the repository, at <code>docs/weekly-reading.md</code>.
         </p>
       </div>
     </section>
@@ -53,20 +52,16 @@ const description = latestReading
     <section class="section" id={latestReading.id}>
       <div class="shead">
         <h2>The latest reading</h2>
-        <span>{longDate(latestReading.date)}, by {runByLabel[latestReading.run_by]}</span>
+        <span>{longDate(latestReading.date)}</span>
       </div>
 
       <div class="scan-head">
         <div class="scan-facts">
           <p class="scan-line">{readingSummary(latestReading)}.</p>
           <p class="dim scan-meta">
-            {latestReading.searches} searches across {latestReading.records_read} record{latestReading.records_read === 1 ? '' : 's'},
-            read against the records as they stood that day (<a href={`https://github.com/jfredson/quiet-galaxy/tree/${latestReading.commit_before}`} rel="noopener">this version</a>). The run finished {ranAtLabel(latestReading)}.
-            {latestReading.window && <> Window: {latestReading.window}</>}
-            {latestReading.pages_opened && <> Pages opened: {latestReading.pages_opened}</>}
-            {latestReading.journals_checked && <> Journals listed: {latestReading.journals_checked}</>}
-            {latestReading.limits && <> What it could not see: {latestReading.limits}</>}
-            {' '}The record is <code>{latestReading.file}</code>.
+            {latestReading.records_read} record{latestReading.records_read === 1 ? '' : 's'} read against the news, each as it stood that day.
+            {latestReading.window && <> The period covered: {readerText(latestReading.window)}</>}
+            {latestReading.limits && <> What it could not see: {readerText(latestReading.limits)}</>}
           </p>
         </div>
       </div>
@@ -82,15 +77,15 @@ const description = latestReading
             {waitingOnMe.map((w) => (
               <li>
                 <a href={w.path}>{w.name}</a>
-                <span class="dim"> · {w.family_name} · flagged {w.reading_date}</span>
-                <p>{w.for_john}</p>
+                <span class="dim"> · {w.family_name} · flagged {longDate(w.reading_date)}</span>
+                <p>{readerText(w.for_john)}</p>
               </li>
             ))}
           </ul>
         </div>
       )}
 
-      <p class="reading-tally">Entries with nothing new are closed; open one to see its full note and its searches.</p>
+      <p class="reading-tally">Entries with nothing new are closed; open one to see its full note.</p>
       <ReadingEntries reading={latestReading} full />
 
       <div class="verdict-key">
@@ -113,9 +108,8 @@ const description = latestReading
       {older.map((reading) => (
         <details class="old-scan" id={reading.id}>
           <summary>
-            <span class="old-date">{reading.date}</span>
+            <span class="old-date">{longDate(reading.date)}</span>
             <span class="old-sum">{readingSummary(reading)}</span>
-            {reading.run_by === 'hand' && <span class="badge v-test">By hand</span>}
           </summary>
           <div class="old-body">
             <ReadingEntries reading={reading} />
@@ -128,7 +122,7 @@ const description = latestReading
   <p class="dim home-meta">
     {readingCounts.readings === 0
       ? 'No reading has run yet.'
-      : `${readingCounts.readings} reading${readingCounts.readings === 1 ? '' : 's'} on the record, ${readingCounts.items} record check${readingCounts.items === 1 ? '' : 's'} in all${readingCounts.by_hand ? `, ${readingCounts.by_hand} of the readings run by hand` : ''}.`}
+      : `${readingCounts.readings} reading${readingCounts.readings === 1 ? '' : 's'} on the record, ${readingCounts.items} record check${readingCounts.items === 1 ? '' : 's'} in all.`}
     <span class="sep">|</span><a href="/equation/">The equation</a><span class="sep">|</span><a href="/about/#story">The story so far</a>
   </p>
 </Base>

@@ -4,7 +4,7 @@
 // anchor named for its id so that an explanation page can point at it. Each entry says what it
 // illustrates, how, and whether it is worth the time (docs/record-schema.md, the library record).
 import Base from '../../layouts/Base.astro';
-import { records, plural, symbolHtml, hostOf } from '../../lib/records';
+import { records, plural, symbolHtml, hostOf, readerText } from '../../lib/records';
 
 const total = records.counts.library;
 const kinds = records.library_kinds;
@@ -35,8 +35,8 @@ const kinds = records.library_kinds;
           <div>
             <h3 class="work-title">{w.link ? <a href={w.link} rel="noopener">{w.title}</a> : w.title}</h3>
             <p class="work-meta">{w.maker}, {w.year}{w.link ? ` · ${hostOf(w.link)}` : ''}</p>
-            <p class="how">{w.how}</p>
-            <p class="worth"><strong>Worth the time?</strong>{w.worth_the_time}</p>
+            <p class="how">{readerText(w.how)}</p>
+            <p class="worth"><strong>Worth the time?</strong>{readerText(w.worth_the_time)}</p>
             {w.verify.length > 0 && (
               <p class="dim" style="font-size: 13px; margin: 8px 0 0;">Still to be checked against a source: {w.verify.join(' ')}</p>
             )}

@@ -7,7 +7,7 @@
 // moved nothing get the same card as the ones that did: a reader who sees the number move should
 // be able to tell whether the world got closer or the author changed his mind. The entry card is
 // copied from The Belt Equation's story page (site/src/pages/story.astro: `entries`, `entry`).
-import { records, longDate, worldDate, symbolHtml, plainNumber, plural, recordUrl } from '../lib/records';
+import { records, longDate, worldDate, symbolHtml, readerText, fieldWords, valueWords } from '../lib/records';
 import { datedPosts, postPath } from '../lib/news';
 const newsPosts = await datedPosts();
 const postsFor = (date: string) => newsPosts.filter((p) => p.data.date === date); // rule 4.14
@@ -34,7 +34,7 @@ const plainKey = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '
       Every paper and discovery that bears on the number at the top of the site is logged here with the date it was read, which piece of the equation or which explanation it touches, and one plain question answered: did it move a range? Most do not, and saying so is the point.
     </p>
     <p class="dim" style="font-size: 14px;">
-      The log is only ever added to. An entry is never edited except to fix an error, with a line in the repository's changelog saying so. The founding papers of the 1960s are logged first; from here on, each new paper is logged as it is read, and the weekly reading of the records against the news, once it runs, adds its findings here.
+      The log is only ever added to. An entry is never edited except to fix an error, with a line in the repository's changelog saying so. The founding papers of the 1960s are logged first; from here on, each new paper is logged as it is read, and the weekly reading of the records against the news adds its findings here. An entry marked "Read; moved nothing" was read against the ranges it bears on and none of them changed: logging it anyway is how the record shows what has been considered.
     </p>
   </section>
 
@@ -72,9 +72,9 @@ const plainKey = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '
                 <span class="entry-authors">{p.authors.length > 3 ? `${p.authors[0]} and ${p.authors.length - 1} others` : p.authors.join(', ')}</span>
               </summary>
               <div class="entry-body">
-                <p>{p.finding}</p>
+                <p>{readerText(p.finding)}</p>
                 <p class="dim" style="font-size: 14px;">
-                  {p.authors.join(', ')}. <em>{p.venue}</em>. <a href={p.link} rel="noopener">Read it</a>.
+                  {p.authors.join(', ')}. <em>{readerText(p.venue)}</em>. <a href={p.link} rel="noopener">Read it</a>.
                 </p>
                 <p style="font-size: 15px;">
                   <strong>Bears on:</strong>{' '}
@@ -90,21 +90,19 @@ const plainKey = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '
                         {p.revisions.map((r) => (
                           <tr>
                             <td><a href={`/factors/${r.factor}/`}>{r.factor_name}</a></td>
-                            <td>{r.field}</td>
-                            <td class="dim">{typeof r.old === 'number' ? plainNumber(r.old) : String(r.old)}</td>
-                            <td>{typeof r.new === 'number' ? plainNumber(r.new) : String(r.new)}</td>
-                            <td>{r.why}</td>
+                            <td>{fieldWords(r.field)}</td>
+                            <td class="dim">{valueWords(r.field, r.old)}</td>
+                            <td>{valueWords(r.field, r.new)}</td>
+                            <td>{readerText(r.why)}</td>
                           </tr>
                         ))}
                       </tbody>
                     </table>
                   </>
-                ) : (
-                  <p style="font-size: 15px;"><strong>What it moved:</strong> nothing. It was read against the ranges it bears on and none of them changed. Logging it anyway is how the record shows what has been considered.</p>
-                )}
-                {p.notes && <p class="dim" style="font-size: 14px;">{p.notes}</p>}
+                ) : null}
+                {readerText(p.notes) && <p class="dim" style="font-size: 14px;">{readerText(p.notes)}</p>}
                 {p.verify.length > 0 && <p class="dim" style="font-size: 14px;">Still to be checked against a source: {p.verify.join(' ')}</p>}
-                <p class="dim" style="font-size: 13px;"><a href={`#${p.id}`}>Link to this entry</a>. The record is <a href={recordUrl(p.file)} rel="noopener"><code>{p.file}</code></a> in the public repository.</p>
+                <p class="dim" style="font-size: 13px;"><a href={`#${p.id}`}>Link to this entry</a>.</p>
               </div>
             </details>
           ))}
