@@ -3,7 +3,7 @@ title: "Of seven stars flagged in 2024 as possible alien megastructures, one is 
 date: 2026-12-20
 story_date: 2026-12-16
 kind: essay
-summary: "On December 16th, 2026, an astronomer reported a radio source beside one of the seven stars that a 2024 search had flagged as possible partial Dyson spheres, and concluded that its extra heat most likely comes from a galaxy far behind it. By his count, only one of the seven is still a possible Dyson sphere. My page on the idea that mature civilizations go quiet already counts these stars as a hint that faded, and this narrows it further without ruling anything out."
+summary: "On December 16th, 2026, an astronomer reported a radio source beside one of the seven stars that a 2024 search had flagged as possible partial Dyson spheres, and concluded that its extra heat most likely comes from a galaxy far behind it. By that count, only one of the seven is still a possible Dyson sphere. My page on the idea that mature civilizations go quiet already counts these stars as a hint that faded, and this narrows it further without ruling anything out."
 records: [quiet-maturity]
 sources:
   - label: Luis F. Rodríguez, "A Radio Source Near Dyson Sphere Candidate D", submitted December 16th, 2026, to appear in Revista Mexicana de Astronomía y Astrofísica
