@@ -1,0 +1,23 @@
+# Publication record. Layout in docs/record-schema.md. Logged by the weekly reading of 2026-12-19.
+# Publication records are appended and never edited except to fix an error, with a changelog line.
+
+id = "rodriguez-2026"
+date = "2026-12-16"
+added_on = 2026-12-19
+authors = ["Luis F. Rodríguez"]
+title = "A Radio Source Near Dyson Sphere Candidate D"
+venue = "arXiv preprint 2612.25796 (the author's comment says it is to appear in Revista Mexicana de Astronomía y Astrofísica)"
+link = "https://arxiv.org/abs/2612.25796"
+finding = """
+A follow-up of the seven stars that Project Hephaistos picked out of five million in 2024 as possible
+partial Dyson spheres, stars with more mid-infrared heat than their light explains. Earlier work had
+shown that for three of them (A, B and G) the extra heat comes from a dusty galaxy far behind the star,
+and had found similar offset sources near candidates C and D. This paper reports a radio source next
+to the offset source of candidate D that looks like an ordinary distant radio galaxy, so the extra
+heat there is most likely not from the star. The author concludes that only candidate F remains a
+viable Dyson sphere."""
+factors = []
+explanations = ["quiet-maturity"]
+moved_range = false
+
+notes = "Logged by the weekly reading of 2026-12-19 (data/readings/2026-12-19.toml), which found it in arXiv's date-sorted listing for Dyson-sphere candidates (submitted 2026-12-16) and read its abstract page. It is a preprint: the venue is to be checked when the journal publishes it. The full text was not read."
