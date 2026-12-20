@@ -2,6 +2,10 @@
 
 Every change to a range, a record, the method or the site, with absolute dates. Newest first. A range change always says which publication moved it and by how much.
 
+## 2026-12-20
+
+- **The page for quiet maturity now links to the essay it comes from.** The explanation that mature civilizations turn inward and go quiet was first put forward in the Sentient Horizons essay "The Quiet Galaxy Hypothesis". The page now links that essay where it first names it, at the two places that report what the essay argues, and in the side panel's "Where" line, and it links Sentient Horizons itself. Explanation pages can now show links written into a record's main text and its source line. Links only; no wording, range or figure changes.
+
 ## 2026-12-19
 
 - Weekly reading (scheduled task, 2026-12-19): 40 records read, 0 ranges moved, 1 logged, 0 flagged for John; record at data/readings/2026-12-19.toml. Logged `rodriguez-2026` (Rodríguez, 2026): a likely background radio galaxy found beside the source of the extra heat at Dyson sphere candidate D, leaving only candidate F of the seven Project Hephaistos stars as a viable Dyson sphere, read against the explanation that mature civilizations stay quiet and small. No range moved and the headline was not rerun.

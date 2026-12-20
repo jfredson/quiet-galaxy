@@ -44,7 +44,7 @@ const lastReadings = readingsFor(e.id).slice(0, 3);
   <div class="record">
     <div class="prose">
       <p><em>{readerText(e.summary)}</em></p>
-      {paragraphs(e.body).map((p) => <p>{readerText(p)}</p>)}
+      {paragraphs(e.body).map((p) => <p set:html={inline(readerText(p))} />)}
 
       <h2>What it says about the equation</h2>
       <p style="font-size: 15px;">
@@ -185,7 +185,7 @@ const lastReadings = readingsFor(e.id).slice(0, 3);
           <dt>Family</dt><dd><a href={`/explanations/#${family.key}`}>{family.name}</a></dd>
           <dt>Proposed by</dt><dd>{e.proposed_by}</dd>
           <dt>In</dt><dd>{e.proposed_in}</dd>
-          {e.proposed_source && <><dt>Where</dt><dd>{readerText(e.proposed_source)}</dd></>}
+          {e.proposed_source && <><dt>Where</dt><dd set:html={inline(readerText(e.proposed_source))} /></>}
         </dl>
       </div>
       <div class="rail">
