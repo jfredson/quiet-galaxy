@@ -5,6 +5,7 @@ Every change to a range, a record, the method or the site, with absolute dates. 
 ## 2026-12-20
 
 - **The page for quiet maturity now links to the essay it comes from.** The explanation that mature civilizations turn inward and go quiet was first put forward in the Sentient Horizons essay "The Quiet Galaxy Hypothesis". The page now links that essay where it first names it, at the two places that report what the essay argues, and in the side panel's "Where" line, and it links Sentient Horizons itself. Explanation pages can now show links written into a record's main text and its source line. Links only; no wording, range or figure changes.
+- **The other explanations that come from essays now link them too.** The two Great Filter pages link Robin Hanson's essay "The Great Filter — Are We Almost Past It?" and Nick Bostrom's 2008 essay "Where Are They?" wherever the text names or reports them, and in the side panel. The page on the inward turn links Geoffrey Miller's essay "Why We Haven't Met Any Aliens" and his earlier answer on Edge.org; Seed magazine's own page for the essay is no longer online, so the link goes to a full copy posted to a mailing list the day after it appeared, and the side panel says so. Each author's name links to their Wikipedia article at its first mention. Links only; no range or figure changes.
 
 ## 2026-12-19
 

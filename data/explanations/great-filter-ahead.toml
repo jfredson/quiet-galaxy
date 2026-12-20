@@ -7,7 +7,7 @@ name = "The Great Filter is ahead of us: civilizations get as far as we have all
 family = "gone"
 proposed_by = "Robin Hanson"
 proposed_in = 1998
-proposed_source = "'The Great Filter — Are We Almost Past It?', essay on Hanson's website (first draft dated 1996-09-15, online by 1998-02-20; the revised version usually cited is dated 1998-09-15); the pessimistic reading pressed by Nick Bostrom in 'Where Are They?', MIT Technology Review, 2008"
+proposed_source = "[The Great Filter — Are We Almost Past It?](https://mason.gmu.edu/~rhanson/greatfilter.html), essay on Hanson's website (first draft dated 1996-09-15, online by 1998-02-20; the revised version usually cited is dated 1998-09-15); the pessimistic reading pressed by Nick Bostrom in [Where Are They?](https://www.technologyreview.com/2008/04/22/220999/where-are-they/), MIT Technology Review, 2008"
 summary = """
 If the road from dead matter to a galaxy-spanning civilization has a step almost nothing
 passes, the Great Filter, then the question is whether that step is behind us or ahead.
@@ -18,11 +18,11 @@ runaway technology, exhaustion of a planet, or something no one has thought of y
 this reading, every discovery that makes early life look easy is bad news, because it
 moves the Filter closer to us."""
 body = """
-Robin Hanson's 1998 essay set out the logic that the silence implies a Filter somewhere
-on the road, and left open where. The philosopher Nick Bostrom drew out the dark reading
-in 2008. If the early steps turn out to be easy, if life appears readily and complex life
+[Robin Hanson](https://en.wikipedia.org/wiki/Robin_Hanson)'s 1998 essay, [The Great Filter](https://mason.gmu.edu/~rhanson/greatfilter.html), set out the logic that the silence implies a Filter somewhere
+on the road, and left open where. The philosopher [Nick Bostrom](https://en.wikipedia.org/wiki/Nick_Bostrom) drew out the dark reading
+in 2008, in [Where Are They?](https://www.technologyreview.com/2008/04/22/220999/where-are-they/). If the early steps turn out to be easy, if life appears readily and complex life
 follows, then the Filter has not been passed and must lie in our future. That is why
-Bostrom wrote that he hoped the search for life on Mars would find nothing: a dead Mars
+Bostrom wrote, in [the same essay](https://www.technologyreview.com/2008/04/22/220999/where-are-they/), that he hoped the search for life on Mars would find nothing: a dead Mars
 would be mild evidence that the hard step is behind us, while fossils of complex life
 would be evidence that it is not.
 

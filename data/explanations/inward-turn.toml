@@ -7,7 +7,7 @@ name = "The inward turn: once a civilization can build worlds of its own, made t
 family = "unseen"
 proposed_by = "Geoffrey Miller"
 proposed_in = 2006
-proposed_source = "'Why We Haven't Met Any Aliens', Seed magazine, 2006-05-01 (an earlier form is his answer to Edge.org's 2006 annual question, 'Runaway consumerism explains the Fermi Paradox')"
+proposed_source = "[Why We Haven't Met Any Aliens](http://sl4.org/archive/0605/14720.html), Seed magazine, 2006-05-01 (the magazine's page is no longer online; the link is a full copy posted to the SL4 mailing list the next day); an earlier form is his answer to Edge.org's 2006 annual question, [Runaway consumerism explains the Fermi Paradox](https://www.edge.org/response-detail/11475)"
 summary = """
 Minds evolved to chase things that once meant survival: food, status, company,
 curiosity. Technology learns to deliver the feeling of those things without the things
@@ -19,7 +19,7 @@ put more into pleasure and less into their children, and most such species slowl
 out. The galaxy is quiet because the civilizations are looking in, and the inside is
 better."""
 body = """
-Geoffrey Miller's short essay made an argument from how minds work rather than from
+[Geoffrey Miller](https://en.wikipedia.org/wiki/Geoffrey_Miller_%28psychologist%29)'s short essay, [Why We Haven't Met Any Aliens](http://sl4.org/archive/0605/14720.html), made an argument from how minds work rather than from
 physics. Animals, including humans, are driven by rewards that evolution attached to
 useful behavior: sugar tastes good because it was once rare fuel, company feels good
 because lone humans died, novelty is exciting because it once meant opportunity. A
@@ -53,7 +53,7 @@ silence, and a civilization whose members are all absorbed in simulations still 
 power, which means industry, which means waste heat that could in principle be seen. The
 objection of its own: a civilization absorbed in artificial worlds would want ever more
 computing power to run them, and the obvious source of more power is the stars, so the
-inward turn might drive expansion rather than end it. Miller's essay does not take up this objection."""
+inward turn might drive expansion rather than end it. [Miller's essay](http://sl4.org/archive/0605/14720.html) does not take up this objection."""
 standing = "A popular and plausible-sounding idea, often raised in public discussion; it has had little formal development and researchers regard it as one more version of 'they lost interest', with the same difficulty that it has to hold for everyone."
 would_strengthen = "Evidence from Earth's own trajectory of declining interest in exploration as immersive technologies improve; a detected civilization whose only visible trace is the waste heat of large-scale computing with no sign of expansion; a theoretical argument that evolved minds generally succumb to artificial reward."
 would_weaken = "A detected civilization that is expanding; evidence that the demand for computing power drives civilizations to harvest the energy of stars, which would be visible; humanity's continued investment in exploration alongside ever better entertainment."
