@@ -1,2 +1,3 @@
 One line per run of the held news drafting job: the date, how many drafts it added, and from what.
 2026-12-20: 0 drafts; the folder was set up while extending the held news queue
+2026-12-20: 1 draft(s) added, from the weekly reading of 2026-12-19 (rodriguez-2026, Dyson sphere candidate D)
