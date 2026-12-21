@@ -4,6 +4,7 @@ Every change to a range, a record, the method or the site, with absolute dates. 
 
 ## 2026-12-21
 
+- **The About page says how the site's question bears on which minds exist today.** Wording only; no range or figure changes.
 - **A new explanation: planet-bound.** A page at /explanations/planet-bound/ on worlds that could grow intelligent life and still hold it down, because gravity is too strong for rockets, the air has too little oxygen for fire, or there is no easy fuel to start an industry with. It says which of the three explain the silence and which explain only the lack of visitors. Four papers are logged with it: `hippke-2018`, `quiroga-rodriguez-2024`, `balbi-2023` and `taiz-2026`. The rare technology page now points to it. No range moved and the headline was not rerun.
 
 ## 2026-12-20
