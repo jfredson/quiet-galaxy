@@ -1,0 +1,22 @@
+# Publication record. Layout in docs/record-schema.md.
+# Written 2026-12-21. Append-only.
+
+id = "balbi-2023"
+date = "2023-12-28"
+added_on = 2026-12-21
+authors = ["Amedeo Balbi", "Adam Frank"]
+title = "The Oxygen Bottleneck for Technospheres"
+venue = "Nature Astronomy 8, 39–43 (2024; online 2023-12-28); arXiv:2308.01160"
+link = "https://arxiv.org/abs/2308.01160"
+finding = """
+Argues that advanced technology needs fire, and that fire in open air needs about 18 percent
+oxygen, which is more than complex animals need. Earth has 21 percent. A planet could therefore
+have intelligent life and still be unable to melt metal, which the authors treat as a necessary
+step toward anything detectable, such as a radio telescope. They suggest that searches for
+signs of technology should favor planets with that much oxygen, and that an apparent sign of
+technology on a planet without it should be doubted."""
+factors = ["detectable"]
+explanations = ["planet-bound", "rare-technology"]
+moved_range = false
+
+notes = "Written 2026-12-21 from the arXiv version, which its authors say matches the published one."

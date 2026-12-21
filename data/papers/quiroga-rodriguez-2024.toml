@@ -1,0 +1,22 @@
+# Publication record. Layout in docs/record-schema.md.
+# Written 2026-12-21. Append-only.
+
+id = "quiroga-rodriguez-2024"
+date = "2024-02-12"
+added_on = 2026-12-21
+authors = ["Elio Quiroga Rodríguez"]
+title = "Introducing the Exoplanet Escape Factor and the Fishbowl Worlds (two conceptual tools for the search for extra terrestrial civilizations)"
+venue = "Journal of the British Interplanetary Society 76, 365–368 (2023 volume, online 2024-02-12); arXiv:2405.08018"
+link = "https://arxiv.org/abs/2405.08018"
+finding = """
+Proposes a simple measure of how hard a planet is to leave: its escape speed divided by
+Earth's. The author suggests that spaceflight is reasonable between 0.4 and 2.2 on this measure
+and out of reach above 2.2, and calls worlds that hold their inhabitants down "fishbowl
+worlds". He notes that a civilization on dry land on such a world could still send radio
+signals, while one living in an ocean might never develop them. It is a short paper of ideas and
+definitions, and its upper limit is drawn from Hippke's results."""
+factors = ["detectable"]
+explanations = ["planet-bound", "rare-technology"]
+moved_range = false
+
+notes = "Written 2026-12-21 from the arXiv version. The publisher dates the volume 2023; the article went online on 2024-02-12."

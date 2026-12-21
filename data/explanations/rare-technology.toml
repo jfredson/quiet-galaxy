@@ -58,7 +58,7 @@ the entire habitable life of its planet to get to a radio."""
 standing = "Widely accepted as a real distinction and a real possibility, and usually discussed alongside rare intelligence rather than on its own; few researchers treat it as the whole answer."
 would_strengthen = "Evidence that most habitable worlds are ocean worlds or ice-covered oceans; further study of intelligent animals on Earth showing no drift toward cumulative tool use over millions of years; a detection of life or even complex life on a planet with no sign of technology."
 would_weaken = "A detected technological signal, which would show the step is at least sometimes taken; evidence that tool use and teaching are common among intelligent species on Earth and in principle lead on to technology; discovery that most habitable worlds have dry land and oxygen atmospheres."
-related = ["rare-intelligence", "life-under-ice", "complex-cells-are-rare", "no-interest-in-contact"]
+related = ["rare-intelligence", "planet-bound", "life-under-ice", "complex-cells-are-rare", "no-interest-in-contact"]
 
 notes = """
 Checked 2026-10-16. Mayr's side of the 1995 exchange with Sagan does separate intelligence

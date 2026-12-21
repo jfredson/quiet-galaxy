@@ -1,0 +1,21 @@
+# Publication record. Layout in docs/record-schema.md.
+# Written 2026-12-21. Append-only.
+
+id = "hippke-2018"
+date = "2018-08-02"
+added_on = 2026-12-21
+authors = ["Michael Hippke"]
+title = "Spaceflight from Super-Earths is difficult"
+venue = "International Journal of Astrobiology 18, 393–395 (2019; online 2018-08-02); arXiv:1804.04727"
+link = "https://arxiv.org/abs/1804.04727"
+finding = """
+How large a rocket would have to be to leave a planet heavier than Earth. Because a rocket
+must lift its own fuel, the fuel needed for each ton of cargo climbs steeply with gravity. For a
+planet of ten Earth masses and 1.7 Earth widths, sending off the cargo of an Apollo Moon
+mission would take about 400,000 tons at launch, against 3,050 for the Saturn V. The author
+judges ordinary chemical rockets plausible up to about ten Earth masses and unrealistic for
+heavier rocky planets, which would need another method, such as nuclear propulsion."""
+explanations = ["planet-bound"]
+moved_range = false
+
+notes = "Written 2026-12-21. It bears on whether a civilization can travel, not on whether it can be heard, so no factor is listed."

@@ -1,0 +1,107 @@
+# Explanation record: planet-bound. Layout in docs/record-schema.md.
+# Written 2026-12-21. The id is this page's public address (/explanations/planet-bound/)
+# and is never renamed.
+
+id = "planet-bound"
+name = "Planet-bound: a world can grow minds and still hold them down, because its gravity is too strong for rockets, its air is too thin in oxygen for fire, or it has no fuel to build an industry with"
+family = "never-there"
+proposed_by = "No single author: Michael Hippke on gravity (2018), Amedeo Balbi and Adam Frank on oxygen (2023), Lincoln Taiz and colleagues on coal (2026)"
+proposed_in = 2018
+proposed_source = "[Spaceflight from Super-Earths is difficult](https://arxiv.org/abs/1804.04727), International Journal of Astrobiology 18, 393–395; [The Oxygen Bottleneck for Technospheres](https://arxiv.org/abs/2308.01160), Nature Astronomy 8, 39–43; [How common are oxygenic photosynthesis and large coal deposits on exoplanets?](https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/how-common-are-oxygenic-photosynthesis-and-large-coal-deposits-on-exoplanets/8D45673E4BCB261505C9AC72B73204EF), International Journal of Astrobiology 25, e1"
+summary = """
+Humans reached space from a planet that made it possible, and only just. Earth's gravity is
+weak enough for rockets that burn ordinary fuels, its air holds enough oxygen for an open
+fire, and its rocks hold coal that was easy to dig up. A planet could be missing any one of
+these and still be a good home for life, even for clever life. On a much heavier world, a
+civilization might build radios and never leave the ground. On a world with less oxygen, it
+might never melt metal, and so never build a radio at all. If planets that offer all three
+are rare, the galaxy could hold many thinking species that nobody will ever meet."""
+body = """
+There are three separate arguments here, and they explain different things. One is about
+leaving a planet. The other two are about building anything that could be noticed from
+another star.
+
+The first is gravity. A rocket has to carry its fuel, and then more fuel to lift that fuel,
+so the size of the rocket grows far faster than the speed it has to reach. The astronomer
+Michael Hippke worked out what this means for planets heavier than Earth, in
+[Spaceflight from Super-Earths is difficult](https://arxiv.org/abs/1804.04727). The
+[Saturn V](https://en.wikipedia.org/wiki/Saturn_V), which took people to the Moon, weighed
+about 3,000 tons at launch. To send the same cargo off a planet with ten times Earth's mass
+and 1.7 times its width, he estimated, would take a rocket of about 400,000 tons, more
+than a hundred times as heavy. He judged that rockets burning ordinary fuels are still
+possible up to about ten times Earth's mass and unrealistic beyond it. Elio Quiroga
+Rodríguez has since given the heaviest cases a name, "fishbowl worlds", in
+[a short paper](https://arxiv.org/abs/2405.08018) that draws the line at planets whose
+escape speed, the speed needed to get away for good, is more than 2.2 times Earth's. The two
+limits do not quite agree, since Hippke's ten-Earth planet has an escape speed about 2.4
+times ours. Both are rough.
+
+The second is oxygen. In
+[The Oxygen Bottleneck for Technospheres](https://arxiv.org/abs/2308.01160), Amedeo Balbi
+and Adam Frank argue that a fire in open air needs the air to be about 18 percent oxygen.
+Earth's is 21 percent. Animals can live on much less, so a planet could have creatures with
+hands and good brains whose fires will not stay lit. Without fire there is no melted copper,
+no iron, and, as far as anyone can see, no path to a radio telescope. For most of Earth's
+history its air would have failed this test.
+
+The third is fuel, and here part of the luck may not be luck. Plants and microbes that live
+on sunlight split carbon dioxide, keeping the carbon and letting the oxygen go. When they
+die and rot, the carbon joins the oxygen again and nothing is gained. Oxygen builds up only
+when some of that dead matter is buried before it can rot, and buried dead matter is what
+coal, oil and natural gas are made from. So
+[oxygen in the air and carbon in the ground are two halves of one process](https://ls.wisc.edu/news/fossil-fuel-formation-key-to-atmospheres-oxygen).
+A planet whose life has filled the air with oxygen should be expected to have buried carbon
+as well.
+
+What cannot be expected is that the carbon will be in a useful form and within reach. Most
+of it ends up spread thinly through rock. Thick seams of coal need forests, swamps that keep
+dead trees from rotting, and sinking ground to bury them, and then a very long wait. Much of
+the coal that powered the Industrial Revolution was laid down in one stretch of about 70
+million years, while the continents were joining into one. Lincoln Taiz, Joel Primack, Doug
+Hellinger and Peter Ward argue, in
+[a 2026 paper](https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/how-common-are-oxygenic-photosynthesis-and-large-coal-deposits-on-exoplanets/8D45673E4BCB261505C9AC72B73204EF),
+that this was a chain of accidents that few planets would repeat. They say that no
+civilization could reach radio without coal or something like it, and they propose adding a
+term for coal to the Drake Equation. Ward is also one of the two authors of the
+[rare Earth](/explanations/rare-earth/) argument.
+
+The fuel in the rocket itself is a smaller problem. Hydrogen and oxygen, a very good rocket
+fuel, can be made by
+[passing electricity through water](https://www.energy.gov/eere/fuelcells/hydrogen-production-electrolysis),
+and methane does not need life at all: [Titan](https://science.nasa.gov/saturn/moons/titan/facts/),
+a moon of Saturn, has lakes and seas of liquid methane and ethane. The hard part is the
+energy to build the first industries, before anyone knows how to make electricity.
+
+In the language of the Drake Equation, a lack of oxygen or of easy fuel lowers the share of
+intelligent species that ever become detectable. Strong gravity mostly does not, because a
+civilization that cannot leave its planet can still use radio. Gravity answers a different
+question: not why we hear nothing, but why nobody has come here.
+
+The objections are serious. None of this has to be true of every planet, and it would take
+only one civilization on an easier world to be heard. Heavy worlds that rule out rockets
+altogether may be poor homes for life for other reasons. A species with more time than we
+took might get past a missing resource by a slower road: smelting with charcoal, using falling
+water for power, or finding a route nobody here has needed to think of. The coal argument in
+particular rests on one history, our own, and shows how our industry began, not that it could
+have begun no other way. And we could only be asking the question on a planet where these
+things worked out, so the fact that Earth has them says nothing about how common they are."""
+standing = "Each part has been argued in published papers, but they have not been put together as one position, and nobody has a reliable figure for how many living planets would fail any of the three. The gravity limit rests on simple physics and is the firmest; the claim that coal is essential is the most open to dispute."
+would_strengthen = "Measurements showing that oxygen-rich air is rare on planets that otherwise look able to support life; a count of planets showing that most rocky ones where water could be liquid are several times heavier than Earth; stronger evidence that large coal deposits need conditions few planets would have."
+would_weaken = "Finding air with about as much oxygen as ours on several rocky planets; a convincing account of how a society could reach radio without coal, or without open fire; a detected technological civilization on a heavy or low-oxygen world."
+related = ["rare-technology", "rare-earth", "life-under-ice", "interstellar-travel-impractical"]
+
+notes = """
+Written 2026-12-21. Hippke's figures are for sending cargo away from the planet for good, not
+into orbit: a Saturn V of 3,050 tons for 45 tons of cargo, against about 400,000 tons on a
+planet of ten Earth masses and 1.7 Earth widths. His ten-Earth planet has an escape speed of
+27.1 kilometers a second against Earth's 11.2. Quiroga Rodríguez's limit of 2.2 is his own
+reading of Hippke's results. Balbi and Frank give about 16 percent oxygen as the lowest at
+which paper will burn, 18.5 percent as the level below which it is hard to light, and 18
+percent as their overall limit. The figure of 70 million years is from Taiz and colleagues, who
+put the share of the coal burned in the Industrial Revolution in Europe and North America that
+dates from it at perhaps 70 to 90 percent.
+"""
+
+[[bears_on]]
+factor = "detectable"
+direction = "lowers"

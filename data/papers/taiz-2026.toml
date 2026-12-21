@@ -1,0 +1,24 @@
+# Publication record. Layout in docs/record-schema.md.
+# Written 2026-12-21. Append-only.
+
+id = "taiz-2026"
+date = "2026-01-12"
+added_on = 2026-12-21
+authors = ["Lincoln Taiz", "Joel Primack", "Doug Hellinger", "Peter D. Ward"]
+title = "How common are oxygenic photosynthesis and large coal deposits on exoplanets?"
+venue = "International Journal of Astrobiology 25, e1 (2026)"
+link = "https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/how-common-are-oxygenic-photosynthesis-and-large-coal-deposits-on-exoplanets/8D45673E4BCB261505C9AC72B73204EF"
+finding = """
+Argues that no civilization could become detectable without large, reachable deposits of
+fossil fuel, coal above all, because coal supplied most of the energy for the Industrial
+Revolution and made it possible to drill for deep oil and gas. The authors then argue that such
+deposits may be unlikely even on a planet like Earth, because most of the coal that mattered was
+laid down in one period of about 70 million years, when moving continents and climate happened
+to suit it, and because it had to mature before an intelligent species appeared. They propose
+adding a term for coal to the Drake Equation. They offer no figure for how rare it is, and the
+argument rests on Earth's one history."""
+factors = ["detectable"]
+explanations = ["planet-bound", "rare-technology", "rare-earth"]
+moved_range = false
+
+notes = "Written 2026-12-21. No range moved: the paper gives an argument and no number."

@@ -2,6 +2,10 @@
 
 Every change to a range, a record, the method or the site, with absolute dates. Newest first. A range change always says which publication moved it and by how much.
 
+## 2026-12-21
+
+- **A new explanation: planet-bound.** A page at /explanations/planet-bound/ on worlds that could grow intelligent life and still hold it down, because gravity is too strong for rockets, the air has too little oxygen for fire, or there is no easy fuel to start an industry with. It says which of the three explain the silence and which explain only the lack of visitors. Four papers are logged with it: `hippke-2018`, `quiroga-rodriguez-2024`, `balbi-2023` and `taiz-2026`. The rare technology page now points to it. No range moved and the headline was not rerun.
+
 ## 2026-12-20
 
 - **The page for quiet maturity now links to the essay it comes from.** The explanation that mature civilizations turn inward and go quiet was first put forward in the Sentient Horizons essay "The Quiet Galaxy Hypothesis". The page now links that essay where it first names it, at the two places that report what the essay argues, and in the side panel's "Where" line, and it links Sentient Horizons itself. Explanation pages can now show links written into a record's main text and its source line. Links only; no wording, range or figure changes.
