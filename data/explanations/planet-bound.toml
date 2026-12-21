@@ -3,11 +3,11 @@
 # and is never renamed.
 
 id = "planet-bound"
-name = "Planet-bound: a world can grow minds and still hold them down, because its gravity is too strong for rockets, its air is too thin in oxygen for fire, or it has no fuel to build an industry with"
+name = "Planet-bound: a world can grow minds and still hold them down, because its gravity is too strong for rockets, its air holds too little oxygen for fire, or it has no easy fuel"
 family = "never-there"
-proposed_by = "No single author: Michael Hippke on gravity (2018), Amedeo Balbi and Adam Frank on oxygen (2023), Lincoln Taiz and colleagues on coal (2026)"
+proposed_by = "Michael Hippke and others"
 proposed_in = 2018
-proposed_source = "[Spaceflight from Super-Earths is difficult](https://arxiv.org/abs/1804.04727), International Journal of Astrobiology 18, 393–395; [The Oxygen Bottleneck for Technospheres](https://arxiv.org/abs/2308.01160), Nature Astronomy 8, 39–43; [How common are oxygenic photosynthesis and large coal deposits on exoplanets?](https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/how-common-are-oxygenic-photosynthesis-and-large-coal-deposits-on-exoplanets/8D45673E4BCB261505C9AC72B73204EF), International Journal of Astrobiology 25, e1"
+proposed_source = "No single source. On gravity: [Spaceflight from Super-Earths is difficult](https://arxiv.org/abs/1804.04727), International Journal of Astrobiology 18, 393–395 (2018). On oxygen: Amedeo Balbi and Adam Frank, [The Oxygen Bottleneck for Technospheres](https://arxiv.org/abs/2308.01160), Nature Astronomy 8, 39–43 (2023). On coal: Lincoln Taiz and colleagues, [How common are oxygenic photosynthesis and large coal deposits on exoplanets?](https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/how-common-are-oxygenic-photosynthesis-and-large-coal-deposits-on-exoplanets/8D45673E4BCB261505C9AC72B73204EF), International Journal of Astrobiology 25, e1 (2026)"
 summary = """
 Humans reached space from a planet that made it possible, and only just. Earth's gravity is
 weak enough for rockets that burn ordinary fuels, its air holds enough oxygen for an open
@@ -45,7 +45,7 @@ no iron, and, as far as anyone can see, no path to a radio telescope. For most o
 history its air would have failed this test.
 
 The third is fuel, and here part of the luck may not be luck. Plants and microbes that live
-on sunlight split carbon dioxide, keeping the carbon and letting the oxygen go. When they
+on sunlight take in carbon dioxide, keep the carbon and give off oxygen. When they
 die and rot, the carbon joins the oxygen again and nothing is gained. Oxygen builds up only
 when some of that dead matter is buried before it can rot, and buried dead matter is what
 coal, oil and natural gas are made from. So
@@ -53,17 +53,17 @@ coal, oil and natural gas are made from. So
 A planet whose life has filled the air with oxygen should be expected to have buried carbon
 as well.
 
-What cannot be expected is that the carbon will be in a useful form and within reach. Most
-of it ends up spread thinly through rock. Thick seams of coal need forests, swamps that keep
+What cannot be expected is that the carbon will be in a useful form and within reach. Some
+of it ends up scattered through rock such as shale. Thick seams of coal need forests, swamps that keep
 dead trees from rotting, and sinking ground to bury them, and then a very long wait. Much of
 the coal that powered the Industrial Revolution was laid down in one stretch of about 70
 million years, while the continents were joining into one. Lincoln Taiz, Joel Primack, Doug
 Hellinger and Peter Ward argue, in
 [a 2026 paper](https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/how-common-are-oxygenic-photosynthesis-and-large-coal-deposits-on-exoplanets/8D45673E4BCB261505C9AC72B73204EF),
-that this was a chain of accidents that few planets would repeat. They say that no
-civilization could reach radio without coal or something like it, and they propose adding a
-term for coal to the Drake Equation. Ward is also one of the two authors of the
-[rare Earth](/explanations/rare-earth/) argument.
+that this took a chain of accidents that even a planet like Earth might not repeat. They say
+that a planet needs large deposits of fossil fuel, coal above all, before anyone on it could
+signal to the stars, and they propose adding a term for coal to the Drake Equation. Ward is
+also one of the two authors of the rare Earth argument, which has its own page here.
 
 The fuel in the rocket itself is a smaller problem. Hydrogen and oxygen, a very good rocket
 fuel, can be made by
@@ -81,7 +81,8 @@ The objections are serious. None of this has to be true of every planet, and it 
 only one civilization on an easier world to be heard. Heavy worlds that rule out rockets
 altogether may be poor homes for life for other reasons. A species with more time than we
 took might get past a missing resource by a slower road: smelting with charcoal, using falling
-water for power, or finding a route nobody here has needed to think of. The coal argument in
+water for power, or finding a route nobody here has needed to think of. Taiz and his colleagues answer that
+forests cannot grow fast enough to feed an industry. Still, the coal argument in
 particular rests on one history, our own, and shows how our industry began, not that it could
 have begun no other way. And we could only be asking the question on a planet where these
 things worked out, so the fact that Earth has them says nothing about how common they are."""
