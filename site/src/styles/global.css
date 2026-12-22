@@ -670,14 +670,16 @@ table.ptable { width: 100%; border-collapse: collapse; font-family: var(--sans);
   .home-number { padding: 18px 18px 14px; }
 }
 
-/* The email signup under the headline number. */
+/* The email signup: under the headline number on the home page, and at the end of a news post. */
 .follow { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 18px 22px 20px; }
-.follow h2.number-label { font-weight: 400; text-align: left; }
+.follow h2.follow-label { font-family: var(--sans); font-size: 12px; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; text-align: left; color: var(--muted); margin: 0 0 8px; }
 .follow p { margin: 0 0 12px; font-size: 15px; line-height: 1.5; color: var(--text-soft); }
 .follow form { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
 .follow input { flex: 1 1 11rem; min-width: 0; padding: 10px 12px; font-family: var(--sans); font-size: 16px; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); border-radius: 8px; }
 .follow input::placeholder { color: var(--muted); }
 .follow input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.follow .btn { font-size: 14px; padding: 10px 18px; }
+.post .follow { margin: 30px 0 22px; }
 @media (max-width: 720px) {
   .follow { padding: 16px 18px 18px; }
 }
