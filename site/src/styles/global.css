@@ -646,3 +646,6 @@ table.ptable { width: 100%; border-collapse: collapse; font-family: var(--sans);
 .side-news-title:hover { color: var(--accent); }
 .side-news-foot { margin: 0; border-top: 1px solid var(--line); padding-top: 12px; font-family: var(--sans); font-size: 13.5px; color: var(--muted); }
 .side-news-head h2 { font-family: var(--sans); font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); text-align: left; }
+
+/* The line under each home page's first screen that says which larger question this site serves (2026-12-22). */
+.fits-line { margin: 20px 0 0; max-width: 62ch; font-size: 15px; line-height: 1.6; color: var(--muted); }
