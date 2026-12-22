@@ -6,6 +6,7 @@ Every change to a range, a record, the method or the site, with absolute dates. 
 
 - **On a phone, the home page shows the answer first again.** The headline number had slipped below the equation when the news panel was added on 2026-11-14; it now comes straight after the question. The line under the equation no longer says the number is "on the right", which was only true on a wide screen.
 - **The home page has an email signup under the number.** It joins the Sentient Horizons newsletter, which says when the estimate moves. No range or figure changes.
+- **The email signup says what it sends, and is now at the end of every news post too.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. The earlier wording sounded like an alert sent each time the estimate moves, which it is not. No range or figure changes.
 
 ## 2026-12-21
 

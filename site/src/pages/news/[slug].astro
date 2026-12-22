@@ -3,6 +3,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import RecentNews from '../../components/RecentNews.astro';
+import Follow from '../../components/Follow.astro';
 import { longDate, factorById, explanationById } from '../../lib/records';
 import { allPosts, cardPath, KIND_LABEL, type Post } from '../../lib/news';
 
@@ -29,6 +30,7 @@ const named = post.data.records.map((id) => factorById(id) ?? explanationById(id
         {post.data.sources.length > 0 && <p class="sources">Sources: {post.data.sources.map((s, i) => <>{i > 0 ? ' · ' : ''}<a href={s.url} rel="noopener">{s.label}</a></>)}.</p>}
       </section>
     )}
+    <Follow />
     <p class="news-follow">Follow the news: <a href="/news/feed.xml">the feed</a> · <a href="https://x.com/SentHorizons" rel="noopener">@SentHorizons on X</a> · <a href="https://www.reddit.com/r/SentientHorizons/" rel="noopener">r/SentientHorizons on Reddit</a>.</p>
   </article>
   <RecentNews currentId={post.id} />
