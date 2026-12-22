@@ -2,6 +2,11 @@
 
 Every change to a range, a record, the method or the site, with absolute dates. Newest first. A range change always says which publication moved it and by how much.
 
+## 2026-12-22
+
+- **On a phone, the home page shows the answer first again.** The headline number had slipped below the equation when the news panel was added on 2026-11-14; it now comes straight after the question. The line under the equation no longer says the number is "on the right", which was only true on a wide screen.
+- **The home page has an email signup under the number.** It joins the Sentient Horizons newsletter, which says when the estimate moves. No range or figure changes.
+
 ## 2026-12-21
 
 - **The About page says how the site's question bears on which minds exist today.** Wording only; no range or figure changes.

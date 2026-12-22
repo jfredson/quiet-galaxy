@@ -9,11 +9,14 @@
 // same chance the other way round from the earlier "alone" figure), with the observable-universe
 // chance and the middle estimate beneath it. Then, on the left: the question as the title; one
 // paragraph for a newcomer; the width of the argument in one line; the last-checked strip; two
-// buttons. On a phone the box comes first. No control on the first screen:
+// buttons. On a phone the question comes first, then the box and the signup under it, then the
+// equation and the rest, and the news last (2026-12-22; the box had slipped below the equation when
+// the news panel was added on 2026-11-14). No control over the numbers on the first screen:
 // the calculator lives on the equation page (rule 1.4). Until the run exists, every number reads
 // "not computed yet" in words, never a placeholder digit. The big number, the strip and the
 // equation line are copied from The Belt Equation's home page (site/src/pages/index.astro there).
 import Base from '../layouts/Base.astro';
+import Follow from '../components/Follow.astro';
 import { records, longDate, plainNumber, percent, rangeText, plural, symbolHtml, medianWords } from '../lib/records';
 import { latestReading, readingSummary } from '../lib/readings';
 import { datedPosts, opener, postPath, KIND_LABEL } from '../lib/news';
@@ -57,12 +60,48 @@ const SHORT: Record<string, string> = {
 
 <Base>
   <section class="home-hero">
-    <div class="home-hero-main">
+    <div class="home-hero-main home-intro">
       <p class="eyebrow">A public explainer and tracker of the Fermi Paradox</p>
       <h1 class="big-claim">Where is everybody?</h1>
       <p class="big-sub">
-        The physicist Enrico Fermi asked that over lunch in 1950: the galaxy is old enough and big enough that someone should have shown up by now, and nobody has. This site takes the question apart, piece by piece, and keeps every serious answer to it on a page of its own.
+        The physicist Enrico Fermi asked that over lunch in 1950: the galaxy is old enough and big enough that someone should have shown up by now, and nobody has.<span class="wide-only"> This site takes the question apart, piece by piece, and keeps every serious answer to it on a page of its own.</span>
       </p>
+    </div>
+
+    <div class="home-side">
+    <aside class="home-number" aria-label="The answer so far">
+      <p class="number-label">The answer so far</p>
+      <p class={`big-number ${head.available ? '' : 'pending'}`}>{head.available ? percent(1 - head.alone_galaxy) : NOT_YET}</p>
+      <p class="big-claim-line">The chance that there are other detectable civilizations in our galaxy right now.</p>
+      <p class="under-number">
+        <span><strong>{head.available ? percent(1 - head.alone_universe) : NOT_YET}</strong> the chance there are others somewhere in the observable universe</span>
+        <span>{head.available ? <><strong>{plainNumber(head.median)}</strong> detectable civilizations in our galaxy at the middle of the spread: {medianWords(head.median).replace(/^about one detectable civilization/, 'one')}</> : <><strong>{NOT_YET}</strong> detectable civilizations in our galaxy at the middle of the spread</>}</span>
+      </p>
+      <p class="number-foot">{head.available ? <>Played out {plainNumber(head.runs ?? 0)} times from the seven ranges. It counts only civilizations that could be detected now: <a href="/about/#the-three-numbers">one that has died out counts as none</a>. {head.any_range_first_pass ? 'Every range is a first pass until the outside review has run.' : ''}</> : <>The number appears once the seven pieces have ranges.</>}</p>
+    </aside>
+    <Follow />
+    {latestNews.length > 0 && (
+      <aside class="side-news" aria-labelledby="side-news-title">
+        <div class="side-news-head">
+          <h2 class="number-label" id="side-news-title">Latest news</h2>
+          <a href="/news/">All news</a>
+        </div>
+        <ul class="side-news-list">
+          {latestNews.map((p) => (
+            <li>
+              <p class="side-news-meta"><time datetime={p.data.date}>{longDate(p.data.date)}</time><span class="kind">{KIND_LABEL[p.data.kind]}</span></p>
+              <a class="side-news-title" href={postPath(p)}>{p.data.title}</a>
+            </li>
+          ))}
+        </ul>
+        {startHere && (
+          <p class="side-news-foot">New here? <a href={postPath(startHere)}>Start with the opening post</a>.</p>
+        )}
+      </aside>
+    )}
+    </div>
+
+    <div class="home-hero-main home-rest">
       <div class="trunk" id="pieces">
         <p class="trunk-label">The seven pieces the number comes from</p>
         <p class="trunk-eq" aria-label="The equation">
@@ -78,7 +117,7 @@ const SHORT: Record<string, string> = {
             </>
           ))}
         </p>
-        <p class="trunk-foot">N is how many civilizations in our galaxy could be detected right now. Each piece is a range drawn from what has been published; the number on the right comes from multiplying the seven many thousands of times with a random pick from each, and is never typed in. <a href="/equation/#calculator">Try the numbers yourself</a>.</p>
+        <p class="trunk-foot">N is how many civilizations in our galaxy could be detected right now. Each piece is a range drawn from what has been published; the headline number comes from multiplying the seven many thousands of times with a random pick from each, and is never typed in. <a href="/equation/#calculator">Try the numbers yourself</a>.</p>
       </div>
       <p class="width-line">
         {width
@@ -104,38 +143,6 @@ const SHORT: Record<string, string> = {
         <a class="btn ghost" href="/about/#who">Who is asking</a>
       </div>
       <p class="fits-line">One of several projects by John Andrew Fredrickson on one question: which minds exist in the universe today, how far can they go, and how should we act as new ones appear? This one asks whether our galaxy holds another civilization we could detect. <a href="/about/#fits">See how the projects fit together.</a></p>
-    </div>
-
-    <div class="home-side">
-    <aside class="home-number" aria-label="The answer so far">
-      <p class="number-label">The answer so far</p>
-      <p class={`big-number ${head.available ? '' : 'pending'}`}>{head.available ? percent(1 - head.alone_galaxy) : NOT_YET}</p>
-      <p class="big-claim-line">The chance that there are other detectable civilizations in our galaxy right now.</p>
-      <p class="under-number">
-        <span><strong>{head.available ? percent(1 - head.alone_universe) : NOT_YET}</strong> the chance there are others somewhere in the observable universe</span>
-        <span>{head.available ? <><strong>{plainNumber(head.median)}</strong> detectable civilizations in our galaxy at the middle of the spread: {medianWords(head.median).replace(/^about one detectable civilization/, 'one')}</> : <><strong>{NOT_YET}</strong> detectable civilizations in our galaxy at the middle of the spread</>}</span>
-      </p>
-      <p class="number-foot">{head.available ? <>Played out {plainNumber(head.runs ?? 0)} times from the seven ranges. It counts only civilizations that could be detected now: <a href="/about/#the-three-numbers">one that has died out counts as none</a>. {head.any_range_first_pass ? 'Every range is a first pass until the outside review has run.' : ''}</> : <>The number appears once the seven pieces have ranges.</>}</p>
-    </aside>
-    {latestNews.length > 0 && (
-      <aside class="side-news" aria-labelledby="side-news-title">
-        <div class="side-news-head">
-          <h2 class="number-label" id="side-news-title">Latest news</h2>
-          <a href="/news/">All news</a>
-        </div>
-        <ul class="side-news-list">
-          {latestNews.map((p) => (
-            <li>
-              <p class="side-news-meta"><time datetime={p.data.date}>{longDate(p.data.date)}</time><span class="kind">{KIND_LABEL[p.data.kind]}</span></p>
-              <a class="side-news-title" href={postPath(p)}>{p.data.title}</a>
-            </li>
-          ))}
-        </ul>
-        {startHere && (
-          <p class="side-news-foot">New here? <a href={postPath(startHere)}>Start with the opening post</a>.</p>
-        )}
-      </aside>
-    )}
     </div>
   </section>
 

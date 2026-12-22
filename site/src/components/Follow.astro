@@ -1,0 +1,19 @@
+---
+// The email signup under the headline number (2026-12-22): the Sentient Horizons newsletter, the
+// one list for the whole family. Copied from sentient-horizons/site/src/components/Subscribe.astro:
+// a plain form that posts straight to the newsletter service, so no key lives in this repository.
+// The service opens in a small window and sends an email the reader must confirm. It records which
+// site a signup came from by itself.
+const LIST = 'sentienthorizons';
+const ACTION = `https://buttondown.com/api/emails/embed-subscribe/${LIST}`;
+const POPUP = `window.open('https://buttondown.com/${LIST}', 'popupwindow')`;
+---
+
+<aside class="follow" aria-labelledby="follow-title">
+  <h2 class="number-label" id="follow-title">Follow the number</h2>
+  <p>My estimate changes when the evidence does. The <a href="https://sentient-horizons.com/">Sentient Horizons</a> newsletter tells you when it moves, along with new essays.</p>
+  <form action={ACTION} method="post" target="popupwindow" onsubmit={POPUP}>
+    <input type="email" name="email" placeholder="you@example.com" required autocomplete="email" aria-label="Email address" />
+    <button class="btn" type="submit">Follow</button>
+  </form>
+</aside>
