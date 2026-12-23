@@ -14,7 +14,7 @@ import type { APIRoute } from 'astro';
 import { records } from '../lib/records';
 import { allPosts, postPath } from '../lib/news';
 
-const FIXED = ['/', '/equation/', '/explanations/', '/library/', '/news/', '/about/', '/reading/', '/disagree/'];
+const FIXED = ['/', '/equation/', '/explanations/', '/searched/', '/library/', '/news/', '/about/', '/reading/', '/disagree/'];
 
 export const GET: APIRoute = async ({ site }) => {
   const posts = await allPosts();
