@@ -8,6 +8,8 @@ Every change to a range, a record, the method or the site, with absolute dates. 
 - **The home page has an email signup under the number.** It joins the Sentient Horizons newsletter, which says when the estimate moves. No range or figure changes.
 - **The email signup says what it sends, and is now at the end of every news post too.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. The earlier wording sounded like an alert sent each time the estimate moves, which it is not. No range or figure changes.
 
+- **The page on listening the wrong way no longer calls the authors of its main paper physicists.** Michael Lachmann, the first author, is a theoretical biologist; the page now says three researchers at the Santa Fe Institute, which is where the paper places them. No range or figure changes.
+
 ## 2026-12-21
 
 - **The About page says how the site's question bears on which minds exist today.** Wording only; no range or figure changes.
