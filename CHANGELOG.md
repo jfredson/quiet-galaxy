@@ -5,6 +5,7 @@ Every change to a range, a record, the method or the site, with absolute dates. 
 ## 2026-12-23
 
 - **A new page shows how far we have looked for other civilizations.** The interactive map at /searched/ has a slider for how strong a radio transmitter is, and shows how far away the searches so far would have heard it. Eight of its nine stops are limits stated in published papers; the first, a radio like the Voyager 2 spacecraft's, is worked out from the next one and says so. Two more searches, for steady radio noise and for waste heat, can be put on the same map, and a table lists every figure with its source. The explanation that we have not looked long enough now links to it. No range or figure changes.
+- **The map of how far we have looked is easier to find.** It now has a section with a picture on the home page, a line at the top of the Explanations page and a link at the foot of every page. No range or figure changes.
 
 ## 2026-12-22
 
