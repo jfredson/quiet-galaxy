@@ -1,0 +1,277 @@
+{
+  "about": "What the interactive map at /searched/ draws. Every stop on its slider is a limit a paper states, except the first, which is worked out from the second and says so. Figures checked against the papers' own text on 2026-12-22.",
+  "checked": "2026-12-22",
+  "stars_in_galaxy_low": 100000000000.0,
+  "nearest_star_ly": 4.25,
+  "scale": {
+    "sun_to_center_kpc": 8.15,
+    "light_years_per_parsec": 3.2616,
+    "source": "https://arxiv.org/abs/1910.03357"
+  },
+  "arms": {
+    "source": "Reid and colleagues 2019, Table 2, https://arxiv.org/abs/1910.03357",
+    "note": "Measured only on our side of the galaxy (measured, in degrees). drawn is how far the picture carries the same curve on past that.",
+    "list": [
+      {
+        "name": "Norma",
+        "kink_deg": 18,
+        "kink_kpc": 4.46,
+        "pitch_before": -1.0,
+        "pitch_after": 19.5,
+        "measured": [
+          5,
+          54
+        ],
+        "drawn": [
+          -150,
+          60
+        ]
+      },
+      {
+        "name": "Scutum-Centaurus",
+        "kink_deg": 23,
+        "kink_kpc": 4.91,
+        "pitch_before": 14.1,
+        "pitch_after": 12.1,
+        "measured": [
+          0,
+          104
+        ],
+        "drawn": [
+          -235,
+          110
+        ]
+      },
+      {
+        "name": "Sagittarius-Carina",
+        "kink_deg": 24,
+        "kink_kpc": 6.04,
+        "pitch_before": 17.1,
+        "pitch_after": 1.0,
+        "measured": [
+          2,
+          97
+        ],
+        "drawn": [
+          -150,
+          150
+        ]
+      },
+      {
+        "name": "Local",
+        "kink_deg": 9,
+        "kink_kpc": 8.26,
+        "pitch_before": 11.4,
+        "pitch_after": 11.4,
+        "measured": [
+          -8,
+          34
+        ],
+        "drawn": [
+          -20,
+          50
+        ]
+      },
+      {
+        "name": "Perseus",
+        "kink_deg": 40,
+        "kink_kpc": 8.87,
+        "pitch_before": 10.3,
+        "pitch_after": 8.7,
+        "measured": [
+          -23,
+          115
+        ],
+        "drawn": [
+          -110,
+          300
+        ]
+      },
+      {
+        "name": "Outer",
+        "kink_deg": 18,
+        "kink_kpc": 12.24,
+        "pitch_before": 3.0,
+        "pitch_after": 9.4,
+        "measured": [
+          -16,
+          71
+        ],
+        "drawn": [
+          -60,
+          250
+        ]
+      }
+    ]
+  },
+  "strengths": [
+    {
+      "id": "voyager",
+      "watts": 1140000.0,
+      "like": "Like the Voyager 2 spacecraft's radio",
+      "reach_pc": 0.0368,
+      "reach": "0.12 light-years",
+      "kind": "none",
+      "who": "No star is this close",
+      "count": null,
+      "found": "The nearest star is 4.2 light-years away, so a radio like this could be calling from every star in the sky and this search would have missed all of them.",
+      "limit": "Nothing at all.",
+      "note": "I worked this one out from the next stop: a signal from twice as far away arrives four times fainter.",
+      "paper": "kim-2026",
+      "source": "https://doi.org/10.1016/j.actaastro.2026.05.052",
+      "source_name": "Voyager 2's strength: Technosignature searches with VLBI, 2026"
+    },
+    {
+      "id": "listen",
+      "watts": 2100000000000.0,
+      "like": "The weakest signal Breakthrough Listen could catch from all its nearby stars",
+      "reach_pc": 50,
+      "reach": "160 light-years",
+      "kind": "chosen",
+      "who": "1,138 stars, picked and listened to one by one",
+      "count": 1138,
+      "found": "Breakthrough Listen used the Green Bank telescope from 2016 to 2019 and found no signal.",
+      "limit": "Fewer than about 1 star in 220 this close has a transmitter like this.",
+      "paper": "price-2020",
+      "source": "https://arxiv.org/abs/1906.07750",
+      "source_name": "Price and colleagues, 2020"
+    },
+    {
+      "id": "arecibo",
+      "watts": 10000000000000.0,
+      "like": "Like the old Arecibo radar",
+      "reach_pc": 50,
+      "reach": "160 light-years",
+      "kind": "chosen",
+      "who": "About 1,500 stars",
+      "count": 1513,
+      "found": "This adds the stars that happened to be in the telescopes' view behind or beside the ones they were aimed at. No signal.",
+      "limit": "Fewer than about 1 star in 1,500 this close has a transmitter like this.",
+      "paper": "wlodarczyk-sroka-2020",
+      "source": "https://arxiv.org/abs/2006.09756",
+      "source_name": "Wlodarczyk-Sroka and colleagues, 2020",
+      "note": "The radar at Arecibo was among the brightest transmitters people have built."
+    },
+    {
+      "id": "bycatch100",
+      "watts": 65000000000000.0,
+      "like": "About 6 times the Arecibo radar",
+      "reach_pc": 100,
+      "reach": "330 light-years",
+      "kind": "passing",
+      "who": "The paper gives no count for this distance",
+      "count": null,
+      "found": "The same recordings, counting stars twice as far away. No signal.",
+      "limit": "Fewer than about 1 star in 1,600 within this distance has a transmitter like this.",
+      "paper": "wlodarczyk-sroka-2020",
+      "source": "https://arxiv.org/abs/2006.09756",
+      "source_name": "Wlodarczyk-Sroka and colleagues, 2020"
+    },
+    {
+      "id": "bycatch200",
+      "watts": 250000000000000.0,
+      "like": "25 times the Arecibo radar",
+      "reach_pc": 200,
+      "reach": "650 light-years",
+      "kind": "passing",
+      "who": "The paper gives no count for this distance",
+      "count": null,
+      "found": "The same recordings again. No signal. Beyond this distance, the authors warn, gas between the stars can blur a signal enough to hide it.",
+      "limit": "Fewer than about 1 star in 2,600 within this distance has a transmitter like this.",
+      "paper": "wlodarczyk-sroka-2020",
+      "source": "https://arxiv.org/abs/2006.09756",
+      "source_name": "Wlodarczyk-Sroka and colleagues, 2020"
+    },
+    {
+      "id": "bycatch2500",
+      "watts": 5e+16,
+      "like": "About half of all the sunlight that falls on Earth",
+      "reach_pc": 2500,
+      "reach": "8,200 light-years",
+      "kind": "passing",
+      "who": "About 300,000 stars that happened to be in view",
+      "count": 301472,
+      "found": "The circle is now wide, but the telescopes saw only 1,229 tiny patches of sky inside it. Almost every star in the circle has never been listened to in this search. No signal.",
+      "limit": "Fewer than about 1 star in 100,000 within this distance has a transmitter like this.",
+      "note": "The number of stars is an estimate, from a model of how the galaxy's stars are spread out.",
+      "paper": "mason-2025",
+      "source": "https://arxiv.org/abs/2511.20231",
+      "source_name": "Mason and colleagues, 2025"
+    },
+    {
+      "id": "center1",
+      "watts": 5e+17,
+      "like": "About 5 times all the sunlight that falls on Earth",
+      "reach_pc": 8200,
+      "reach": "27,000 light-years, in one direction",
+      "kind": "line",
+      "who": "About half a million stars toward the galaxy's center",
+      "count": 500000,
+      "found": "Eleven hours of listening with the Green Bank telescope. No signal.",
+      "limit": "Nobody in that one narrow view was sending this strongly at us while the telescope listened.",
+      "paper": "gajjar-2021",
+      "source": "https://arxiv.org/abs/2104.14148",
+      "source_name": "Gajjar and colleagues, 2021"
+    },
+    {
+      "id": "center2",
+      "watts": 4e+18,
+      "like": "About 40 times all the sunlight that falls on Earth",
+      "reach_pc": 8200,
+      "reach": "27,000 light-years, in one direction",
+      "kind": "line",
+      "who": "About 60 million stars toward the galaxy's center",
+      "count": 60000000,
+      "found": "Seven hours of listening with the Parkes telescope, which sees a wider patch of sky. No signal.",
+      "limit": "Fewer than about 1 in 60 million of those stars has a transmitter like this.",
+      "paper": "gajjar-2021",
+      "source": "https://arxiv.org/abs/2104.14148",
+      "source_name": "Gajjar and colleagues, 2021"
+    },
+    {
+      "id": "clusters",
+      "watts": 5e+28,
+      "like": "About 130 times all the light the Sun gives off",
+      "reach_pc": null,
+      "reach": "Far off this map, in other galaxies",
+      "kind": "outside",
+      "who": "About 2 million million stars, in 18 clusters of galaxies",
+      "count": null,
+      "found": "The MeerKAT telescope found no signal. Only a transmitter this strong could be heard from so far away.",
+      "limit": "Fewer than about 2 in every million million of those stars have a transmitter like this.",
+      "paper": "uno-2026",
+      "source": "https://arxiv.org/abs/2612.01554",
+      "source_name": "Uno and colleagues, 2026"
+    }
+  ],
+  "others": [
+    {
+      "id": "noise",
+      "button": "Steady radio noise",
+      "reach_pc": 100,
+      "reach": "330 light-years",
+      "kind": "chosen",
+      "who": "210,191 stars",
+      "count": 210191,
+      "found": "Most searches listen for one sharp, narrow signal. This one checked for steady noise spread over a wide band, in a survey of the sky made from 2017 to 2026. No transmitter was found.",
+      "limit": "Fewer than about 2 stars in 100,000, leaving out kinds known to make radio noise naturally, have a very strong transmitter of this sort.",
+      "paper": "croft-2026",
+      "source": "https://arxiv.org/abs/2611.31943",
+      "source_name": "Croft, 2026"
+    },
+    {
+      "id": "heat",
+      "button": "Waste heat",
+      "reach_pc": 300,
+      "reach": "1,000 light-years",
+      "kind": "chosen",
+      "who": "About 5 million stars",
+      "count": 5000000,
+      "found": "A giant structure built around a star to catch its light would glow with waste heat. A 2024 search flagged 7 stars. By one astronomer's count in December 2026, only 1 of the 7 has not been explained by something behind it.",
+      "limit": "Little so far. A structure that catches too little of its star's light to stand out would have been missed.",
+      "paper": "rodriguez-2026",
+      "source": "https://arxiv.org/abs/2405.02927",
+      "source_name": "Suazo and colleagues, 2024"
+    }
+  ]
+}
