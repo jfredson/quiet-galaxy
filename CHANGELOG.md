@@ -2,6 +2,10 @@
 
 Every change to a range, a record, the method or the site, with absolute dates. Newest first. A range change always says which publication moved it and by how much.
 
+## 2026-12-24
+
+- The home page and the About page now say the projects work on three questions, where they said one question and then asked three. Wording only; no range or figure changes.
+
 ## 2026-12-23
 
 - **A new page shows how far we have looked for other civilizations.** The interactive map at /searched/ has a slider for how strong a radio transmitter is, and shows how far away the searches so far would have heard it. Eight of its nine stops are limits stated in published papers; the first, a radio like the Voyager 2 spacecraft's, is worked out from the next one and says so. Two more searches, for steady radio noise and for waste heat, can be put on the same map, and a table lists every figure with its source. The explanation that we have not looked long enough now links to it. No range or figure changes.
